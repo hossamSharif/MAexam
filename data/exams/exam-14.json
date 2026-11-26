@@ -1,0 +1,1052 @@
+{
+ "id": 14,
+ "slug": "exam-14",
+ "title": "Model 14",
+ "titleAr": "النموذج 14",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "My room is very noisy. Can I change it?",
+       "options": [
+        "No, it's a room.",
+        "You're welcome.",
+        "Of course. Let me find you another room.",
+        "Yes, it's noisy."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Would you like to join us for lunch?",
+       "options": [
+        "Yes, I join.",
+        "No, I'm lunch.",
+        "I had lunch tomorrow.",
+        "Thanks, I'd love to."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Sorry, I didn't catch your name.",
+       "options": [
+        "Yes, catch it.",
+        "I didn't throw it.",
+        "It's Rana. R-A-N-A.",
+        "My name is good."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "This is my friend, Hassan.",
+       "options": [
+        "Hello, Hassan. Pleased to meet you.",
+        "I'm fine, Hassan.",
+        "Goodbye, Hassan.",
+        "Hassan is a friend."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Can I try this jacket on?",
+       "options": [
+        "Sure. The changing rooms are over there.",
+        "Yes, it's a jacket.",
+        "No, try it off.",
+        "You can wear."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "I've lost my job.",
+       "options": [
+        "Well done.",
+        "Oh no! I'm sorry to hear that.",
+        "Lucky you!",
+        "Congratulations!"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Where shall we meet?",
+       "options": [
+        "Let's meet outside the cinema.",
+        "We meet.",
+        "At seven.",
+        "Yes, we shall."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Is it far to the beach?",
+       "options": [
+        "I like swimming.",
+        "Yes, it's a beach.",
+        "It's sunny.",
+        "No, it's only a five-minute walk."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Could you turn the music down, please?",
+       "options": [
+        "No, it's music.",
+        "Sorry, is it too loud?",
+        "Yes, I could turn.",
+        "Turn it up."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "How many languages do you speak?",
+       "options": [
+        "Two: Arabic and English.",
+        "Yes, I speak.",
+        "Since I was young.",
+        "Very well."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ did you pay for the tickets? — 20,000 pounds.",
+       "options": [
+        "How often",
+        "How much",
+        "How long",
+        "How many"
+       ],
+       "answer": 1,
+       "explanation": "How much للسؤال عن السعر"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "He is ___ honest man.",
+       "options": [
+        "an",
+        "(no article)",
+        "the",
+        "a"
+       ],
+       "answer": 0,
+       "explanation": "honest تبدأ بصوت متحرك (h صامتة)"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "My flat is ___ the third floor.",
+       "options": [
+        "at",
+        "in",
+        "to",
+        "on"
+       ],
+       "answer": 3,
+       "explanation": "on مع الطوابق"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "While I ___ dinner, I cut my finger.",
+       "options": [
+        "have cooked",
+        "am cooking",
+        "was cooking",
+        "cooked"
+       ],
+       "answer": 2,
+       "explanation": "while + الماضي المستمر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If he ___ more carefully, he wouldn't have so many accidents.",
+       "options": [
+        "will drive",
+        "drove",
+        "drives",
+        "had driven"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "That was the ___ meal I have ever eaten.",
+       "options": [
+        "goodest",
+        "better",
+        "best",
+        "most good"
+       ],
+       "answer": 2,
+       "explanation": "تفضيل good هو best"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The thief ___ yet.",
+       "options": [
+        "didn't catch",
+        "hasn't caught",
+        "hasn't been caught",
+        "isn't catching"
+       ],
+       "answer": 2,
+       "explanation": "المضارع التام المبني للمجهول مع yet"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He asked me how old ___.",
+       "options": [
+        "I am being",
+        "am I",
+        "I was",
+        "was I"
+       ],
+       "answer": 2,
+       "explanation": "السؤال المنقول بلا قلب"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There were too ___ people on the bus.",
+       "options": [
+        "many",
+        "little",
+        "a lot",
+        "much"
+       ],
+       "answer": 0,
+       "explanation": "too many مع المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "Students ___ use their phones during the exam.",
+       "options": [
+        "needn't",
+        "are allowed",
+        "don't have to",
+        "are not allowed to"
+       ],
+       "answer": 3,
+       "explanation": "be not allowed to = ممنوع"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I'm thinking about ___ a new job.",
+       "options": [
+        "looked for",
+        "to look for",
+        "looking for",
+        "look for"
+       ],
+       "answer": 2,
+       "explanation": "بعد حرف الجر فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "That's the girl ___ won the competition.",
+       "options": [
+        "whom",
+        "whose",
+        "who",
+        "which"
+       ],
+       "answer": 2,
+       "explanation": "who للعاقل في موقع الفاعل"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "She has ___ much work that she can't go out.",
+       "options": [
+        "such",
+        "very",
+        "too",
+        "so"
+       ],
+       "answer": 3,
+       "explanation": "so much + اسم + that"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "We ___ to Paris in 2019.",
+       "options": [
+        "went",
+        "have been",
+        "go",
+        "have gone"
+       ],
+       "answer": 0,
+       "explanation": "الماضي البسيط مع تاريخ محدد"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Every student ___ a library card.",
+       "options": [
+        "were",
+        "are",
+        "has",
+        "have"
+       ],
+       "answer": 2,
+       "explanation": "every + مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He ___ arrives on time. He's never late.",
+       "options": [
+        "always",
+        "seldom",
+        "rarely",
+        "never"
+       ],
+       "answer": 0,
+       "explanation": "always تتفق مع المعنى"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "She is very kind ___ animals.",
+       "options": [
+        "to",
+        "in",
+        "of",
+        "at"
+       ],
+       "answer": 0,
+       "explanation": "kind to"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ go with you, but I'm busy.",
+       "options": [
+        "would",
+        "could",
+        "can",
+        "will"
+       ],
+       "answer": 1,
+       "explanation": "wish + could"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "She made the dress ___.",
+       "options": [
+        "she",
+        "hers",
+        "her",
+        "herself"
+       ],
+       "answer": 3,
+       "explanation": "ضمير انعكاسي للتوكيد"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ to see a doctor about that cough.",
+       "options": [
+        "must",
+        "ought",
+        "had better",
+        "should"
+       ],
+       "answer": 1,
+       "explanation": "ought to + مصدر"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "I promise I ___ tell anyone.",
+       "options": [
+        "am not",
+        "won't",
+        "don't",
+        "didn't"
+       ],
+       "answer": 1,
+       "explanation": "will للوعد"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "I'll ___ you at the airport at six.",
+       "options": [
+        "pick off",
+        "pick out",
+        "pick up",
+        "pick on"
+       ],
+       "answer": 2,
+       "explanation": "pick up = يقلّ شخصاً بالسيارة"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "Are you used ___ on the left?",
+       "options": [
+        "drive",
+        "to driving",
+        "to drive",
+        "driving"
+       ],
+       "answer": 1,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "This book is ___ interesting than that one.",
+       "options": [
+        "little",
+        "least",
+        "fewer",
+        "less"
+       ],
+       "answer": 3,
+       "explanation": "less + صفة + than"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Not once ___ thank me.",
+       "options": [
+        "does she not",
+        "did she",
+        "she did",
+        "she"
+       ],
+       "answer": 1,
+       "explanation": "قلب بعد Not once"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "You don't like fish, ___?",
+       "options": [
+        "don't you",
+        "do you",
+        "are you",
+        "aren't you"
+       ],
+       "answer": 1,
+       "explanation": "جملة منفية ← سؤال ذيلي مثبت"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I had my bag ___ on the train.",
+       "options": [
+        "to steal",
+        "steal",
+        "stolen",
+        "stealing"
+       ],
+       "answer": 2,
+       "explanation": "have + مفعول + تصريف ثالث لحدث سيئ وقع للشخص"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "All that glitters is not ___.",
+       "options": [
+        "diamond",
+        "gold",
+        "silver",
+        "money"
+       ],
+       "answer": 1,
+       "explanation": "مثل: ليس كل ما يلمع ذهباً"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "Had I known you were coming, I ___ a cake.",
+       "options": [
+        "would have made",
+        "would make",
+        "will make",
+        "had made"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الثالث بالقلب: Had I known"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Your trousers ___ dirty.",
+       "options": [
+        "has been",
+        "are",
+        "was",
+        "is"
+       ],
+       "answer": 1,
+       "explanation": "trousers جمع دائماً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "moving to the countryside",
+        "how to build rooftops",
+        "pollution in villages",
+        "growing gardens in cities and their benefits"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, urban gardens are created on ___.",
+       "options": [
+        "forests",
+        "deserts",
+        "rooftops, balconies and unused land",
+        "large farms"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"urban\" is closest in meaning to ___.",
+       "options": [
+        "private",
+        "modern",
+        "related to cities",
+        "related to the countryside"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a benefit of urban gardens?",
+       "options": [
+        "cleaner air",
+        "higher house prices",
+        "fresh food",
+        "bringing neighbours together"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The phrase \"side by side\" means ___.",
+       "options": [
+        "against each other",
+        "far apart",
+        "together, next to each other",
+        "one after another"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "According to the passage, how do gardeners solve the problem of polluted soil?",
+       "options": [
+        "They use containers filled with clean soil.",
+        "They add more water.",
+        "They move to the countryside.",
+        "They stop growing vegetables."
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "Gardens in the City",
+      "text": "In many cities around the world, people are turning empty spaces into gardens. Rooftops, balconies and unused land between buildings are being used to grow vegetables, fruit and flowers.\n\nThese urban gardens offer several benefits. They provide fresh, healthy food for local families and reduce the distance that food has to travel from farm to table. Plants also help to clean the air and keep buildings cooler in summer. In addition, community gardens bring neighbours together. People who might never have spoken to each other work side by side, share tools and exchange advice. For children, gardening is an excellent way to learn where food comes from.\n\nOf course, city gardeners face challenges, such as a lack of space and polluted soil, but many solve these problems by growing plants in containers filled with clean soil."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Winter in Greece",
+        "The Ancient and Useful Olive Tree",
+        "Making Soap at Home",
+        "Spanish Agriculture"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the olive tree is a symbol of ___.",
+       "options": [
+        "wealth and fashion",
+        "war and power",
+        "youth and speed",
+        "peace, wisdom and long life"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"cultivated\" is closest in meaning to ___.",
+       "options": [
+        "grown",
+        "sold",
+        "cut down",
+        "discovered"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, olive trees can grow in ___.",
+       "options": [
+        "rainforests",
+        "poor, rocky soil",
+        "very cold places",
+        "deep water"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "According to the passage, when are olives usually harvested?",
+       "options": [
+        "in June",
+        "all year round",
+        "in early spring",
+        "between October and December"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a use of olive oil?",
+       "options": [
+        "making paper",
+        "making soap",
+        "cooking",
+        "fuel for lamps"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "The word \"leading\" in \"among the leading producers\" means ___.",
+       "options": [
+        "smallest",
+        "weakest",
+        "newest",
+        "most important"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "The Olive Tree",
+      "text": "The olive tree has been cultivated in the Mediterranean region for at least 6,000 years, and it remains a symbol of peace, wisdom and long life. Olive trees can live for hundreds, even thousands, of years, and some trees in Palestine, Syria and Greece are believed to be over 2,000 years old.\n\nThe trees grow well in hot, dry summers and mild winters, and they can survive in poor, rocky soil where other crops fail. Olives are usually harvested between October and December. Some are eaten as table olives, but most are pressed to produce oil.\n\nOlive oil has been used not only in cooking but also as fuel for lamps, in medicine and in making soap. Today Spain is the world's largest producer, while Syria has traditionally been among the leading producers in the Arab world."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Do you know whether ___?",
+       "options": [
+        "open is the shop today",
+        "is the shop open today",
+        "the shop open is today",
+        "the shop is open today"
+       ],
+       "answer": 3,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "I expect you ___ on time.",
+       "options": [
+        "be",
+        "been",
+        "being",
+        "to be"
+       ],
+       "answer": 3,
+       "explanation": "expect + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "Thank you ___.",
+       "options": [
+        "of inviting me",
+        "for invite me",
+        "to invite me",
+        "for inviting me"
+       ],
+       "answer": 3,
+       "explanation": "thank you for + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I'd rather not ___ about it.",
+       "options": [
+        "talking",
+        "to talk",
+        "talk",
+        "talked"
+       ],
+       "answer": 2,
+       "explanation": "would rather not + مصدر"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "The question was too difficult ___.",
+       "options": [
+        "for me to answer",
+        "to me answer",
+        "for me answering",
+        "me to answer"
+       ],
+       "answer": 0,
+       "explanation": "too + صفة + for + مفعول + to"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ he was ill, he didn't go to work.",
+       "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Because"
+       ],
+       "answer": 3,
+       "explanation": "Because للسبب"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "I like swimming. My sister, ___, prefers running.",
+       "options": [
+        "on the other hand",
+        "because",
+        "therefore",
+        "so"
+       ],
+       "answer": 0,
+       "explanation": "on the other hand للمقارنة"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "She'll be here soon ___ the bus is late.",
+       "options": [
+        "unless",
+        "although",
+        "so",
+        "because"
+       ],
+       "answer": 0,
+       "explanation": "unless = إلا إذا"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "She is more happier than before.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "more happier",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "than",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "before",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "is",
+        "more happier",
+        "than",
+        "before"
+       ],
+       "answer": 1,
+       "explanation": "لا نجمع more مع er: happier"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "I want to buy a new shoes.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "want",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "buy",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a new shoes",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "want",
+        "to",
+        "buy",
+        "a new shoes"
+       ],
+       "answer": 3,
+       "explanation": "shoes جمع فلا نستخدم a"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "Is Sami and his brother at home now?",
+       "parts": [
+        {
+         "text": "Is",
+         "seg": 0
+        },
+        {
+         "text": " Sami and his brother "
+        },
+        {
+         "text": "at",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "home",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "now",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "Is",
+        "at",
+        "home",
+        "now"
+       ],
+       "answer": 0,
+       "explanation": "الفاعل جمع: Are"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "We arrived late to the station last night.",
+       "parts": [
+        {
+         "text": "We "
+        },
+        {
+         "text": "arrived",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "late",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 2
+        },
+        {
+         "text": " the station "
+        },
+        {
+         "text": "last",
+         "seg": 3
+        },
+        {
+         "text": " night."
+        }
+       ],
+       "options": [
+        "arrived",
+        "late",
+        "to",
+        "last"
+       ],
+       "answer": 2,
+       "explanation": "arrive at + مكان محدد"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

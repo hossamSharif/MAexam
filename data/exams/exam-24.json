@@ -1,0 +1,1049 @@
+{
+ "id": 24,
+ "slug": "exam-24",
+ "title": "Model 24",
+ "titleAr": "النموذج 24",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Do you know what time the museum opens?",
+       "options": [
+        "Yes, I know it.",
+        "At the museum.",
+        "It's a museum.",
+        "I think it opens at nine."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Congratulations on your graduation!",
+       "options": [
+        "I'm sorry.",
+        "Thank you so much!",
+        "Same to you.",
+        "You're welcome."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Could you check the tyres, please?",
+       "options": [
+        "Sure. I'll do it right away.",
+        "Yes, they're round.",
+        "No, I'm a tyre.",
+        "I checked yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Do you mind waiting a few minutes?",
+       "options": [
+        "No, I mind.",
+        "Wait.",
+        "No, not at all.",
+        "Yes, I don't mind."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "I've had a terrible day.",
+       "options": [
+        "Have a nice day.",
+        "Great!",
+        "Oh no. What happened?",
+        "Lucky you!"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Would you like milk or lemon with your tea?",
+       "options": [
+        "Yes, please.",
+        "No, I don't.",
+        "Both, I'd like none.",
+        "Lemon, please."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Where did you buy that bag?",
+       "options": [
+        "At the new shop in the mall.",
+        "It was cheap.",
+        "I bought.",
+        "Yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Why don't you come with us to the beach?",
+       "options": [
+        "Yes, I don't.",
+        "I'd like that. What time are you leaving?",
+        "Because I don't.",
+        "No, I come."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "How long will the repair take?",
+       "options": [
+        "Very long repair.",
+        "It costs a lot.",
+        "Two days ago.",
+        "About two days."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "Excuse me, which way is the exit?",
+       "options": [
+        "It's a big exit.",
+        "Yes, it is.",
+        "I'm exiting.",
+        "It's straight ahead, on your left."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ hasn't come to class today? — Sami.",
+       "options": [
+        "Which",
+        "Whom",
+        "Whose",
+        "Who"
+       ],
+       "answer": 3,
+       "explanation": "Who في موقع الفاعل"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "I'd like to travel around ___ world.",
+       "options": [
+        "a",
+        "the",
+        "an",
+        "(no article)"
+       ],
+       "answer": 1,
+       "explanation": "the world"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I'll be back ___ an hour.",
+       "options": [
+        "since",
+        "at",
+        "on",
+        "in"
+       ],
+       "answer": 3,
+       "explanation": "in + مدة = بعد"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "My brother ___ for a new job at the moment.",
+       "options": [
+        "looked",
+        "has looked",
+        "looks",
+        "is looking"
+       ],
+       "answer": 3,
+       "explanation": "at the moment مع المضارع المستمر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "What will you do if you ___ the exam?",
+       "options": [
+        "will fail",
+        "fail",
+        "failed",
+        "would fail"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الأول"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Who is the ___ person in your family?",
+       "options": [
+        "oldest",
+        "old",
+        "most old",
+        "older"
+       ],
+       "answer": 0,
+       "explanation": "the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The bridge ___ at the moment, so we have to use another road.",
+       "options": [
+        "is repairing",
+        "has repaired",
+        "is being repaired",
+        "repairs"
+       ],
+       "answer": 2,
+       "explanation": "المبني للمجهول في المضارع المستمر"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He asked me ___ I could drive.",
+       "options": [
+        "if",
+        "that",
+        "which",
+        "what"
+       ],
+       "answer": 0,
+       "explanation": "if لنقل سؤال نعم/لا"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "I have ___ free time these days. I'm very busy.",
+       "options": [
+        "a few",
+        "little",
+        "many",
+        "few"
+       ],
+       "answer": 1,
+       "explanation": "little مع غير المعدود (معنى سلبي)"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ shout. I can hear you perfectly.",
+       "options": [
+        "have to",
+        "must",
+        "don't need to",
+        "mustn't to"
+       ],
+       "answer": 2,
+       "explanation": "don't need to = لا داعي"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "They're considering ___ to a new city.",
+       "options": [
+        "move",
+        "moving",
+        "moved",
+        "to move"
+       ],
+       "answer": 1,
+       "explanation": "consider + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "That's the café ___ we first met.",
+       "options": [
+        "where",
+        "which",
+        "who",
+        "whose"
+       ],
+       "answer": 0,
+       "explanation": "where للمكان"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "She's not ___ to lift this box.",
+       "options": [
+        "enough strong",
+        "too strong",
+        "strong enough",
+        "so strong"
+       ],
+       "answer": 2,
+       "explanation": "صفة + enough"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "They ___ married in 2015.",
+       "options": [
+        "get",
+        "have got",
+        "got",
+        "are getting"
+       ],
+       "answer": 2,
+       "explanation": "الماضي البسيط مع سنة محددة"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Neither the teacher nor the students ___ the answer.",
+       "options": [
+        "is knowing",
+        "has known",
+        "knows",
+        "know"
+       ],
+       "answer": 3,
+       "explanation": "يطابق الفعل الأقرب (students)"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She speaks Arabic ___.",
+       "options": [
+        "perfect",
+        "more perfect",
+        "perfection",
+        "perfectly"
+       ],
+       "answer": 3,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "Are you interested ___ art?",
+       "options": [
+        "on",
+        "in",
+        "for",
+        "at"
+       ],
+       "answer": 1,
+       "explanation": "interested in"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "If only I ___ listened to my father!",
+       "options": [
+        "did",
+        "had",
+        "would",
+        "have"
+       ],
+       "answer": 1,
+       "explanation": "If only + had + تصريف ثالث"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Please introduce ___.",
+       "options": [
+        "you",
+        "yours",
+        "your",
+        "yourself"
+       ],
+       "answer": 3,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ eat in the classroom. It's not allowed.",
+       "options": [
+        "can",
+        "needn't",
+        "don't have to",
+        "mustn't"
+       ],
+       "answer": 3,
+       "explanation": "mustn't للمنع"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "By 2030, scientists ___ a cure for this disease.",
+       "options": [
+        "will have found",
+        "find",
+        "found",
+        "are finding"
+       ],
+       "answer": 0,
+       "explanation": "المستقبل التام مع By"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Could you ___ the radio? It's too loud.",
+       "options": [
+        "turn over",
+        "turn into",
+        "turn down",
+        "turn up"
+       ],
+       "answer": 2,
+       "explanation": "turn down = خفّض الصوت"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I ___ to sleeping with the window open.",
+       "options": [
+        "use",
+        "am used",
+        "was using",
+        "used"
+       ],
+       "answer": 1,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "This exercise is the ___ of all.",
+       "options": [
+        "easy",
+        "easier",
+        "easiest",
+        "most easy"
+       ],
+       "answer": 2,
+       "explanation": "تفضيل easy هو the easiest"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Not until the next morning ___ the truth.",
+       "options": [
+        "did they discover",
+        "discovered they",
+        "they did discover",
+        "they discovered"
+       ],
+       "answer": 0,
+       "explanation": "قلب بعد Not until"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "You'd better leave now, ___?",
+       "options": [
+        "didn't you",
+        "hadn't you",
+        "wouldn't you",
+        "don't you"
+       ],
+       "answer": 1,
+       "explanation": "You'd better = You had better ← hadn't you"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "She had her nails ___.",
+       "options": [
+        "doing",
+        "to do",
+        "done",
+        "do"
+       ],
+       "answer": 2,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "There's no smoke without ___.",
+       "options": [
+        "water",
+        "light",
+        "wood",
+        "fire"
+       ],
+       "answer": 3,
+       "explanation": "مثل: لا دخان بلا نار"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If we had booked earlier, we ___ better seats.",
+       "options": [
+        "would get",
+        "would have got",
+        "got",
+        "will get"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Our neighbours ___ a lot of noise last night.",
+       "options": [
+        "had",
+        "did",
+        "made",
+        "gave"
+       ],
+       "answer": 2,
+       "explanation": "make noise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the cost of university",
+        "cooking for students",
+        "how to choose a university",
+        "stress at university and how to manage it"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, many new students ___.",
+       "options": [
+        "live away from home for the first time",
+        "already have careers",
+        "have a lot of free time",
+        "don't need to study"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "According to the passage, a certain amount of stress can be useful because it ___.",
+       "options": [
+        "motivates us to work harder",
+        "helps us sleep",
+        "causes headaches",
+        "makes exams easier"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The phrase \"leaving everything until the last minute\" means ___.",
+       "options": [
+        "delaying work until it is almost too late",
+        "finishing work early",
+        "working at night",
+        "forgetting work completely"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"cope\" is closest in meaning to ___.",
+       "options": [
+        "deal successfully",
+        "fail",
+        "relax",
+        "run away"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "The word \"counsellor\" refers to someone who ___.",
+       "options": [
+        "gives advice and support",
+        "teaches mathematics",
+        "repairs computers",
+        "cooks food"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "Stress at University",
+      "text": "Starting university is an exciting time, but it can also be stressful. Many students live away from home for the first time and must manage their own money, cooking and study timetable. At the same time, they face pressure to get good grades and make decisions about their future careers.\n\nA certain amount of stress can be useful, because it motivates us to work harder. Too much stress, however, can lead to headaches, poor sleep and difficulty concentrating.\n\nExperts offer several tips for managing it. Students should plan their work carefully and avoid leaving everything until the last minute. Regular exercise, healthy food and enough sleep also help the body cope with pressure. Finally, it is important to talk to friends, family or a university counsellor instead of keeping worries to yourself."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "The History of Cars",
+        "How Amsterdam Became a City of Bicycles",
+        "Flat Countries of Europe",
+        "Children's Safety Rules"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, in Amsterdam there are ___.",
+       "options": [
+        "fewer bicycles than before",
+        "more cars than bicycles",
+        "more bicycles than people",
+        "no cars at all"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The phrase \"This was not always the case\" means that ___.",
+       "options": [
+        "there were always many bicycles",
+        "Amsterdam was not always the capital",
+        "the city lost a court case",
+        "cycling was not always so popular in Amsterdam"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, why did citizens organise protests in the 1960s and 1970s?",
+       "options": [
+        "They wanted safer streets.",
+        "They wanted more cars.",
+        "They wanted more parking.",
+        "They wanted cheaper bicycles."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"inspired\" is closest in meaning to ___.",
+       "options": [
+        "encouraged",
+        "punished",
+        "stopped",
+        "confused"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as an advantage of cycling?",
+       "options": [
+        "It is cheap.",
+        "It is good for the environment.",
+        "It is fast in the rain.",
+        "It is healthy."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, cycling in Amsterdam is easy for people of all ages because ___.",
+       "options": [
+        "bicycles are free",
+        "the land is flat",
+        "the weather is always good",
+        "there are no cars"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "The Cycling Capital of the World",
+      "text": "Amsterdam, the capital of the Netherlands, is often called the cycling capital of the world. The city has more bicycles than people, and more than sixty per cent of trips in the city centre are made by bike.\n\nThis was not always the case. In the 1960s and 1970s, the number of cars grew rapidly, and many people were killed in road accidents, including hundreds of children. Citizens organised protests demanding safer streets. As a result, the government began building separate cycle lanes and limiting cars in the city centre.\n\nToday Amsterdam has more than 500 kilometres of cycle paths. Cycling is cheap, healthy and good for the environment, and the flat land makes it easy for people of all ages. The city's success has inspired many other cities around the world to invest in cycling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Do you know how many ___?",
+       "options": [
+        "live people in Damascus",
+        "people do live in Damascus",
+        "people live in Damascus",
+        "do people live in Damascus"
+       ],
+       "answer": 2,
+       "explanation": "how many + اسم في موقع الفاعل يتبعه الفعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The film made me ___.",
+       "options": [
+        "crying",
+        "cry",
+        "to cry",
+        "cried"
+       ],
+       "answer": 1,
+       "explanation": "make + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He is addicted ___.",
+       "options": [
+        "to playing video games",
+        "of playing video games",
+        "for playing video games",
+        "to play video games"
+       ],
+       "answer": 0,
+       "explanation": "addicted to + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "He offered ___ me home.",
+       "options": [
+        "to drive",
+        "drove",
+        "driving",
+        "drive"
+       ],
+       "answer": 0,
+       "explanation": "offer + to + مصدر"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "You'd better ___ before it's too late.",
+       "options": [
+        "saw a doctor",
+        "to see a doctor",
+        "see a doctor",
+        "seeing a doctor"
+       ],
+       "answer": 2,
+       "explanation": "had better + مصدر بدون to"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ he was born in France, he has never been there.",
+       "options": [
+        "Since",
+        "So",
+        "Although",
+        "Because"
+       ],
+       "answer": 2,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "I'm saving money ___ I want to buy a car.",
+       "options": [
+        "despite",
+        "because",
+        "although",
+        "so"
+       ],
+       "answer": 1,
+       "explanation": "because للسبب"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "You can come ___ you promise to be quiet.",
+       "options": [
+        "so",
+        "despite",
+        "although",
+        "provided that"
+       ],
+       "answer": 3,
+       "explanation": "provided that = بشرط أن"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "She is a honest woman.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "honest",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "woman",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "is",
+        "a",
+        "honest",
+        "woman"
+       ],
+       "answer": 2,
+       "explanation": "honest تبدأ بصوت متحرك: an honest"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "They enjoyed the trip very.",
+       "parts": [
+        {
+         "text": "They "
+        },
+        {
+         "text": "enjoyed",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "trip",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "very",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "enjoyed",
+        "the",
+        "trip",
+        "very"
+       ],
+       "answer": 3,
+       "explanation": "في نهاية الجملة: very much"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "My sister is having two cars now.",
+       "parts": [
+        {
+         "text": "My",
+         "seg": 0
+        },
+        {
+         "text": " sister "
+        },
+        {
+         "text": "is having",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "two",
+         "seg": 2
+        },
+        {
+         "text": " cars "
+        },
+        {
+         "text": "now",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "My",
+        "is having",
+        "two",
+        "now"
+       ],
+       "answer": 1,
+       "explanation": "have بمعنى يملك لا تأتي مستمرة: has"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Was you at home yesterday?",
+       "parts": [
+        {
+         "text": "Was",
+         "seg": 0
+        },
+        {
+         "text": " you "
+        },
+        {
+         "text": "at",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "home",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "yesterday",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "Was",
+        "at",
+        "home",
+        "yesterday"
+       ],
+       "answer": 0,
+       "explanation": "you تأخذ were"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

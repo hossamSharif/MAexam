@@ -1,0 +1,1049 @@
+{
+ "id": 25,
+ "slug": "exam-25",
+ "title": "Model 25",
+ "titleAr": "النموذج 25",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Can I bring a friend to the party?",
+       "options": [
+        "No, it's a party.",
+        "Yes, a friend.",
+        "Of course. The more, the merrier!",
+        "I bring."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "I'm afraid there's a problem with your order.",
+       "options": [
+        "Order it.",
+        "Oh dear. What's wrong?",
+        "Good.",
+        "Congratulations!"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Have you heard the news?",
+       "options": [
+        "No, I'm news.",
+        "No, what happened?",
+        "Yes, I hear.",
+        "It's a newspaper."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Could you write your name here, please?",
+       "options": [
+        "Sure. Do you have a pen?",
+        "It's my name.",
+        "No, here.",
+        "Yes, I could write."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Is breakfast included in the price?",
+       "options": [
+        "Breakfast is good.",
+        "Yes, the price is high.",
+        "No, I'm hungry.",
+        "Yes, it's served from 7 to 10."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "I really like your garden.",
+       "options": [
+        "Thank you. My wife does most of the work.",
+        "You're welcome.",
+        "It's a garden.",
+        "Yes, I like it."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "How about meeting at six?",
+       "options": [
+        "How about?",
+        "Yes, six people.",
+        "I met.",
+        "Six is fine for me."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Excuse me, I'm looking for the history department.",
+       "options": [
+        "History is interesting.",
+        "I'm a student.",
+        "It's in the main building, second floor.",
+        "Yes, you are."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "I'm sorry, but this seat is reserved.",
+       "options": [
+        "Oh, sorry. I'll find another one.",
+        "Thank you, I'll sit.",
+        "You're welcome.",
+        "Congratulations."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "Did you enjoy the party?",
+       "options": [
+        "Yes, I enjoy.",
+        "It was on Friday.",
+        "No, I party.",
+        "Yes, very much. Thanks for inviting me."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ long have you been waiting?",
+       "options": [
+        "When",
+        "What",
+        "Which",
+        "How"
+       ],
+       "answer": 3,
+       "explanation": "How long للمدة"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "My brother is ___ university student.",
+       "options": [
+        "(no article)",
+        "an",
+        "a",
+        "the"
+       ],
+       "answer": 2,
+       "explanation": "university تبدأ بصوت ساكن (يو): a"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "The train arrives ___ 6:30.",
+       "options": [
+        "at",
+        "on",
+        "to",
+        "in"
+       ],
+       "answer": 0,
+       "explanation": "at مع الساعة"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Ahmad usually ___ to work, but today he is driving.",
+       "options": [
+        "is walking",
+        "has walked",
+        "walked",
+        "walks"
+       ],
+       "answer": 3,
+       "explanation": "المضارع البسيط للعادة"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If I were taller, I ___ basketball.",
+       "options": [
+        "played",
+        "will play",
+        "would play",
+        "play"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Your car is ___ as mine.",
+       "options": [
+        "faster",
+        "as fast",
+        "fast",
+        "the fastest"
+       ],
+       "answer": 1,
+       "explanation": "as + صفة + as"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The thief ___ to prison for five years.",
+       "options": [
+        "was sent",
+        "was sending",
+        "sent",
+        "has sent"
+       ],
+       "answer": 0,
+       "explanation": "المبني للمجهول في الماضي"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She asked me what ___ doing.",
+       "options": [
+        "I was",
+        "was I",
+        "did I",
+        "am I"
+       ],
+       "answer": 0,
+       "explanation": "السؤال المنقول بلا قلب"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There's ___ sugar in my tea. It's too sweet.",
+       "options": [
+        "too much",
+        "a few",
+        "too many",
+        "few"
+       ],
+       "answer": 0,
+       "explanation": "too much مع غير المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "Visitors ___ feed the animals in the zoo.",
+       "options": [
+        "can't to",
+        "don't have to",
+        "mustn't",
+        "needn't"
+       ],
+       "answer": 2,
+       "explanation": "mustn't للمنع"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I miss ___ with my friends.",
+       "options": [
+        "play",
+        "playing",
+        "played",
+        "to play"
+       ],
+       "answer": 1,
+       "explanation": "miss + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The book ___ cover is red is mine.",
+       "options": [
+        "who",
+        "that",
+        "whose",
+        "which"
+       ],
+       "answer": 2,
+       "explanation": "whose للملكية حتى لغير العاقل"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "The coffee was ___ hot that I couldn't drink it.",
+       "options": [
+        "enough",
+        "so",
+        "too",
+        "such"
+       ],
+       "answer": 1,
+       "explanation": "so + صفة + that"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ him since last Christmas.",
+       "options": [
+        "don't see",
+        "wasn't seeing",
+        "didn't see",
+        "haven't seen"
+       ],
+       "answer": 3,
+       "explanation": "المضارع التام مع since"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "The majority of people ___ the plan.",
+       "options": [
+        "is supporting",
+        "has supported",
+        "supports",
+        "support"
+       ],
+       "answer": 3,
+       "explanation": "The majority of + جمع: فعل جمع"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She dresses very ___.",
+       "options": [
+        "elegance",
+        "elegantly",
+        "more elegant",
+        "elegant"
+       ],
+       "answer": 1,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "He is close ___ his mother.",
+       "options": [
+        "of",
+        "with",
+        "at",
+        "to"
+       ],
+       "answer": 3,
+       "explanation": "close to"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ the answer.",
+       "options": [
+        "know",
+        "knew",
+        "am knowing",
+        "will know"
+       ],
+       "answer": 1,
+       "explanation": "wish + ماضٍ للحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "He prepared the meal all by ___.",
+       "options": [
+        "his",
+        "himself",
+        "he",
+        "him"
+       ],
+       "answer": 1,
+       "explanation": "by himself = وحده"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ better hurry or you'll miss the train.",
+       "options": [
+        "would",
+        "should",
+        "had",
+        "have"
+       ],
+       "answer": 2,
+       "explanation": "had better"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "The concert ___ at eight, so let's leave at seven.",
+       "options": [
+        "had begun",
+        "begins",
+        "has begun",
+        "began"
+       ],
+       "answer": 1,
+       "explanation": "المضارع البسيط للمواعيد"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Can you ___ how to solve this problem?",
+       "options": [
+        "find in",
+        "find on",
+        "find out",
+        "find up"
+       ],
+       "answer": 2,
+       "explanation": "find out = يكتشف"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "When we were children, we ___ swim in the river every summer.",
+       "options": [
+        "are used to",
+        "would",
+        "use",
+        "were used to"
+       ],
+       "answer": 1,
+       "explanation": "would لعادة في الماضي"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "This year's results are ___ better than last year's.",
+       "options": [
+        "slightly",
+        "most",
+        "slight",
+        "more"
+       ],
+       "answer": 0,
+       "explanation": "slightly + صيغة المقارنة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Only once ___ him angry.",
+       "options": [
+        "saw I",
+        "have I seen",
+        "I saw",
+        "I have seen"
+       ],
+       "answer": 1,
+       "explanation": "قلب بعد Only once"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "She never eats meat, ___?",
+       "options": [
+        "is she",
+        "isn't she",
+        "does she",
+        "doesn't she"
+       ],
+       "answer": 2,
+       "explanation": "never: جملة منفية ← does she"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "We got the car ___ before the long trip.",
+       "options": [
+        "check",
+        "to check",
+        "checking",
+        "checked"
+       ],
+       "answer": 3,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "The pen is mightier than the ___.",
+       "options": [
+        "knife",
+        "gun",
+        "stone",
+        "sword"
+       ],
+       "answer": 3,
+       "explanation": "مثل: القلم أقوى من السيف"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If they had played better, they ___ the match.",
+       "options": [
+        "would have won",
+        "will win",
+        "would win",
+        "won"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Gymnastics ___ a popular sport.",
+       "options": [
+        "have",
+        "is",
+        "are",
+        "were"
+       ],
+       "answer": 1,
+       "explanation": "gymnastics مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "why Antarctica is cold",
+        "the history of the Syrian Desert",
+        "how to travel across the Sahara",
+        "what deserts are and how life survives in them"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, a desert is defined by ___.",
+       "options": [
+        "high temperatures",
+        "a lack of rain",
+        "sand",
+        "the number of animals"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "Why does the passage mention Antarctica?",
+       "options": [
+        "to describe its animals",
+        "to show that it gets a lot of rain",
+        "to show that a desert does not have to be hot",
+        "to show that it is the hottest place"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, why does the temperature fall sharply at night in hot deserts?",
+       "options": [
+        "Animals come out.",
+        "There are few clouds to keep the heat in.",
+        "The wind is strong.",
+        "The sun is very close."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"harsh\" is closest in meaning to ___.",
+       "options": [
+        "difficult and severe",
+        "beautiful",
+        "gentle",
+        "wet"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "According to the passage, how do cacti survive?",
+       "options": [
+        "They sleep underground.",
+        "They grow only at night.",
+        "They store water in their thick stems.",
+        "They move to wetter places."
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Life in the Desert",
+      "text": "Deserts cover about one third of the Earth's land surface. A desert is defined not by heat but by a lack of rain: most deserts receive less than 250 millimetres of rain a year. In fact, the largest desert in the world is Antarctica, which is extremely cold.\n\nHot deserts, such as the Sahara and the Syrian Desert, can have temperatures above 45°C during the day, but at night the temperature can fall sharply because there are few clouds to keep the heat in.\n\nDespite these harsh conditions, deserts are full of life. Many animals avoid the heat by sleeping underground during the day and coming out at night. Plants such as cacti store water in their thick stems, and some seeds can wait for years until rain falls, then grow and flower within a few weeks."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "The Doctor Who Defeated Smallpox",
+        "Life on an English Farm",
+        "Diseases of Cows",
+        "Latin Words in Medicine"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, Jenner noticed that milkmaids who had cowpox ___.",
+       "options": [
+        "did not catch smallpox",
+        "became blind",
+        "died young",
+        "caught smallpox easily"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"mild\" is closest in meaning to ___.",
+       "options": [
+        "painful",
+        "common",
+        "not serious",
+        "very dangerous"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, what did Jenner do in 1796?",
+       "options": [
+        "He tested his idea on a young boy.",
+        "He caught smallpox himself.",
+        "He studied Latin.",
+        "He opened a hospital."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"vaccination\" comes from a Latin word meaning ___.",
+       "options": [
+        "cure",
+        "disease",
+        "doctor",
+        "cow"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"eliminated\" is closest in meaning to ___.",
+       "options": [
+        "completely removed",
+        "spread",
+        "studied",
+        "discovered"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "It can be inferred from the passage that ___.",
+       "options": [
+        "vaccines were common before Jenner",
+        "James Phipps died of smallpox",
+        "smallpox still exists today",
+        "Jenner's careful observation led to an important discovery"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "The Doctor Who Defeated Smallpox",
+      "text": "In the eighteenth century, smallpox was one of the most feared diseases in the world. It killed millions of people, and many of those who survived were left blind or badly scarred.\n\nAn English doctor, Edward Jenner, noticed that milkmaids who had caught cowpox, a mild disease from cows, never seemed to catch smallpox. In 1796 he tested his idea. He took material from a cowpox sore and put it into a small cut on the arm of an eight-year-old boy, James Phipps. Later, he exposed the boy to smallpox, and the boy did not become ill.\n\nJenner called his method \"vaccination\", from the Latin word \"vacca\", meaning cow. His discovery led to the development of vaccines against many other diseases, and in 1980 the World Health Organization announced that smallpox had been completely eliminated."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Could you tell me where ___?",
+       "options": [
+        "the nearest hospital it is",
+        "is the nearest hospital",
+        "is it the nearest hospital",
+        "the nearest hospital is"
+       ],
+       "answer": 3,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The guard didn't let us ___ the building.",
+       "options": [
+        "enter",
+        "entered",
+        "to enter",
+        "entering"
+       ],
+       "answer": 0,
+       "explanation": "let + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "Are you ready ___?",
+       "options": [
+        "to the exam",
+        "on the exam",
+        "for the exam",
+        "at the exam"
+       ],
+       "answer": 2,
+       "explanation": "ready for + اسم"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I've finished ___ the report.",
+       "options": [
+        "to write",
+        "write",
+        "writing",
+        "wrote"
+       ],
+       "answer": 2,
+       "explanation": "finish + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "She was the youngest player ___.",
+       "options": [
+        "to win the championship",
+        "win the championship",
+        "won the championship",
+        "winning championship the"
+       ],
+       "answer": 0,
+       "explanation": "صيغة التفضيل + اسم + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ he had a map, he got lost.",
+       "options": [
+        "Because",
+        "Since",
+        "Even though",
+        "So"
+       ],
+       "answer": 2,
+       "explanation": "Even though للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "I was late ___ the heavy traffic.",
+       "options": [
+        "despite",
+        "although",
+        "because",
+        "because of"
+       ],
+       "answer": 3,
+       "explanation": "because of + اسم"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ you work harder, you will not pass.",
+       "options": [
+        "So",
+        "Unless",
+        "If",
+        "Although"
+       ],
+       "answer": 1,
+       "explanation": "Unless = إلا إذا"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "Yesterday she explained me the problem.",
+       "parts": [
+        {
+         "text": "Yesterday",
+         "seg": 0
+        },
+        {
+         "text": " she "
+        },
+        {
+         "text": "explained me",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "problem",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Yesterday",
+        "explained me",
+        "the",
+        "problem"
+       ],
+       "answer": 1,
+       "explanation": "explain something to someone: explained the problem to me"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "The most of my friends live in Damascus.",
+       "parts": [
+        {
+         "text": "The most",
+         "seg": 0
+        },
+        {
+         "text": " of my friends "
+        },
+        {
+         "text": "live",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "Damascus",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "The most",
+        "live",
+        "in",
+        "Damascus"
+       ],
+       "answer": 0,
+       "explanation": "الصواب: Most of بدون the"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "I prefer tea than coffee.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "prefer",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "tea",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "than",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "coffee",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "prefer",
+        "tea",
+        "than",
+        "coffee"
+       ],
+       "answer": 2,
+       "explanation": "prefer ... to"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "He can play the guitar very good.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "can",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "play",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "guitar very good",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "can",
+        "play",
+        "the",
+        "guitar very good"
+       ],
+       "answer": 3,
+       "explanation": "نحتاج ظرفاً: very well"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

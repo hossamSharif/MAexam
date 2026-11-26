@@ -1,0 +1,1052 @@
+{
+ "id": 19,
+ "slug": "exam-19",
+ "title": "Model 19",
+ "titleAr": "النموذج 19",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Hello, I'd like to speak to the manager, please.",
+       "options": [
+        "Just a moment, I'll get her for you.",
+        "The manager is a busy man.",
+        "No, you'd like.",
+        "Yes, I'm speaking."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "How do you like your new job?",
+       "options": [
+        "By bus.",
+        "I love it. My colleagues are great.",
+        "It's on Monday.",
+        "I like it very good."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Can you recommend a good book?",
+       "options": [
+        "Have you read \"The Old Man and the Sea\"?",
+        "No, it's a book.",
+        "I read yesterday.",
+        "Yes, I recommend."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I'm sorry, I've spilt coffee on your carpet.",
+       "options": [
+        "Don't worry. I'll clean it.",
+        "Congratulations!",
+        "Lucky you!",
+        "Thanks a lot."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Where can I buy a newspaper?",
+       "options": [
+        "It's a newspaper.",
+        "Yesterday.",
+        "I read the news.",
+        "There's a kiosk at the corner."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Did you have a good weekend?",
+       "options": [
+        "It's Monday.",
+        "No, I'm not.",
+        "Yes, I have.",
+        "Yes, thanks. I went to the beach."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Would you like a lift home?",
+       "options": [
+        "Thanks, that would be great.",
+        "No, I live home.",
+        "Yes, I'd like lift.",
+        "It's heavy."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "I think I've got the flu.",
+       "options": [
+        "You should stay in bed and drink lots of water.",
+        "Have fun!",
+        "Well done!",
+        "Great!"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "What time do you finish work?",
+       "options": [
+        "Usually at five.",
+        "At work.",
+        "Every day.",
+        "For eight hours."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "This is a present for you.",
+       "options": [
+        "You're welcome.",
+        "Here you are.",
+        "Yes, it's present.",
+        "Oh, how kind of you! Thank you."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ is your teacher? — Mr. Fadi.",
+       "options": [
+        "Whose",
+        "What",
+        "Who",
+        "Whom"
+       ],
+       "answer": 2,
+       "explanation": "Who للسؤال عن الشخص"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "My brother wants to study ___ medicine.",
+       "options": [
+        "(no article)",
+        "the",
+        "an",
+        "a"
+       ],
+       "answer": 0,
+       "explanation": "لا أداة مع أسماء التخصصات بشكل عام"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "The meeting will finish ___ five o'clock.",
+       "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+       ],
+       "answer": 1,
+       "explanation": "at مع الساعة"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "She ___ in a bank, but now she's a teacher.",
+       "options": [
+        "has worked",
+        "is working",
+        "works",
+        "used to work"
+       ],
+       "answer": 3,
+       "explanation": "used to لحالة انتهت"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If you ___ me tomorrow, I'll give you the book.",
+       "options": [
+        "visited",
+        "will visit",
+        "would visit",
+        "visit"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الأول"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "The ___ I wait, the angrier I get.",
+       "options": [
+        "longest",
+        "longer",
+        "long",
+        "more long"
+       ],
+       "answer": 1,
+       "explanation": "the + مقارن ... the + مقارن"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The match ___ because of the rain.",
+       "options": [
+        "had cancel",
+        "was cancelled",
+        "is cancelling",
+        "cancelled"
+       ],
+       "answer": 1,
+       "explanation": "المبني للمجهول في الماضي"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He wanted to know if I ___ married.",
+       "options": [
+        "am",
+        "be",
+        "was",
+        "were being"
+       ],
+       "answer": 2,
+       "explanation": "السؤال المنقول مع إرجاع الزمن"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There aren't ___ eggs in the fridge.",
+       "options": [
+        "much",
+        "any",
+        "a little",
+        "some"
+       ],
+       "answer": 1,
+       "explanation": "any في النفي مع الجمع"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ have seen him. He's in London!",
+       "options": [
+        "can't",
+        "will",
+        "must",
+        "should"
+       ],
+       "answer": 0,
+       "explanation": "can't have للاستحالة في الماضي"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I hope ___ you again soon.",
+       "options": [
+        "seeing",
+        "to see",
+        "saw",
+        "see"
+       ],
+       "answer": 1,
+       "explanation": "hope + to + مصدر"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The hotel, ___ was built in 1920, is very famous.",
+       "options": [
+        "that",
+        "which",
+        "who",
+        "where"
+       ],
+       "answer": 1,
+       "explanation": "بعد الفاصلة لا نستخدم that"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He wasn't tall ___ to reach the shelf.",
+       "options": [
+        "too",
+        "so",
+        "enough",
+        "very"
+       ],
+       "answer": 2,
+       "explanation": "صفة + enough + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "This is the first time I ___ sushi.",
+       "options": [
+        "have eaten",
+        "am eating",
+        "ate",
+        "eat"
+       ],
+       "answer": 0,
+       "explanation": "This is the first time + المضارع التام"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Two thirds of the land ___ desert.",
+       "options": [
+        "have been",
+        "were",
+        "are",
+        "is"
+       ],
+       "answer": 3,
+       "explanation": "الكسر + غير معدود: فعل مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "The bus moved ___ through the traffic.",
+       "options": [
+        "slowness",
+        "slower",
+        "slow",
+        "slowly"
+       ],
+       "answer": 3,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "She is jealous ___ her sister.",
+       "options": [
+        "on",
+        "of",
+        "with",
+        "from"
+       ],
+       "answer": 1,
+       "explanation": "jealous of"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ about it earlier.",
+       "options": [
+        "would know",
+        "know",
+        "had known",
+        "knew"
+       ],
+       "answer": 2,
+       "explanation": "wish + ماضٍ تام للماضي"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "The door closed by ___.",
+       "options": [
+        "himself",
+        "its",
+        "it",
+        "itself"
+       ],
+       "answer": 3,
+       "explanation": "by itself = من تلقاء نفسه"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "Students ___ to wear uniforms at my school; it's optional.",
+       "options": [
+        "haven't",
+        "don't have",
+        "mustn't",
+        "shouldn't"
+       ],
+       "answer": 1,
+       "explanation": "don't have to = ليس إلزامياً"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "I think it ___ a lovely day tomorrow.",
+       "options": [
+        "is being",
+        "was",
+        "is",
+        "will be"
+       ],
+       "answer": 3,
+       "explanation": "will للتنبؤ مع I think"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Can you ___ the volume? I can't hear.",
+       "options": [
+        "turn down",
+        "turn out",
+        "turn off",
+        "turn up"
+       ],
+       "answer": 3,
+       "explanation": "turn up = رفع الصوت"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I'm getting used ___ the new software.",
+       "options": [
+        "to",
+        "at",
+        "for",
+        "with"
+       ],
+       "answer": 0,
+       "explanation": "get used to + اسم"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "The test was ___ easier than I expected.",
+       "options": [
+        "far",
+        "very",
+        "more",
+        "most"
+       ],
+       "answer": 0,
+       "explanation": "far + صيغة المقارنة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Hardly ever ___ out at night.",
+       "options": [
+        "she does go",
+        "goes she",
+        "does she go",
+        "she goes"
+       ],
+       "answer": 2,
+       "explanation": "قلب بعد Hardly ever"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "He used to live here, ___?",
+       "options": [
+        "hadn't he",
+        "doesn't he",
+        "didn't he",
+        "wasn't he"
+       ],
+       "answer": 2,
+       "explanation": "used to ← didn't he"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "Where do you get your hair ___?",
+       "options": [
+        "to do",
+        "doing",
+        "done",
+        "do"
+       ],
+       "answer": 2,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Out of sight, out of ___.",
+       "options": [
+        "head",
+        "eye",
+        "heart",
+        "mind"
+       ],
+       "answer": 3,
+       "explanation": "مثل: البعيد عن العين بعيد عن القلب"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If the driver had been more careful, the accident ___.",
+       "options": [
+        "wouldn't happen",
+        "didn't happen",
+        "won't happen",
+        "wouldn't have happened"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Measles ___ a dangerous disease.",
+       "options": [
+        "have been",
+        "were",
+        "is",
+        "are"
+       ],
+       "answer": 2,
+       "explanation": "أسماء الأمراض المنتهية بـ s مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "how to cook eggs",
+        "the dangers of fruit",
+        "the importance of a healthy breakfast",
+        "why children dislike school"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, children who eat a healthy breakfast ___.",
+       "options": [
+        "gain weight",
+        "concentrate better at school",
+        "eat less fruit",
+        "sleep more"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"skip\" is closest in meaning to ___.",
+       "options": [
+        "cook",
+        "miss",
+        "eat",
+        "enjoy"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, people who miss breakfast often ___.",
+       "options": [
+        "have more energy",
+        "eat more later in the day",
+        "lose weight quickly",
+        "sleep better"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"they\" in \"because they are in a hurry\" refers to ___.",
+       "options": [
+        "children",
+        "cereals",
+        "people",
+        "studies"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Which of the following is recommended as a better breakfast?",
+       "options": [
+        "whole grains, fruit and protein",
+        "nothing at all",
+        "pastries",
+        "sugary cereals"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "The Most Important Meal of the Day",
+      "text": "Breakfast is often called the most important meal of the day. After a night without food, the body needs energy to start working, and breakfast provides fuel for both the body and the brain. Studies have shown that children who eat a healthy breakfast concentrate better at school and have more energy for physical activities.\n\nDespite this, many people skip breakfast, usually because they are in a hurry or are not hungry in the morning. Some even believe that skipping breakfast will help them lose weight, but research suggests that people who miss breakfast often eat more later in the day.\n\nNot every breakfast is healthy, of course. Sugary cereals and pastries give a quick burst of energy that soon disappears. A better choice is a combination of whole grains, fruit and protein, such as eggs, yoghurt or beans."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Floating on Hot Air",
+        "The Kings of France",
+        "Animals on Farms",
+        "The Palace of Versailles"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the first passengers in a hot-air balloon were ___.",
+       "options": [
+        "animals",
+        "two brothers",
+        "the king",
+        "two pilots"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "According to the passage, who watched the first flight?",
+       "options": [
+        "King Louis XVI",
+        "the animals' owners",
+        "the people of Paris",
+        "tourists"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"principle\" is closest in meaning to ___.",
+       "options": [
+        "a prize",
+        "a pilot",
+        "a basic rule",
+        "a problem"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "According to the passage, a balloon rises because ___.",
+       "options": [
+        "the pilot steers it",
+        "cold air is lighter than hot air",
+        "hot air is lighter than cold air",
+        "the wind pushes it down"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, how do pilots control the direction of the balloon?",
+       "options": [
+        "by landing often",
+        "by heating cold air",
+        "by using a wheel",
+        "by moving up or down to find suitable winds"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Why is sunrise a popular time for ballooning?",
+       "options": [
+        "There are more tourists.",
+        "It is warmer.",
+        "The air is calm.",
+        "The balloon is cheaper."
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Floating on Hot Air",
+      "text": "The first passengers to fly in a hot-air balloon were not people at all but a sheep, a duck and a cockerel. In September 1783 two French brothers, Joseph and Étienne Montgolfier, sent the animals up in a balloon in front of King Louis XVI at Versailles. The flight lasted about eight minutes, and the animals landed safely. Two months later, two men made the first human flight over Paris, travelling about nine kilometres in twenty-five minutes.\n\nHot-air balloons work on a simple principle: hot air is lighter than cold air, so when the air inside the balloon is heated, the balloon rises. Pilots cannot steer a balloon directly; instead, they move up or down to find winds blowing in the direction they want to go.\n\nToday ballooning is a popular sport and tourist activity, especially at sunrise, when the air is calm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I'm not sure what ___.",
+       "options": [
+        "he does want",
+        "does he want",
+        "wants he",
+        "he wants"
+       ],
+       "answer": 3,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "My parents encouraged me ___ abroad.",
+       "options": [
+        "to study",
+        "study",
+        "studying",
+        "studied"
+       ],
+       "answer": 0,
+       "explanation": "encourage + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "Don't be angry ___.",
+       "options": [
+        "from me",
+        "on me",
+        "to me",
+        "with me"
+       ],
+       "answer": 3,
+       "explanation": "angry with + شخص"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "He finally managed ___ the door.",
+       "options": [
+        "open",
+        "to open",
+        "opening",
+        "opened"
+       ],
+       "answer": 1,
+       "explanation": "manage + to + مصدر"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "It's no good ___.",
+       "options": [
+        "to cry over it",
+        "cry over it",
+        "crying over it",
+        "cried over it"
+       ],
+       "answer": 2,
+       "explanation": "It's no good + فعل بـ ing"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ having a headache, she went to work.",
+       "options": [
+        "Although",
+        "Despite",
+        "Because",
+        "Since"
+       ],
+       "answer": 1,
+       "explanation": "Despite + فعل بـ ing"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "I'll stay at home ___ it rains.",
+       "options": [
+        "although",
+        "if",
+        "despite",
+        "so"
+       ],
+       "answer": 1,
+       "explanation": "if للشرط"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ I arrived, everyone had already left.",
+       "options": [
+        "Because of",
+        "Despite",
+        "By the time",
+        "During"
+       ],
+       "answer": 2,
+       "explanation": "By the time + جملة"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "Can you tell me where is the bank?",
+       "parts": [
+        {
+         "text": "Can you "
+        },
+        {
+         "text": "tell",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "me",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "where",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "is the bank",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "tell",
+        "me",
+        "where",
+        "is the bank"
+       ],
+       "answer": 3,
+       "explanation": "السؤال غير المباشر: where the bank is"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "Do he like playing football?",
+       "parts": [
+        {
+         "text": "Do",
+         "seg": 0
+        },
+        {
+         "text": " he "
+        },
+        {
+         "text": "like",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "playing",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "football",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "Do",
+        "like",
+        "playing",
+        "football"
+       ],
+       "answer": 0,
+       "explanation": "الفاعل he: Does"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "My brother is elder than me.",
+       "parts": [
+        {
+         "text": "My brother "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "elder",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "than",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "me",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "is",
+        "elder",
+        "than",
+        "me"
+       ],
+       "answer": 1,
+       "explanation": "مع than نستخدم older"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "We should to leave now or we'll be late.",
+       "parts": [
+        {
+         "text": "We "
+        },
+        {
+         "text": "should",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to leave",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "now",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "or",
+         "seg": 3
+        },
+        {
+         "text": " we'll be late."
+        }
+       ],
+       "options": [
+        "should",
+        "to leave",
+        "now",
+        "or"
+       ],
+       "answer": 1,
+       "explanation": "should + مصدر بدون to"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1049 @@
+{
+ "id": 15,
+ "slug": "exam-15",
+ "title": "Model 15",
+ "titleAr": "النموذج 15",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Hi! How's it going?",
+       "options": [
+        "Not bad, thanks. And you?",
+        "I'm going.",
+        "Yes, it goes.",
+        "It's going to Damascus."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Could you show me how to use this machine?",
+       "options": [
+        "Sure. First, press the green button.",
+        "No, it's mine.",
+        "Yes, I could show.",
+        "It's a machine."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "I'm sorry, the flight has been delayed.",
+       "options": [
+        "Good for you.",
+        "Oh no! How long will we have to wait?",
+        "Have a nice flight.",
+        "Congratulations!"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Do you need a hand?",
+       "options": [
+        "Yes, please. Could you hold this for me?",
+        "Give me your hand.",
+        "Yes, my hand.",
+        "No, I have two hands."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "What's your phone number?",
+       "options": [
+        "It's 0933 456 789.",
+        "It's a smartphone.",
+        "Number one.",
+        "I phone every day."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Let's meet at eight.",
+       "options": [
+        "Yes, it's eight.",
+        "OK. See you then.",
+        "Eight is late meet.",
+        "I'm eight."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Is this your first visit to Damascus?",
+       "options": [
+        "I visit.",
+        "No, it's my first.",
+        "No, I've been here twice before.",
+        "Yes, it's my second."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Have a safe journey!",
+       "options": [
+        "Welcome back.",
+        "You too.",
+        "I'm sorry.",
+        "Thanks. I'll call you when I arrive."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Excuse me, how much is this watch?",
+       "options": [
+        "It's ten o'clock.",
+        "It's a nice watch.",
+        "Yes, it is.",
+        "It's 150,000 pounds."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "I think we should leave now.",
+       "options": [
+        "You're right. It's getting late.",
+        "No, we leave.",
+        "I'm leaving yesterday.",
+        "Yes, we left."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ of these two books is yours?",
+       "options": [
+        "Whose",
+        "Who",
+        "Which",
+        "What"
+       ],
+       "answer": 2,
+       "explanation": "Which of للاختيار"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "She wants to be ___ doctor when she grows up.",
+       "options": [
+        "the",
+        "an",
+        "a",
+        "(no article)"
+       ],
+       "answer": 2,
+       "explanation": "a قبل المهن المفردة"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "We have English classes ___ Monday and Wednesday.",
+       "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+       ],
+       "answer": 1,
+       "explanation": "on مع الأيام"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "I ___ English for five years now.",
+       "options": [
+        "have been learning",
+        "learned",
+        "learn",
+        "am learning"
+       ],
+       "answer": 0,
+       "explanation": "المضارع التام المستمر مع for ... now"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If it ___ fine tomorrow, we'll go fishing.",
+       "options": [
+        "was",
+        "would be",
+        "will be",
+        "is"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الأول: لا نستخدم will بعد if"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Mount Everest is ___ mountain in the world.",
+       "options": [
+        "the highest",
+        "highest",
+        "higher",
+        "the higher"
+       ],
+       "answer": 0,
+       "explanation": "the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The winner ___ next week by the judges.",
+       "options": [
+        "will choose",
+        "is choosing",
+        "will be chosen",
+        "chooses"
+       ],
+       "answer": 2,
+       "explanation": "المبني للمجهول في المستقبل"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She told me she ___ busy the following day.",
+       "options": [
+        "was being",
+        "is",
+        "will be",
+        "would be"
+       ],
+       "answer": 3,
+       "explanation": "الكلام المنقول: will تصبح would"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "Could I have ___ more coffee, please?",
+       "options": [
+        "many",
+        "a little",
+        "a few",
+        "few"
+       ],
+       "answer": 1,
+       "explanation": "a little مع غير المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ finish it today. Tomorrow is fine.",
+       "options": [
+        "have to",
+        "must",
+        "mustn't",
+        "don't have to"
+       ],
+       "answer": 3,
+       "explanation": "don't have to = غير ضروري"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "He refused ___ the question.",
+       "options": [
+        "answer",
+        "to answer",
+        "answering",
+        "answered"
+       ],
+       "answer": 1,
+       "explanation": "refuse + to + مصدر"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The person ___ I wanted to see was out.",
+       "options": [
+        "whose",
+        "whom",
+        "which",
+        "where"
+       ],
+       "answer": 1,
+       "explanation": "whom للعاقل في موقع المفعول"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He's old ___ to make his own decisions.",
+       "options": [
+        "too",
+        "enough",
+        "very",
+        "so"
+       ],
+       "answer": 1,
+       "explanation": "صفة + enough + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "The phone rang while I ___ a shower.",
+       "options": [
+        "was having",
+        "am having",
+        "have had",
+        "had"
+       ],
+       "answer": 0,
+       "explanation": "while + الماضي المستمر"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Neither John nor Mary ___ the answer.",
+       "options": [
+        "are knowing",
+        "have known",
+        "knows",
+        "know"
+       ],
+       "answer": 2,
+       "explanation": "neither ... nor + مفرد ← فعل مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "The exam was ___ easy. Everyone passed.",
+       "options": [
+        "surprising",
+        "surprised",
+        "surprise",
+        "surprisingly"
+       ],
+       "answer": 3,
+       "explanation": "ظرف يصف الصفة easy"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "This house belongs ___ my uncle.",
+       "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+       ],
+       "answer": 2,
+       "explanation": "belong to"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish you ___ here. I miss you.",
+       "options": [
+        "were",
+        "will be",
+        "being",
+        "are"
+       ],
+       "answer": 0,
+       "explanation": "wish + were"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "We built the house ___.",
+       "options": [
+        "ourselves",
+        "our",
+        "us",
+        "ours"
+       ],
+       "answer": 0,
+       "explanation": "ضمير انعكاسي للتوكيد"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ have come. We didn't need you.",
+       "options": [
+        "needn't",
+        "mustn't",
+        "shouldn't to",
+        "can't"
+       ],
+       "answer": 0,
+       "explanation": "needn't have + تصريف ثالث"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "By the time you get home, I ___ dinner.",
+       "options": [
+        "will have cooked",
+        "cook",
+        "will cook",
+        "cooked"
+       ],
+       "answer": 0,
+       "explanation": "المستقبل التام مع By the time"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Prices ___ by ten per cent last year.",
+       "options": [
+        "went off",
+        "went over",
+        "went up",
+        "went out"
+       ],
+       "answer": 2,
+       "explanation": "go up = ارتفع"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I ___ to working late.",
+       "options": [
+        "don't use",
+        "didn't use",
+        "am not used",
+        "wasn't using"
+       ],
+       "answer": 2,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "He is ___ player in the team.",
+       "options": [
+        "more experienced",
+        "most experienced",
+        "the most experienced",
+        "the more experienced"
+       ],
+       "answer": 2,
+       "explanation": "the most + صفة طويلة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Only by working hard ___ succeed.",
+       "options": [
+        "you could",
+        "you can",
+        "can you",
+        "can't you"
+       ],
+       "answer": 2,
+       "explanation": "قلب بعد Only by"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "It's a beautiful day, ___?",
+       "options": [
+        "doesn't it",
+        "isn't it",
+        "is it",
+        "wasn't it"
+       ],
+       "answer": 1,
+       "explanation": "جملة مثبتة ← سؤال ذيلي منفي"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "He got his brother ___ him with the move.",
+       "options": [
+        "to help",
+        "helped",
+        "help",
+        "helping"
+       ],
+       "answer": 0,
+       "explanation": "get + شخص + to + مصدر"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Don't count your chickens before they ___.",
+       "options": [
+        "fly",
+        "hatch",
+        "grow",
+        "run"
+       ],
+       "answer": 1,
+       "explanation": "مثل: لا تتعجل النتائج"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If you had come earlier, you ___ him.",
+       "options": [
+        "would meet",
+        "would have met",
+        "will meet",
+        "met"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Bad news ___ fast.",
+       "options": [
+        "travel",
+        "have travelled",
+        "travels",
+        "are travelling"
+       ],
+       "answer": 2,
+       "explanation": "news مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "fishing in the Arctic",
+        "the history of plastic",
+        "the life of turtles",
+        "plastic pollution in the oceans"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, plastic remains in the sea for a long time because it ___.",
+       "options": [
+        "is eaten by fish",
+        "floats on the surface",
+        "is very heavy",
+        "does not break down naturally"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"microplastics\" refers to ___.",
+       "options": [
+        "very small pieces of plastic",
+        "large plastic bottles",
+        "sea animals",
+        "plastic factories"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, why do turtles swallow plastic bags?",
+       "options": [
+        "They use them to build nests.",
+        "They like the taste.",
+        "They are feeding their chicks.",
+        "They think the bags are jellyfish."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"they\" in \"thinking they are jellyfish\" refers to ___.",
+       "options": [
+        "seabirds",
+        "turtles",
+        "plastic bags",
+        "chicks"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Which of the following is suggested as a way individuals can help?",
+       "options": [
+        "buying more packaging",
+        "eating more fish",
+        "carrying reusable bottles and bags",
+        "throwing bottles away"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Plastic in Our Oceans",
+      "text": "Every year around eight million tonnes of plastic end up in the world's oceans. Much of it comes from bottles, bags and food packaging that are used once and then thrown away. Because plastic does not break down naturally, it can remain in the sea for hundreds of years. Over time, sunlight and waves break it into tiny pieces called microplastics, which are now found everywhere from the deepest ocean floor to Arctic ice.\n\nSea animals often mistake plastic for food. Turtles swallow plastic bags, thinking they are jellyfish, and seabirds feed pieces of plastic to their chicks. Some of these microplastics enter the food chain and may eventually reach our own plates.\n\nTo reduce the problem, many countries have banned free plastic bags, and individuals can help by carrying reusable bottles and shopping bags."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Bicycles in America",
+        "How Birds Fly",
+        "The First Powered Flight",
+        "Travelling by Sea"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the Wright brothers owned ___.",
+       "options": [
+        "a university",
+        "a bicycle shop",
+        "a farm",
+        "an airline"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"Although\" in \"Although they had no university education\" introduces ___.",
+       "options": [
+        "a reason",
+        "a time",
+        "a result",
+        "a contrast"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, why did the brothers build a wind tunnel?",
+       "options": [
+        "to sell bicycles",
+        "to test different wing shapes",
+        "to study the weather",
+        "to fly to North Carolina"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "How long did the first flight last?",
+       "options": [
+        "one hour",
+        "twelve seconds",
+        "one day",
+        "thirty-seven minutes"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"historic\" is closest in meaning to ___.",
+       "options": [
+        "boring",
+        "old-fashioned",
+        "dangerous",
+        "very important in history"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "It can be inferred from the passage that ___.",
+       "options": [
+        "the first flight was very long",
+        "the brothers were famous professors",
+        "air travel developed very slowly",
+        "the brothers learned a lot by experimenting themselves"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "The First Powered Flight",
+      "text": "For centuries people dreamed of flying like birds, but it was not until 1903 that the first powered aeroplane flight took place. It was achieved by two American brothers, Orville and Wilbur Wright, who owned a small bicycle shop in Ohio.\n\nAlthough they had no university education, the brothers studied the flight of birds carefully and built gliders to test their ideas. They also built their own wind tunnel to measure how different wing shapes performed.\n\nOn 17 December 1903, at Kitty Hawk in North Carolina, Orville flew their aeroplane, the Flyer, for twelve seconds and travelled about 37 metres. It does not sound like much today, but it was a historic moment. Within a few decades, aircraft were carrying passengers across oceans, and air travel changed the world forever."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I'd like to know who ___.",
+       "options": [
+        "were you talking to",
+        "to you were talking",
+        "talking you were",
+        "you were talking to"
+       ],
+       "answer": 3,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "She persuaded her father ___ her a laptop.",
+       "options": [
+        "buying",
+        "to buy",
+        "bought",
+        "buy"
+       ],
+       "answer": 1,
+       "explanation": "persuade + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "She was disappointed ___.",
+       "options": [
+        "from her exam results",
+        "with her exam results",
+        "to her exam results",
+        "of her exam results"
+       ],
+       "answer": 1,
+       "explanation": "disappointed with"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "Would you consider ___ the job?",
+       "options": [
+        "took",
+        "to take",
+        "take",
+        "taking"
+       ],
+       "answer": 3,
+       "explanation": "consider + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "He is the kind of person ___.",
+       "options": [
+        "who never gives up",
+        "who gives never up",
+        "never who gives up",
+        "who never give up"
+       ],
+       "answer": 0,
+       "explanation": "ظرف التكرار قبل الفعل الرئيسي مع مطابقة الفاعل"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ the weather was bad, the plane took off on time.",
+       "options": [
+        "Because",
+        "So",
+        "Since",
+        "Although"
+       ],
+       "answer": 3,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "Close the window ___ it gets cold.",
+       "options": [
+        "before",
+        "because of",
+        "although",
+        "despite"
+       ],
+       "answer": 0,
+       "explanation": "before للزمن"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "He was ill, ___ he still came to the meeting.",
+       "options": [
+        "so",
+        "because",
+        "but",
+        "therefore"
+       ],
+       "answer": 2,
+       "explanation": "but للتناقض"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "This is the most interesting book I have never read.",
+       "parts": [
+        {
+         "text": "This is the "
+        },
+        {
+         "text": "most",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "interesting",
+         "seg": 1
+        },
+        {
+         "text": " book "
+        },
+        {
+         "text": "I have",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "never read",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "most",
+        "interesting",
+        "I have",
+        "never read"
+       ],
+       "answer": 3,
+       "explanation": "بعد صيغة التفضيل نستخدم ever"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "My uncle live in a small village near Homs.",
+       "parts": [
+        {
+         "text": "My",
+         "seg": 0
+        },
+        {
+         "text": " uncle "
+        },
+        {
+         "text": "live",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " a small village "
+        },
+        {
+         "text": "near",
+         "seg": 3
+        },
+        {
+         "text": " Homs."
+        }
+       ],
+       "options": [
+        "My",
+        "live",
+        "in",
+        "near"
+       ],
+       "answer": 1,
+       "explanation": "الفاعل مفرد: lives"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "I have two sister's and one brother.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "have",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "two",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "sister's",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "and",
+         "seg": 3
+        },
+        {
+         "text": " one brother."
+        }
+       ],
+       "options": [
+        "have",
+        "two",
+        "sister's",
+        "and"
+       ],
+       "answer": 2,
+       "explanation": "الجمع بدون فاصلة علوية: sisters"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Despite it was raining, we went out for a walk.",
+       "parts": [
+        {
+         "text": "Despite",
+         "seg": 0
+        },
+        {
+         "text": " it was raining, we "
+        },
+        {
+         "text": "went",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "out",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "for",
+         "seg": 3
+        },
+        {
+         "text": " a walk."
+        }
+       ],
+       "options": [
+        "Despite",
+        "went",
+        "out",
+        "for"
+       ],
+       "answer": 0,
+       "explanation": "قبل الجملة الكاملة نستخدم Although"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

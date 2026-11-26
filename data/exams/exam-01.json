@@ -1,0 +1,1052 @@
+{
+ "id": 1,
+ "slug": "exam-01",
+ "title": "Model 01",
+ "titleAr": "النموذج 01",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Thank you so much for helping me with my bags.",
+       "options": [
+        "Never mind me.",
+        "I'm sorry.",
+        "Yes, please.",
+        "You're welcome."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Would you like some more tea?",
+       "options": [
+        "Here you are.",
+        "Yes, I would like.",
+        "No, thanks. I've had enough.",
+        "No, I wouldn't like it more."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Excuse me, how do I get to the post office?",
+       "options": [
+        "Go straight on and turn left at the lights.",
+        "I don't like the post office.",
+        "By the post office.",
+        "It opens at nine."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I passed my driving test yesterday!",
+       "options": [
+        "What a pity!",
+        "Never mind.",
+        "Sorry to hear that.",
+        "Congratulations! Well done."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "How often do you go to the gym?",
+       "options": [
+        "Twice a week.",
+        "Two weeks ago.",
+        "Next week.",
+        "For two hours."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Could you lend me your pen for a moment?",
+       "options": [
+        "It's my pen.",
+        "Sure. Here you are.",
+        "Yes, you could.",
+        "No, I couldn't lend."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "What's the weather like today?",
+       "options": [
+        "It's sunny and warm.",
+        "It's Monday.",
+        "I like the weather.",
+        "It likes sunny."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "I'm afraid I've broken your cup.",
+       "options": [
+        "Congratulations!",
+        "You're welcome.",
+        "Don't worry. It doesn't matter.",
+        "Yes, please."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Shall we go to the cinema tonight?",
+       "options": [
+        "No, we're cinema.",
+        "That's a good idea.",
+        "Yes, I am.",
+        "Yes, we shall go cinema."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "How long does it take to get to the airport?",
+       "options": [
+        "About half an hour by car.",
+        "Two kilometres long.",
+        "At six o'clock.",
+        "It's very long."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ do you usually go to work? — By bus.",
+       "options": [
+        "What",
+        "Who",
+        "How",
+        "Which"
+       ],
+       "answer": 2,
+       "explanation": "How للسؤال عن الوسيلة"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "My sister is ___ engineer.",
+       "options": [
+        "a",
+        "the",
+        "(no article)",
+        "an"
+       ],
+       "answer": 3,
+       "explanation": "an قبل كلمة تبدأ بصوت متحرك"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I have lived in this city ___ 2015.",
+       "options": [
+        "ago",
+        "for",
+        "from",
+        "since"
+       ],
+       "answer": 3,
+       "explanation": "since مع نقطة بداية زمنية"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "She ___ TV when the phone rang.",
+       "options": [
+        "is watching",
+        "has watched",
+        "watched",
+        "was watching"
+       ],
+       "answer": 3,
+       "explanation": "الماضي المستمر لحدث قطعه حدث آخر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If it rains tomorrow, we ___ at home.",
+       "options": [
+        "will stay",
+        "would have stayed",
+        "stayed",
+        "would stay"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الأول: مضارع + will"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "This is the ___ film I have ever seen.",
+       "options": [
+        "exciting",
+        "excitingest",
+        "most exciting",
+        "more exciting"
+       ],
+       "answer": 2,
+       "explanation": "صيغة التفضيل مع ever"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The letters ___ every morning.",
+       "options": [
+        "are delivering",
+        "are delivered",
+        "delivers",
+        "deliver"
+       ],
+       "answer": 1,
+       "explanation": "المبني للمجهول في المضارع البسيط"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She said, \"I am tired.\" → She said that she ___ tired.",
+       "options": [
+        "were",
+        "be",
+        "was",
+        "being"
+       ],
+       "answer": 2,
+       "explanation": "الكلام المنقول: am تصبح was"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There isn't ___ milk left in the fridge.",
+       "options": [
+        "many",
+        "a few",
+        "few",
+        "much"
+       ],
+       "answer": 3,
+       "explanation": "much مع الاسم غير المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ smoke here. It's a hospital.",
+       "options": [
+        "can",
+        "mustn't",
+        "needn't",
+        "don't have to"
+       ],
+       "answer": 1,
+       "explanation": "mustn't للمنع"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I'm looking forward to ___ you again.",
+       "options": [
+        "seeing",
+        "see",
+        "be seen",
+        "saw"
+       ],
+       "answer": 0,
+       "explanation": "look forward to يتبعها فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The woman ___ car was stolen called the police.",
+       "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+       ],
+       "answer": 1,
+       "explanation": "whose للملكية"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He is not strong ___ to lift that box.",
+       "options": [
+        "too",
+        "very",
+        "so",
+        "enough"
+       ],
+       "answer": 3,
+       "explanation": "enough تأتي بعد الصفة"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ to the dentist since last year.",
+       "options": [
+        "didn't go",
+        "haven't been",
+        "don't go",
+        "wasn't"
+       ],
+       "answer": 1,
+       "explanation": "المضارع التام مع since"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Neither Ahmad nor his brothers ___ at home now.",
+       "options": [
+        "be",
+        "is",
+        "are",
+        "was"
+       ],
+       "answer": 2,
+       "explanation": "مع neither...nor يطابق الفعل الاسم الأقرب"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She speaks English very ___.",
+       "options": [
+        "more fluent",
+        "fluency",
+        "fluently",
+        "fluent"
+       ],
+       "answer": 2,
+       "explanation": "ظرف الحال يصف الفعل"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "We ran out ___ petrol on the motorway.",
+       "options": [
+        "with",
+        "of",
+        "off",
+        "from"
+       ],
+       "answer": 1,
+       "explanation": "run out of = نفد"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ more free time.",
+       "options": [
+        "will have",
+        "had",
+        "am having",
+        "have"
+       ],
+       "answer": 1,
+       "explanation": "wish + ماضٍ بسيط للتمني في الحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "The children enjoyed ___ at the party.",
+       "options": [
+        "themselves",
+        "them",
+        "their",
+        "theirs"
+       ],
+       "answer": 0,
+       "explanation": "enjoy oneself = استمتع"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "It's ten o'clock. You ___ go to bed now.",
+       "options": [
+        "had rather",
+        "better to",
+        "would rather",
+        "had better"
+       ],
+       "answer": 3,
+       "explanation": "had better + مصدر = من الأفضل"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "They ___ their new house next month.",
+       "options": [
+        "are moving into",
+        "have moved into",
+        "had moved into",
+        "moved into"
+       ],
+       "answer": 0,
+       "explanation": "المضارع المستمر لخطة مستقبلية مرتبة"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Can you ___ the children while I go to the shop?",
+       "options": [
+        "look after",
+        "look up",
+        "look into",
+        "look for"
+       ],
+       "answer": 0,
+       "explanation": "look after = يعتني بـ"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "My father used ___ a lot, but he stopped last year.",
+       "options": [
+        "smoke",
+        "to smoke",
+        "smoking",
+        "smoked"
+       ],
+       "answer": 1,
+       "explanation": "used to + مصدر لعادة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "The more you practise, ___ you will become.",
+       "options": [
+        "more better",
+        "better",
+        "the better",
+        "the best"
+       ],
+       "answer": 2,
+       "explanation": "the + مقارن ... the + مقارن"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Rarely ___ such a beautiful sunset.",
+       "options": [
+        "seen I have",
+        "I have seen",
+        "I saw",
+        "have I seen"
+       ],
+       "answer": 3,
+       "explanation": "قلب الفاعل والفعل بعد Rarely"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "You're coming to the meeting, ___?",
+       "options": [
+        "won't you",
+        "aren't you",
+        "are you",
+        "don't you"
+       ],
+       "answer": 1,
+       "explanation": "السؤال الذيلي يعكس الفعل المساعد"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I had my car ___ yesterday.",
+       "options": [
+        "repaired",
+        "to repair",
+        "repairing",
+        "repair"
+       ],
+       "answer": 0,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Actions speak louder than ___.",
+       "options": [
+        "sounds",
+        "voices",
+        "words",
+        "letters"
+       ],
+       "answer": 2,
+       "explanation": "مثل: الأفعال أبلغ من الأقوال"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If I had known about the party, I ___.",
+       "options": [
+        "will come",
+        "would come",
+        "had come",
+        "would have come"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Everybody ___ happy with the results.",
+       "options": [
+        "have been",
+        "was",
+        "are",
+        "were"
+       ],
+       "answer": 1,
+       "explanation": "everybody تأخذ فعلاً مفرداً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The main idea of the passage is ___.",
+       "options": [
+        "the life of the queen bee",
+        "how farmers plant flowers",
+        "the importance of honeybees and the dangers they face",
+        "how honey is produced in factories"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, the queen bee ___.",
+       "options": [
+        "collects food",
+        "protects the hive",
+        "lays eggs",
+        "cleans the hive"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"their\" in \"their most important work\" refers to ___.",
+       "options": [
+        "colonies",
+        "enemies",
+        "flowers",
+        "bees"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The word \"estimate\" in the passage is closest in meaning to ___.",
+       "options": [
+        "calculate roughly",
+        "deny",
+        "prove exactly",
+        "forget"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a reason for the fall in bee numbers?",
+       "options": [
+        "pesticides",
+        "cold weather",
+        "the loss of wild flowers",
+        "disease"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "We can infer from the passage that without bees ___.",
+       "options": [
+        "honey would be cheaper",
+        "there would be less food",
+        "flowers would grow faster",
+        "farmers would not need pesticides"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "The Honeybee",
+      "text": "Honeybees are among the most useful insects in the world. They live in large groups called colonies, and a single colony can contain up to 60,000 bees. Each colony has one queen, whose only job is to lay eggs, while thousands of worker bees collect food, clean the hive and protect it from enemies.\n\nBees are famous for making honey, but their most important work is pollination. As they fly from flower to flower, they carry pollen that plants need to produce fruit and seeds. Scientists estimate that about one third of the food we eat depends on this process.\n\nSadly, bee populations have been falling in many countries because of pesticides, disease and the loss of wild flowers. Many farmers now plant flowers along their fields to give bees a safe place to feed."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "How Coffee Spread Around the World",
+        "How to Make Good Coffee",
+        "Kaldi and His Goats",
+        "Coffee Houses in London"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the legend, Kaldi's goats became energetic after ___.",
+       "options": [
+        "visiting Yemen",
+        "drinking water",
+        "sleeping",
+        "eating red berries"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The writer uses the phrase \"Whether or not the story is true\" because ___.",
+       "options": [
+        "everyone believes the story",
+        "Kaldi wrote the story himself",
+        "the legend may not be historically accurate",
+        "the story comes from a famous book"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"suspicious\" in the passage means ___.",
+       "options": [
+        "very happy",
+        "experienced",
+        "not trusting",
+        "excited"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "In the passage, the opposite of \"popular\" is ___.",
+       "options": [
+        "well-known",
+        "common",
+        "unpopular",
+        "famous"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, coffee houses were places where people ___.",
+       "options": [
+        "met and discussed the news",
+        "traded gold",
+        "grew coffee",
+        "kept goats"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, coffee reached Europe ___.",
+       "options": [
+        "in the seventeenth century",
+        "in the fifteenth century",
+        "in the twentieth century",
+        "before it reached Yemen"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "The Journey of Coffee",
+      "text": "According to a popular legend, coffee was discovered in Ethiopia by a goat herder named Kaldi, who noticed that his goats became very energetic after eating the red berries of a certain bush. Whether or not the story is true, we know that by the fifteenth century coffee was being grown in Yemen.\n\nFrom there it spread to Mecca, Cairo, Damascus and Istanbul, where the first coffee houses opened. These coffee houses quickly became popular meeting places where people played chess, listened to music and discussed the news.\n\nIn the seventeenth century, coffee reached Europe. At first some people were suspicious of the dark drink, but it soon became fashionable, and coffee houses appeared in London, Paris and Vienna. Today coffee is one of the most traded products in the world, and more than two billion cups are drunk every day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I don't know where ___.",
+       "options": [
+        "lives she",
+        "does she live",
+        "she does live",
+        "she lives"
+       ],
+       "answer": 3,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The teacher made us ___ the exercise again.",
+       "options": [
+        "done",
+        "do",
+        "doing",
+        "to do"
+       ],
+       "answer": 1,
+       "explanation": "make + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "She is interested ___.",
+       "options": [
+        "in learning Spanish",
+        "to learning Spanish",
+        "on learning Spanish",
+        "in learn Spanish"
+       ],
+       "answer": 0,
+       "explanation": "interested in + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "He apologised ___.",
+       "options": [
+        "about late",
+        "for being late",
+        "to be late",
+        "for be late"
+       ],
+       "answer": 1,
+       "explanation": "apologise for + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "I can't decide ___.",
+       "options": [
+        "which dress to buy",
+        "to buy which dress",
+        "which dress buying",
+        "buy which dress"
+       ],
+       "answer": 0,
+       "explanation": "أداة استفهام + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ it was raining, we went for a walk.",
+       "options": [
+        "So",
+        "Unless",
+        "Because",
+        "Although"
+       ],
+       "answer": 3,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "He studied hard, ___ he passed the exam easily.",
+       "options": [
+        "because",
+        "but",
+        "although",
+        "so"
+       ],
+       "answer": 3,
+       "explanation": "so للنتيجة"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "Take an umbrella ___ it rains.",
+       "options": [
+        "although",
+        "unless",
+        "in case",
+        "so that"
+       ],
+       "answer": 2,
+       "explanation": "in case = تحسّباً لـ"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "Each of the students have a dictionary on the desk today.",
+       "parts": [
+        {
+         "text": "Each",
+         "seg": 0
+        },
+        {
+         "text": " of the students "
+        },
+        {
+         "text": "have",
+         "seg": 1
+        },
+        {
+         "text": " a dictionary "
+        },
+        {
+         "text": "on",
+         "seg": 2
+        },
+        {
+         "text": " the desk "
+        },
+        {
+         "text": "today",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Each",
+        "have",
+        "on",
+        "today"
+       ],
+       "answer": 1,
+       "explanation": "Each of + جمع يأخذ فعلاً مفرداً: has"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "She don't like getting up early.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "don't",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "like",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "getting up",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "early",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "don't",
+        "like",
+        "getting up",
+        "early"
+       ],
+       "answer": 0,
+       "explanation": "الفاعل مفرد: doesn't"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "I have seen that film two weeks ago with my brother.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "have seen",
+         "seg": 0
+        },
+        {
+         "text": " that film "
+        },
+        {
+         "text": "two weeks",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "ago",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "with",
+         "seg": 3
+        },
+        {
+         "text": " my brother."
+        }
+       ],
+       "options": [
+        "have seen",
+        "two weeks",
+        "ago",
+        "with"
+       ],
+       "answer": 0,
+       "explanation": "ago تأتي مع الماضي البسيط: saw"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "He is the most tall boy in the class.",
+       "parts": [
+        {
+         "text": "He is "
+        },
+        {
+         "text": "the",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "most tall",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "boy",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 3
+        },
+        {
+         "text": " the class."
+        }
+       ],
+       "options": [
+        "the",
+        "most tall",
+        "boy",
+        "in"
+       ],
+       "answer": 1,
+       "explanation": "الصفة القصيرة: the tallest"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

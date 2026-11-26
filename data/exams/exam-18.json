@@ -1,0 +1,1052 @@
+{
+ "id": 18,
+ "slug": "exam-18",
+ "title": "Model 18",
+ "titleAr": "النموذج 18",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Excuse me, are you waiting for the bus too?",
+       "options": [
+        "Yes, I'm too.",
+        "No, I'm a bus.",
+        "Yes, it should be here any minute.",
+        "The bus is red."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "I'd like to return this shirt. It's too small.",
+       "options": [
+        "Do you have the receipt?",
+        "Enjoy it.",
+        "You're welcome.",
+        "Yes, it's small."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "What are you doing this weekend?",
+       "options": [
+        "At the weekend.",
+        "Yes, I am.",
+        "I'm going to visit my grandparents.",
+        "I did nothing."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Mind if I join you?",
+       "options": [
+        "Not at all. Please sit down.",
+        "No, I mind.",
+        "Yes, join.",
+        "I'm joining."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "I've finished my exams at last!",
+       "options": [
+        "Well done! You must be relieved.",
+        "Good luck!",
+        "What a pity!",
+        "Get well soon."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "What's the best way to get to Latakia?",
+       "options": [
+        "It's on the coast.",
+        "Yes, it is.",
+        "I think the train is the best.",
+        "It's very beautiful."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "She's not in right now. Can I take a message?",
+       "options": [
+        "No, it's my message.",
+        "I'm calling.",
+        "Yes, please ask her to call me back.",
+        "Yes, take it."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Is it OK to take photos here?",
+       "options": [
+        "Yes, it's a photo.",
+        "I'm afraid not. It's not allowed.",
+        "No, it's OK.",
+        "Take it."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "You look worried. What's up?",
+       "options": [
+        "I can't find my car keys.",
+        "I'm up.",
+        "Nothing up.",
+        "The sky is up."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "Which floor is your office on?",
+       "options": [
+        "It's a big office.",
+        "On Monday.",
+        "By lift.",
+        "The fifth floor."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ often does the bus come? — Every twenty minutes.",
+       "options": [
+        "Which",
+        "When",
+        "How",
+        "What"
+       ],
+       "answer": 2,
+       "explanation": "How often للتكرار"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "___ Nile is the longest river in Africa.",
+       "options": [
+        "A",
+        "The",
+        "An",
+        "(no article)"
+       ],
+       "answer": 1,
+       "explanation": "the مع أسماء الأنهار"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I'm meeting her ___ the afternoon.",
+       "options": [
+        "on",
+        "by",
+        "in",
+        "at"
+       ],
+       "answer": 2,
+       "explanation": "in the afternoon"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "We ___ television when the earthquake happened.",
+       "options": [
+        "have watched",
+        "watched",
+        "were watching",
+        "watch"
+       ],
+       "answer": 2,
+       "explanation": "الماضي المستمر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If she ___ in Damascus, she would visit us more often.",
+       "options": [
+        "will live",
+        "lives",
+        "living",
+        "lived"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Which is ___, gold or silver?",
+       "options": [
+        "most valuable",
+        "more valuable",
+        "the most valuable",
+        "valuabler"
+       ],
+       "answer": 1,
+       "explanation": "المقارنة بين اثنين"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "This book ___ into twenty languages.",
+       "options": [
+        "has been translated",
+        "translated",
+        "is translating",
+        "has translated"
+       ],
+       "answer": 0,
+       "explanation": "المضارع التام المبني للمجهول"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She asked me ___ I was from.",
+       "options": [
+        "where",
+        "that",
+        "what",
+        "whether"
+       ],
+       "answer": 0,
+       "explanation": "where ... from للسؤال عن الأصل"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There are ___ students in the class than last year.",
+       "options": [
+        "fewer",
+        "a little",
+        "little",
+        "less"
+       ],
+       "answer": 0,
+       "explanation": "fewer مع المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ be quiet in the library.",
+       "options": [
+        "mustn't",
+        "must",
+        "needn't",
+        "might not"
+       ],
+       "answer": 1,
+       "explanation": "must للإلزام"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "He admitted ___ the money.",
+       "options": [
+        "taking",
+        "take",
+        "to take",
+        "took"
+       ],
+       "answer": 0,
+       "explanation": "admit + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "Do you know anyone ___ speaks Chinese?",
+       "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+       ],
+       "answer": 0,
+       "explanation": "who للعاقل في موقع الفاعل"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "It was ___ an interesting lecture that nobody left.",
+       "options": [
+        "such",
+        "very",
+        "so",
+        "too"
+       ],
+       "answer": 0,
+       "explanation": "such + an + صفة + اسم"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "She ___ already ___ when I arrived.",
+       "options": [
+        "had / left",
+        "has / left",
+        "was / leaving",
+        "is / left"
+       ],
+       "answer": 0,
+       "explanation": "الماضي التام لحدث سبق آخر"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Some of the information ___ wrong.",
+       "options": [
+        "have been",
+        "was",
+        "were",
+        "are"
+       ],
+       "answer": 1,
+       "explanation": "information غير معدود: فعل مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He was ___ injured in the crash.",
+       "options": [
+        "serious",
+        "more serious",
+        "seriousness",
+        "seriously"
+       ],
+       "answer": 3,
+       "explanation": "ظرف يصف الصفة"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "I'm not keen ___ horror films.",
+       "options": [
+        "on",
+        "at",
+        "of",
+        "in"
+       ],
+       "answer": 0,
+       "explanation": "keen on"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "If only it ___ so cold!",
+       "options": [
+        "isn't",
+        "hasn't been",
+        "won't be",
+        "weren't"
+       ],
+       "answer": 3,
+       "explanation": "If only + ماضٍ للحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Please make ___ at home, everyone.",
+       "options": [
+        "you",
+        "yours",
+        "yourselves",
+        "your"
+       ],
+       "answer": 2,
+       "explanation": "make yourselves at home = خذوا راحتكم"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ call the police. It's an emergency!",
+       "options": [
+        "mustn't",
+        "should",
+        "needn't",
+        "don't have to"
+       ],
+       "answer": 1,
+       "explanation": "should للنصيحة"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "I can't come on Friday. I ___ my aunt in Hama.",
+       "options": [
+        "have visited",
+        "visit",
+        "visited",
+        "am visiting"
+       ],
+       "answer": 3,
+       "explanation": "المضارع المستمر لخطة مستقبلية"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "The plane ___ on time.",
+       "options": [
+        "took on",
+        "took in",
+        "took over",
+        "took off"
+       ],
+       "answer": 3,
+       "explanation": "take off = أقلعت"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I ___ walk to school when I was a child.",
+       "options": [
+        "am used to",
+        "was used",
+        "use to",
+        "used to"
+       ],
+       "answer": 3,
+       "explanation": "used to لعادة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "He is the ___ man in the village.",
+       "options": [
+        "richer",
+        "most rich",
+        "richest",
+        "rich"
+       ],
+       "answer": 2,
+       "explanation": "صيغة التفضيل لصفة قصيرة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "On no account ___ this button.",
+       "options": [
+        "press you",
+        "you press",
+        "you should press",
+        "should you press"
+       ],
+       "answer": 3,
+       "explanation": "قلب بعد On no account"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "They haven't arrived yet, ___?",
+       "options": [
+        "haven't they",
+        "did they",
+        "are they",
+        "have they"
+       ],
+       "answer": 3,
+       "explanation": "جملة منفية ← سؤال ذيلي مثبت"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "She had her portrait ___ by a famous artist.",
+       "options": [
+        "painting",
+        "to paint",
+        "paint",
+        "painted"
+       ],
+       "answer": 3,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Strike while the iron is ___.",
+       "options": [
+        "cold",
+        "warm",
+        "hot",
+        "heavy"
+       ],
+       "answer": 2,
+       "explanation": "مثل: اغتنم الفرصة"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If you hadn't helped me, I ___ the work.",
+       "options": [
+        "won't finish",
+        "didn't finish",
+        "wouldn't finish",
+        "wouldn't have finished"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Her jeans ___ new.",
+       "options": [
+        "was",
+        "are",
+        "is",
+        "has been"
+       ],
+       "answer": 1,
+       "explanation": "jeans جمع دائماً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the positive and negative effects of tourism",
+        "how to become a tour guide",
+        "the history of hotels",
+        "buying souvenirs"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, tourism helps local businesses because visitors ___.",
+       "options": [
+        "work in hotels",
+        "pay taxes only",
+        "spend money",
+        "build houses"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"souvenirs\" probably means ___.",
+       "options": [
+        "things bought to remember a place",
+        "kinds of transport",
+        "local people",
+        "hotel rooms"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, \"overtourism\" happens when ___.",
+       "options": [
+        "tourists stay at home",
+        "there are no tourists",
+        "hotels are cheap",
+        "there are too many tourists"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a way to manage overtourism?",
+       "options": [
+        "charging entrance fees",
+        "building more airports",
+        "limiting the number of visitors",
+        "encouraging responsible tourism"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"To manage it\" refers to ___.",
+       "options": [
+        "a city",
+        "an entrance fee",
+        "overtourism",
+        "the environment"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Tourism: A Double-Edged Sword",
+      "text": "Tourism is one of the world's largest industries, providing jobs for millions of people. When visitors come to a country, they spend money on hotels, restaurants, transport and souvenirs, which helps local businesses grow. Tourism can also encourage governments to protect historic sites and natural areas, because these attract visitors.\n\nHowever, too many tourists can cause problems. In some popular cities, local people complain that rents have risen and that the historic centre has become too crowded. Large numbers of visitors can damage ancient buildings and harm the environment. This problem is known as \"overtourism\".\n\nTo manage it, some places now limit the number of visitors per day or charge entrance fees. Experts also encourage \"responsible tourism\", which means respecting local cultures, using local services and leaving places as clean as you found them."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Soldiers of the North",
+        "Facts and Myths about the Great Wall",
+        "The Ming Dynasty",
+        "Travelling to the Moon"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, most of the wall seen today was built ___.",
+       "options": [
+        "in the seventh century BC",
+        "by modern engineers",
+        "in the twentieth century",
+        "during the Ming dynasty"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "According to the passage, the main purpose of the wall was ___.",
+       "options": [
+        "to send messages to the Moon",
+        "to mark the border with the sea",
+        "to attract tourists",
+        "to protect China from attacks"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "How did soldiers send warning signals at night?",
+       "options": [
+        "using smoke",
+        "using fire",
+        "using drums",
+        "using flags"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"myth\" is closest in meaning to ___.",
+       "options": [
+        "a false belief",
+        "an old wall",
+        "a true fact",
+        "a long journey"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, the Great Wall ___.",
+       "options": [
+        "is 2,000 kilometres long",
+        "cannot be seen from the Moon with the naked eye",
+        "is in perfect condition",
+        "is one single wall"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"parts of it are in poor condition\" refers to ___.",
+       "options": [
+        "the world",
+        "the weather",
+        "the wall",
+        "the Moon"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "The Great Wall of China",
+      "text": "The Great Wall of China is not a single wall but a series of walls and fortifications built over a period of about 2,000 years. The earliest sections were built as early as the seventh century BC, but most of the wall that visitors see today was built during the Ming dynasty, between the fourteenth and seventeenth centuries.\n\nIts main purpose was to protect China from attacks by groups from the north. Soldiers on the watchtowers could send warning signals using smoke during the day and fire at night. The total length of all the sections is more than 20,000 kilometres.\n\nContrary to a popular myth, the wall cannot be seen from the Moon with the naked eye. Today it is one of the most visited monuments in the world, but parts of it are in poor condition because of weather and human activity."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Ask him what time ___.",
+       "options": [
+        "does the film start",
+        "starts the film",
+        "the film starts",
+        "the film does start"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The doctor advised him ___ smoking.",
+       "options": [
+        "giving up",
+        "gave up",
+        "give up",
+        "to give up"
+       ],
+       "answer": 3,
+       "explanation": "advise + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He is ashamed ___.",
+       "options": [
+        "about his behaviour",
+        "for his behaviour",
+        "of his behaviour",
+        "with his behaviour"
+       ],
+       "answer": 2,
+       "explanation": "ashamed of"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "Do you enjoy ___ in the rain?",
+       "options": [
+        "walked",
+        "walking",
+        "to walk",
+        "walk"
+       ],
+       "answer": 1,
+       "explanation": "enjoy + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "I was the only one ___.",
+       "options": [
+        "to notice the mistake",
+        "noticed the mistake",
+        "to noticing the mistake",
+        "notice the mistake"
+       ],
+       "answer": 0,
+       "explanation": "the only one + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ she was very tired, she continued to work.",
+       "options": [
+        "Unless",
+        "Though",
+        "Because",
+        "So"
+       ],
+       "answer": 1,
+       "explanation": "Though للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "He doesn't eat meat, ___ he does eat fish.",
+       "options": [
+        "or",
+        "but",
+        "so",
+        "because"
+       ],
+       "answer": 1,
+       "explanation": "but للاستدراك"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "Hurry up, ___ you'll miss the bus.",
+       "options": [
+        "but",
+        "or",
+        "because",
+        "and"
+       ],
+       "answer": 1,
+       "explanation": "or = وإلا"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "Me and my brother are going to Homs.",
+       "parts": [
+        {
+         "text": "Me and my brother",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "are",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "going",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 3
+        },
+        {
+         "text": " Homs."
+        }
+       ],
+       "options": [
+        "Me and my brother",
+        "are",
+        "going",
+        "to"
+       ],
+       "answer": 0,
+       "explanation": "في موقع الفاعل: My brother and I"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "I have never went to Egypt.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "have",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "never",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "went",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 3
+        },
+        {
+         "text": " Egypt."
+        }
+       ],
+       "options": [
+        "have",
+        "never",
+        "went",
+        "to"
+       ],
+       "answer": 2,
+       "explanation": "المضارع التام: have never been"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "I can't to come to the party.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "can't",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to come",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 3
+        },
+        {
+         "text": " party."
+        }
+       ],
+       "options": [
+        "can't",
+        "to come",
+        "to",
+        "the"
+       ],
+       "answer": 1,
+       "explanation": "بعد can't يأتي المصدر بدون to"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "He is the man which helped me.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "man",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "which",
+         "seg": 3
+        },
+        {
+         "text": " helped me."
+        }
+       ],
+       "options": [
+        "is",
+        "the",
+        "man",
+        "which"
+       ],
+       "answer": 3,
+       "explanation": "للعاقل نستخدم who"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

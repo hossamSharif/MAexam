@@ -1,0 +1,1049 @@
+{
+ "id": 12,
+ "slug": "exam-12",
+ "title": "Model 12",
+ "titleAr": "النموذج 12",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Excuse me, is this the way to the museum?",
+       "options": [
+        "Yes, it's a museum.",
+        "Yes, just keep walking straight.",
+        "No, it's open.",
+        "The museum is old."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "How about a cup of tea?",
+       "options": [
+        "That sounds lovely.",
+        "About tea.",
+        "Yes, I'm a cup.",
+        "I don't know how."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "I'm terribly sorry. I forgot your birthday.",
+       "options": [
+        "You're welcome.",
+        "Happy birthday!",
+        "Congratulations!",
+        "Never mind. It's not important."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Can you come to my party on Saturday?",
+       "options": [
+        "Saturday is a day.",
+        "I'm afraid I can't. I'm working.",
+        "Yes, I come party.",
+        "No, I'm Saturday."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Is there anything I can do to help?",
+       "options": [
+        "No, I'm anything.",
+        "Yes, you can do.",
+        "Could you set the table, please?",
+        "Help yourself."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "How old is your daughter?",
+       "options": [
+        "She's just turned seven.",
+        "She's at school.",
+        "She's fine.",
+        "She's very tall."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "I've got an exam tomorrow.",
+       "options": [
+        "Well done!",
+        "Congratulations!",
+        "Have a nice holiday.",
+        "Good luck! I'm sure you'll do well."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Do you like living in the city?",
+       "options": [
+        "No, I like.",
+        "The city is big.",
+        "Yes, I live.",
+        "Yes, but it's a bit noisy."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Could I have the bill, please?",
+       "options": [
+        "You're welcome.",
+        "Certainly, sir. Here you are.",
+        "Yes, you could have.",
+        "Yes, it's a bill."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "What do you usually do at the weekend?",
+       "options": [
+        "I usually visit my family.",
+        "Yes, I usually do.",
+        "At the weekend.",
+        "I did my homework."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ is the weather like in summer?",
+       "options": [
+        "How",
+        "Who",
+        "What",
+        "Which"
+       ],
+       "answer": 2,
+       "explanation": "What is ... like? للسؤال عن الوصف"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "She plays ___ piano very well.",
+       "options": [
+        "an",
+        "a",
+        "(no article)",
+        "the"
+       ],
+       "answer": 3,
+       "explanation": "the مع الآلات الموسيقية"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "The shop is open ___ 9 a.m. ___ 6 p.m.",
+       "options": [
+        "since / to",
+        "at / until",
+        "from / to",
+        "in / by"
+       ],
+       "answer": 2,
+       "explanation": "from ... to"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Look! The children ___ in the garden.",
+       "options": [
+        "played",
+        "have play",
+        "play",
+        "are playing"
+       ],
+       "answer": 3,
+       "explanation": "Look! تدل على المضارع المستمر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "I would help you if I ___ time.",
+       "options": [
+        "had",
+        "have",
+        "will have",
+        "had had"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "She is ___ person I know.",
+       "options": [
+        "kinder",
+        "the kinder",
+        "the kindest",
+        "kindest"
+       ],
+       "answer": 2,
+       "explanation": "the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The results ___ next week.",
+       "options": [
+        "will be announced",
+        "will announce",
+        "announce",
+        "are announcing"
+       ],
+       "answer": 0,
+       "explanation": "المبني للمجهول في المستقبل"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She asked, \"Have you eaten?\" → She asked if I ___.",
+       "options": [
+        "have eaten",
+        "eat",
+        "had eaten",
+        "ate"
+       ],
+       "answer": 2,
+       "explanation": "الكلام المنقول: المضارع التام يصبح ماضياً تاماً"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "I've got ___ homework to do tonight.",
+       "options": [
+        "a lot of",
+        "few",
+        "a few",
+        "many"
+       ],
+       "answer": 0,
+       "explanation": "homework غير معدود: a lot of"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ touch that wire! It's dangerous.",
+       "options": [
+        "could",
+        "don't have to",
+        "mustn't",
+        "needn't"
+       ],
+       "answer": 2,
+       "explanation": "mustn't للمنع"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "She is used to ___ in a big city.",
+       "options": [
+        "be living",
+        "living",
+        "live",
+        "lived"
+       ],
+       "answer": 1,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The man ___ car you hit is very angry.",
+       "options": [
+        "which",
+        "who",
+        "that",
+        "whose"
+       ],
+       "answer": 3,
+       "explanation": "whose للملكية"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "It's ___ hot today to go out.",
+       "options": [
+        "enough",
+        "such",
+        "so much",
+        "too"
+       ],
+       "answer": 3,
+       "explanation": "too + صفة + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ never ___ such a big building before.",
+       "options": [
+        "did / see",
+        "have / seen",
+        "had / saw",
+        "have / saw"
+       ],
+       "answer": 1,
+       "explanation": "never ... before مع المضارع التام"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Neither of my parents ___ English.",
+       "options": [
+        "are speaking",
+        "speak",
+        "have spoken",
+        "speaks"
+       ],
+       "answer": 3,
+       "explanation": "Neither of تأخذ فعلاً مفرداً"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He ___ ever eats meat. He's almost vegetarian.",
+       "options": [
+        "hardly",
+        "hard",
+        "harder",
+        "hardest"
+       ],
+       "answer": 0,
+       "explanation": "hardly ever = نادراً جداً"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "I'm looking ___ my glasses. Have you seen them?",
+       "options": [
+        "up",
+        "at",
+        "after",
+        "for"
+       ],
+       "answer": 3,
+       "explanation": "look for = يبحث عن"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish my neighbours ___ so loud.",
+       "options": [
+        "weren't",
+        "won't be",
+        "haven't been",
+        "aren't"
+       ],
+       "answer": 0,
+       "explanation": "wish + ماضٍ للتمني في الحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "They introduced ___ to the new manager.",
+       "options": [
+        "them",
+        "themselves",
+        "their",
+        "theirs"
+       ],
+       "answer": 1,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "I ___ swim when I was five.",
+       "options": [
+        "must",
+        "might",
+        "can",
+        "could"
+       ],
+       "answer": 3,
+       "explanation": "could للقدرة في الماضي"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "When you arrive, we ___ lunch.",
+       "options": [
+        "will be having",
+        "had",
+        "were having",
+        "have had"
+       ],
+       "answer": 0,
+       "explanation": "المستقبل المستمر"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "The firefighters managed to ___ the fire.",
+       "options": [
+        "put out",
+        "put off",
+        "put up",
+        "put on"
+       ],
+       "answer": 0,
+       "explanation": "put out = أطفأ"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "She ___ be very shy, but now she's very confident.",
+       "options": [
+        "used to",
+        "is used to",
+        "uses to",
+        "was using to"
+       ],
+       "answer": 0,
+       "explanation": "used to لحالة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "Which is ___, a cheetah or a lion?",
+       "options": [
+        "the fastest",
+        "more fast",
+        "fastest",
+        "faster"
+       ],
+       "answer": 3,
+       "explanation": "المقارنة بين اثنين"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Only after the exam ___ how easy it was.",
+       "options": [
+        "I realised",
+        "realised I",
+        "I did realise",
+        "did I realise"
+       ],
+       "answer": 3,
+       "explanation": "قلب بعد Only after"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "He works hard, ___?",
+       "options": [
+        "isn't he",
+        "does he",
+        "don't he",
+        "doesn't he"
+       ],
+       "answer": 3,
+       "explanation": "المضارع البسيط مع he ← doesn't he"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "We had our photo ___ at the wedding.",
+       "options": [
+        "taken",
+        "take",
+        "taking",
+        "to take"
+       ],
+       "answer": 0,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Two heads are better than ___.",
+       "options": [
+        "none",
+        "two",
+        "one",
+        "once"
+       ],
+       "answer": 2,
+       "explanation": "مثل: رأيان خير من رأي"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If I had seen the sign, I ___.",
+       "options": [
+        "would stop",
+        "will stop",
+        "would have stopped",
+        "had stopped"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Her advice ___ very helpful.",
+       "options": [
+        "are",
+        "have been",
+        "was",
+        "were"
+       ],
+       "answer": 2,
+       "explanation": "advice غير معدود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the history of credit cards",
+        "the benefits and risks of shopping online",
+        "how to open a shop",
+        "why furniture is expensive"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, reviews can help customers ___.",
+       "options": [
+        "avoid paying",
+        "make better decisions",
+        "try on clothes",
+        "get free delivery"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"disappointed\" is closest in meaning to ___.",
+       "options": [
+        "unhappy because something is not as expected",
+        "very excited",
+        "surprised and pleased",
+        "angry with themselves"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The word \"fraud\" is closest in meaning to ___.",
+       "options": [
+        "fast delivery",
+        "a low price",
+        "cheating to get money",
+        "a kind of website"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT recommended by experts?",
+       "options": [
+        "sending passwords by email",
+        "checking for \"https\"",
+        "buying from well-known websites",
+        "buying from trusted sellers"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "The word \"them\" in \"before buying them\" refers to ___.",
+       "options": [
+        "websites",
+        "criminals",
+        "products",
+        "customers"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Shopping with a Click",
+      "text": "Online shopping has grown enormously over the past twenty years. With just a few clicks, customers can buy almost anything, from books and clothes to furniture and food, and have it delivered to their door. Shopping online saves time, and it is easy to compare prices from different sellers. Many websites also show reviews written by other buyers, which can help people make better decisions.\n\nHowever, there are some disadvantages. Customers cannot touch or try on products before buying them, so they may be disappointed when the items arrive. There is also the risk of fraud, as criminals sometimes create fake websites to steal credit card details.\n\nTo shop safely, experts recommend buying only from well-known websites, checking that the web address begins with \"https\" and never sharing passwords by email."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "How Fishing Nets Are Made",
+        "Swimming Safely",
+        "Sounds Under Water",
+        "Clever Creatures of the Sea"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, a dolphin's \"signature whistle\" works like ___.",
+       "options": [
+        "a name",
+        "a map",
+        "an alarm",
+        "a song"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"pods\" refers to ___.",
+       "options": [
+        "sounds",
+        "groups of dolphins",
+        "types of fish",
+        "fishing nets"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, dolphins use echolocation to ___.",
+       "options": [
+        "play with seaweed",
+        "jump out of the water",
+        "find food",
+        "help swimmers"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"locate\" is closest in meaning to ___.",
+       "options": [
+        "eat",
+        "frighten",
+        "follow",
+        "find"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, what are scientists NOT sure about?",
+       "options": [
+        "what dolphins eat",
+        "why dolphins help swimmers",
+        "how dolphins communicate",
+        "where dolphins live"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, many dolphins die because ___.",
+       "options": [
+        "they are caught accidentally in fishing nets",
+        "the water is too dark",
+        "they eat seaweed",
+        "they jump too high"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "Clever Creatures of the Sea",
+      "text": "Dolphins are often considered among the most intelligent animals on the planet. They live in groups called pods and communicate with each other using clicks, whistles and body movements. Each dolphin even seems to have its own \"signature whistle\", which works like a name.\n\nDolphins find their food using echolocation: they send out sounds and listen for the echoes that bounce back from objects around them. This allows them to locate fish even in dark or muddy water.\n\nDolphins are also known for their playful behaviour. They often jump out of the water, ride on waves and play with seaweed. There are many stories of dolphins helping swimmers in trouble, although scientists are not sure why they do this. Unfortunately, thousands of dolphins die every year after being caught accidentally in fishing nets."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Does anyone know whose ___?",
+       "options": [
+        "is this bag",
+        "this bag is it",
+        "bag this is",
+        "bag is this"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: whose + اسم + فاعل + فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "Would you like me ___ you a lift?",
+       "options": [
+        "gave",
+        "to give",
+        "giving",
+        "give"
+       ],
+       "answer": 1,
+       "explanation": "would like + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "The children are excited ___.",
+       "options": [
+        "about go on holiday",
+        "to going on holiday",
+        "about going on holiday",
+        "for going on holiday"
+       ],
+       "answer": 2,
+       "explanation": "excited about + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I can't afford ___.",
+       "options": [
+        "buy a new car",
+        "to buy a new car",
+        "for buying a new car",
+        "buying a new car"
+       ],
+       "answer": 1,
+       "explanation": "afford + to + مصدر"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "She spent the whole day ___.",
+       "options": [
+        "clean the house",
+        "cleaning the house",
+        "cleaned the house",
+        "to clean the house"
+       ],
+       "answer": 1,
+       "explanation": "spend + وقت + فعل بـ ing"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ he had a cold, he went to work.",
+       "options": [
+        "Unless",
+        "Although",
+        "So",
+        "Because"
+       ],
+       "answer": 1,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "It was raining, ___ we stayed at home.",
+       "options": [
+        "because",
+        "unless",
+        "so",
+        "although"
+       ],
+       "answer": 2,
+       "explanation": "so للنتيجة"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "I'll go to the party ___ you come with me.",
+       "options": [
+        "despite",
+        "if",
+        "so",
+        "although"
+       ],
+       "answer": 1,
+       "explanation": "if للشرط"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "He can speak fluently English and French.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "can",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "speak",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "fluently English",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "and",
+         "seg": 3
+        },
+        {
+         "text": " French."
+        }
+       ],
+       "options": [
+        "can",
+        "speak",
+        "fluently English",
+        "and"
+       ],
+       "answer": 2,
+       "explanation": "الظرف يأتي بعد المفعول: speak English fluently"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "He's father is a famous doctor.",
+       "parts": [
+        {
+         "text": "He's",
+         "seg": 0
+        },
+        {
+         "text": " father "
+        },
+        {
+         "text": "is",
+         "seg": 1
+        },
+        {
+         "text": " a "
+        },
+        {
+         "text": "famous",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "doctor",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "He's",
+        "is",
+        "famous",
+        "doctor"
+       ],
+       "answer": 0,
+       "explanation": "صفة الملكية: His"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "She bought a new furnitures.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "bought",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "new",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "furnitures",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "bought",
+        "a",
+        "new",
+        "furnitures"
+       ],
+       "answer": 3,
+       "explanation": "furniture لا تُجمع"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Last year we visit our grandparents.",
+       "parts": [
+        {
+         "text": "Last",
+         "seg": 0
+        },
+        {
+         "text": " year we "
+        },
+        {
+         "text": "visit",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "our",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "grandparents",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Last",
+        "visit",
+        "our",
+        "grandparents"
+       ],
+       "answer": 1,
+       "explanation": "Last year تتطلب الماضي: visited"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

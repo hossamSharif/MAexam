@@ -1,0 +1,1049 @@
+{
+ "id": 8,
+ "slug": "exam-08",
+ "title": "Model 08",
+ "titleAr": "النموذج 08",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Hi, Rami! Long time no see.",
+       "options": [
+        "It's a long time.",
+        "Yes, I see you.",
+        "Yes, it's been ages! How are you?",
+        "No, I can't see."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Can I get you anything?",
+       "options": [
+        "I get it.",
+        "No, I can get.",
+        "Yes, you can get.",
+        "Just a glass of water, please."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "I'm thinking of studying medicine.",
+       "options": [
+        "I'm sorry to hear that.",
+        "Get well soon.",
+        "Medicine is a pill.",
+        "That's a great idea!"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Excuse me, you've dropped your wallet.",
+       "options": [
+        "You're welcome.",
+        "Oh, thank you very much!",
+        "Sorry, it's not a wallet.",
+        "Yes, I dropped."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "He's not here at the moment. Would you like to leave a message?",
+       "options": [
+        "No, I'd like to stay.",
+        "No, I don't message.",
+        "Yes, I leave.",
+        "Yes, please. Tell him Lina called."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "What a lovely dress!",
+       "options": [
+        "Yes, I'm lovely.",
+        "It's a dress.",
+        "You're welcome.",
+        "Thanks. I bought it yesterday."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "How do you get to work?",
+       "options": [
+        "I work hard.",
+        "I usually walk.",
+        "It's very far work.",
+        "At nine o'clock."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "I didn't sleep well last night.",
+       "options": [
+        "Oh dear. Why not?",
+        "Congratulations!",
+        "Sleep well!",
+        "Good night!"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Can you recommend a good restaurant?",
+       "options": [
+        "Try Al-Shami. The food is excellent.",
+        "No, it's a restaurant.",
+        "Yes, I can recommend.",
+        "I'm not hungry."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "I can't swim.",
+       "options": [
+        "Neither can I.",
+        "Neither do I.",
+        "So do I.",
+        "So can I."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ one do you want, the red one or the blue one?",
+       "options": [
+        "Which",
+        "Who",
+        "Whose",
+        "What"
+       ],
+       "answer": 0,
+       "explanation": "Which للاختيار من مجموعة محددة"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "Can you see ___ man over there?",
+       "options": [
+        "this",
+        "that",
+        "those",
+        "these"
+       ],
+       "answer": 1,
+       "explanation": "that للمفرد البعيد"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I'll finish the report ___ Friday.",
+       "options": [
+        "in",
+        "at",
+        "by",
+        "since"
+       ],
+       "answer": 2,
+       "explanation": "by = في موعد أقصاه"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Ali ___ in the library every afternoon.",
+       "options": [
+        "has studying",
+        "studies",
+        "studied",
+        "is studying"
+       ],
+       "answer": 1,
+       "explanation": "المضارع البسيط للعادة"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "What would you do if you ___ a ghost?",
+       "options": [
+        "will see",
+        "see",
+        "saw",
+        "had seen"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "This is the ___ restaurant in town.",
+       "options": [
+        "most bad",
+        "worst",
+        "worse",
+        "baddest"
+       ],
+       "answer": 1,
+       "explanation": "تفضيل bad هو the worst"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "Arabic ___ from right to left.",
+       "options": [
+        "is writing",
+        "writes",
+        "is written",
+        "wrote"
+       ],
+       "answer": 2,
+       "explanation": "المبني للمجهول في المضارع"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She said that she ___ the film the week before.",
+       "options": [
+        "had seen",
+        "will see",
+        "has seen",
+        "sees"
+       ],
+       "answer": 0,
+       "explanation": "الكلام المنقول: الماضي يصبح ماضياً تاماً"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There are ___ people at the meeting, about five or six.",
+       "options": [
+        "little",
+        "much",
+        "a little",
+        "a few"
+       ],
+       "answer": 3,
+       "explanation": "a few مع المعدود بمعنى بعض"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ leave your bags here. It's not safe.",
+       "options": [
+        "don't have to",
+        "needn't",
+        "shouldn't",
+        "shall"
+       ],
+       "answer": 2,
+       "explanation": "shouldn't للنصيحة بعدم الفعل"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "He suggested ___ to the park.",
+       "options": [
+        "went",
+        "go",
+        "going",
+        "to go"
+       ],
+       "answer": 2,
+       "explanation": "suggest + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "This is the house ___ I was born.",
+       "options": [
+        "who",
+        "which",
+        "when",
+        "where"
+       ],
+       "answer": 3,
+       "explanation": "where للمكان"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "The box was ___ heavy for her to carry.",
+       "options": [
+        "too",
+        "very",
+        "so",
+        "enough"
+       ],
+       "answer": 0,
+       "explanation": "too + صفة + for + مفعول + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ in this company since 2018.",
+       "options": [
+        "work",
+        "have worked",
+        "am working",
+        "worked"
+       ],
+       "answer": 1,
+       "explanation": "المضارع التام مع since"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Five kilometres ___ a long way to walk.",
+       "options": [
+        "have been",
+        "were",
+        "are",
+        "is"
+       ],
+       "answer": 3,
+       "explanation": "المسافة تُعامل كوحدة مفردة"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She looked ___ when she heard the bad news.",
+       "options": [
+        "sad",
+        "sadder",
+        "sadly",
+        "sadness"
+       ],
+       "answer": 0,
+       "explanation": "look بمعنى يبدو يتبعها صفة"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "He is famous ___ his novels.",
+       "options": [
+        "by",
+        "of",
+        "with",
+        "for"
+       ],
+       "answer": 3,
+       "explanation": "famous for"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ that. I'm sorry.",
+       "options": [
+        "don't say",
+        "didn't say",
+        "won't say",
+        "hadn't said"
+       ],
+       "answer": 3,
+       "explanation": "wish + ماضٍ تام للندم"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "We should be proud of ___.",
+       "options": [
+        "us",
+        "ourselves",
+        "ours",
+        "our"
+       ],
+       "answer": 1,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ come with us if you don't want to.",
+       "options": [
+        "have",
+        "must",
+        "mustn't",
+        "don't have to"
+       ],
+       "answer": 3,
+       "explanation": "don't have to = لست مضطراً"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "Don't call at eight. We ___ dinner then.",
+       "options": [
+        "will be having",
+        "have",
+        "had",
+        "have had"
+       ],
+       "answer": 0,
+       "explanation": "المستقبل المستمر"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "I ___ an old friend in the market yesterday.",
+       "options": [
+        "ran away",
+        "ran out",
+        "ran over",
+        "ran into"
+       ],
+       "answer": 3,
+       "explanation": "run into = صادف"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "My grandfather ___ get up at five every morning.",
+       "options": [
+        "was used to",
+        "uses",
+        "used to",
+        "is used to"
+       ],
+       "answer": 2,
+       "explanation": "used to لعادة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "The film was ___ than I expected.",
+       "options": [
+        "the boringest",
+        "boringer",
+        "more boring",
+        "most boring"
+       ],
+       "answer": 2,
+       "explanation": "more + صفة طويلة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Never before ___ so frightened.",
+       "options": [
+        "I had felt",
+        "had I felt",
+        "I felt",
+        "felt I"
+       ],
+       "answer": 1,
+       "explanation": "قلب بعد Never before"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "Pass me the sugar, ___?",
+       "options": [
+        "shall we",
+        "do you",
+        "will you",
+        "don't you"
+       ],
+       "answer": 2,
+       "explanation": "بعد فعل الأمر: will you"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "Where did you get your suit ___?",
+       "options": [
+        "made",
+        "making",
+        "to make",
+        "make"
+       ],
+       "answer": 0,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Time is ___.",
+       "options": [
+        "silence",
+        "gold",
+        "money",
+        "silver"
+       ],
+       "answer": 2,
+       "explanation": "مثل: الوقت من ذهب (حرفياً: الوقت مال)"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If he ___ the bus, he would have arrived on time.",
+       "options": [
+        "caught",
+        "catches",
+        "would catch",
+        "had caught"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Ten dollars ___ too much for this book.",
+       "options": [
+        "were",
+        "are",
+        "is",
+        "have been"
+       ],
+       "answer": 2,
+       "explanation": "المبالغ المالية مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the problem of fake news and how to avoid it",
+        "the history of television",
+        "how to become a journalist",
+        "why newspapers are expensive"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, fake news spreads quickly especially when it is ___.",
+       "options": [
+        "shocking or emotional",
+        "long",
+        "boring",
+        "written by experts"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"influence\" is closest in meaning to ___.",
+       "options": [
+        "print",
+        "ignore",
+        "affect",
+        "delete"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT given as a reason for creating fake news?",
+       "options": [
+        "to teach history",
+        "to influence opinions",
+        "to make money",
+        "as a joke"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"once it has started\" refers to ___.",
+       "options": [
+        "a false report",
+        "a website",
+        "a joke",
+        "the world"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "The writer advises readers to ___.",
+       "options": [
+        "trust surprising headlines",
+        "share stories quickly",
+        "check a story before sharing it",
+        "stop using social media"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Fake News",
+      "text": "Today most young people get their news from social media rather than from newspapers or television. This makes information easier to access than ever before, but it also creates a serious problem: fake news. False stories can spread around the world in a few hours, especially when they are shocking or emotional. Some are created as jokes, while others are designed to make money or to influence people's opinions.\n\nBecause many users share stories without checking them, it can be very difficult to stop a false report once it has started. Experts suggest a few simple steps. Before sharing a story, check who published it, look for the same news on trusted websites and be careful with headlines that seem too surprising to be true. Thinking for a few seconds before clicking \"share\" can make a big difference."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Fire from Below: The Two Faces of Volcanoes",
+        "The Roman Empire",
+        "Farming in Iceland",
+        "The Pacific Ocean"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, lava is ___.",
+       "options": [
+        "a kind of gas",
+        "a type of soil",
+        "volcanic ash",
+        "magma that has reached the surface"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "According to the passage, the \"Ring of Fire\" is ___.",
+       "options": [
+        "a Roman town",
+        "an area around the Pacific Ocean",
+        "a type of lava",
+        "a volcano in Italy"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"destructive\" is closest in meaning to ___.",
+       "options": [
+        "very hot",
+        "rare",
+        "very beautiful",
+        "causing great damage"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "According to the passage, what happened to Pompeii?",
+       "options": [
+        "It was destroyed by water.",
+        "It was buried under ash.",
+        "It became a volcano.",
+        "It was moved to another place."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"preserving it almost perfectly\" refers to ___.",
+       "options": [
+        "Pompeii",
+        "the ash",
+        "Italy",
+        "Mount Vesuvius"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, farmers grow crops near volcanoes because ___.",
+       "options": [
+        "the land is cheap",
+        "there is a lot of rain",
+        "the soil is very rich",
+        "the weather is cold"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Volcanoes: Danger and Benefit",
+      "text": "A volcano is an opening in the Earth's surface through which hot melted rock, called magma, gas and ash escape. When magma reaches the surface, it is known as lava. There are about 1,350 potentially active volcanoes in the world, many of them around the edge of the Pacific Ocean in an area known as the \"Ring of Fire\".\n\nVolcanic eruptions can be extremely destructive. In AD 79 the eruption of Mount Vesuvius in Italy buried the Roman town of Pompeii under several metres of ash, preserving it almost perfectly until it was discovered by archaeologists centuries later.\n\nYet volcanoes also bring benefits. Volcanic soil is very rich, so farmers often grow crops on the slopes of volcanoes, and in countries such as Iceland the heat from underground is used to produce electricity."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I asked her when ___.",
+       "options": [
+        "arrives she",
+        "did she arrive",
+        "would she arrive",
+        "she would arrive"
+       ],
+       "answer": 3,
+       "explanation": "السؤال المنقول: لا قلب مع إرجاع الزمن"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "They made him ___ for the broken window.",
+       "options": [
+        "paying",
+        "paid",
+        "pay",
+        "to pay"
+       ],
+       "answer": 2,
+       "explanation": "make + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "My brother is keen ___.",
+       "options": [
+        "to playing tennis",
+        "on playing tennis",
+        "on play tennis",
+        "in playing tennis"
+       ],
+       "answer": 1,
+       "explanation": "keen on + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I'll never forget ___ the Eiffel Tower for the first time.",
+       "options": [
+        "see",
+        "seeing",
+        "to see",
+        "saw"
+       ],
+       "answer": 1,
+       "explanation": "forget + ing لذكرى حدث ماضٍ"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "It took me two hours ___.",
+       "options": [
+        "finishing my homework",
+        "to finish my homework",
+        "for finish my homework",
+        "finish my homework"
+       ],
+       "answer": 1,
+       "explanation": "It took + شخص + وقت + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "I don't like coffee, ___ I'll have tea.",
+       "options": [
+        "although",
+        "so",
+        "because",
+        "unless"
+       ],
+       "answer": 1,
+       "explanation": "so للنتيجة"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "He was not only rich ___ also generous.",
+       "options": [
+        "but",
+        "so",
+        "and",
+        "or"
+       ],
+       "answer": 0,
+       "explanation": "not only ... but also"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ the traffic was heavy, we arrived on time.",
+       "options": [
+        "Despite",
+        "Although",
+        "So",
+        "Because"
+       ],
+       "answer": 1,
+       "explanation": "Although للتناقض"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "She has two brother and one sister.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "has",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "two",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "brother",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "and",
+         "seg": 3
+        },
+        {
+         "text": " one sister."
+        }
+       ],
+       "options": [
+        "has",
+        "two",
+        "brother",
+        "and"
+       ],
+       "answer": 2,
+       "explanation": "بعد two يأتي الجمع: brothers"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "Did you saw the news last night?",
+       "parts": [
+        {
+         "text": "Did",
+         "seg": 0
+        },
+        {
+         "text": " you "
+        },
+        {
+         "text": "saw",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 2
+        },
+        {
+         "text": " news "
+        },
+        {
+         "text": "last",
+         "seg": 3
+        },
+        {
+         "text": " night?"
+        }
+       ],
+       "options": [
+        "Did",
+        "saw",
+        "the",
+        "last"
+       ],
+       "answer": 1,
+       "explanation": "بعد Did يأتي المصدر: see"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "We arrived at the airport two hours lately.",
+       "parts": [
+        {
+         "text": "We "
+        },
+        {
+         "text": "arrived",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "at",
+         "seg": 1
+        },
+        {
+         "text": " the airport "
+        },
+        {
+         "text": "two hours",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "lately",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "arrived",
+        "at",
+        "two hours",
+        "lately"
+       ],
+       "answer": 3,
+       "explanation": "المقصود متأخرين: late"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Peoples in my town are very friendly.",
+       "parts": [
+        {
+         "text": "Peoples",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 1
+        },
+        {
+         "text": " my town "
+        },
+        {
+         "text": "are",
+         "seg": 2
+        },
+        {
+         "text": " very "
+        },
+        {
+         "text": "friendly",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Peoples",
+        "in",
+        "are",
+        "friendly"
+       ],
+       "answer": 0,
+       "explanation": "people جمع بذاتها"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

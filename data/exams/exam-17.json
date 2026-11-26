@@ -1,0 +1,1052 @@
+{
+ "id": 17,
+ "slug": "exam-17",
+ "title": "Model 17",
+ "titleAr": "النموذج 17",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Can you help me? I'm lost.",
+       "options": [
+        "Sure. Where do you want to go?",
+        "Yes, you're lost.",
+        "I lost it.",
+        "No, I'm found."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Do you take sugar in your coffee?",
+       "options": [
+        "Yes, I take coffee.",
+        "Just one spoon, please.",
+        "No, it's sweet coffee.",
+        "I don't drink sugar."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "My computer isn't working.",
+       "options": [
+        "Congratulations!",
+        "It's a computer.",
+        "Have you tried restarting it?",
+        "Good for you."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "How was the traffic?",
+       "options": [
+        "By car.",
+        "Twice.",
+        "Terrible. It took me an hour to get here.",
+        "It was red."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Shall we eat out tonight?",
+       "options": [
+        "No, we eat in.",
+        "Good idea. Let's try the new Italian restaurant.",
+        "I ate.",
+        "Yes, we shall eat."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Could I have a receipt, please?",
+       "options": [
+        "Yes, it's a receipt.",
+        "No, it's mine.",
+        "Of course. Here you are.",
+        "You're welcome."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "I'm sorry, Mr. Adel isn't in today.",
+       "options": [
+        "Congratulations.",
+        "Could you tell him I called?",
+        "Yes, he's out.",
+        "Good for him."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "What does this word mean?",
+       "options": [
+        "Yes, it means.",
+        "I don't mean it.",
+        "It's a long word.",
+        "It means \"very big\"."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Can I see your passport, please?",
+       "options": [
+        "No, I'm a passport.",
+        "Yes, you see.",
+        "It's my passport.",
+        "Yes, here it is."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "It was nice talking to you.",
+       "options": [
+        "Goodbye, nice.",
+        "You're welcome to talk.",
+        "Yes, I talked.",
+        "You too. I hope we meet again."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ are you so happy today? — I got a new job.",
+       "options": [
+        "What",
+        "How",
+        "When",
+        "Why"
+       ],
+       "answer": 3,
+       "explanation": "Why للسؤال عن السبب"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "Damascus is ___ capital of Syria.",
+       "options": [
+        "a",
+        "the",
+        "(no article)",
+        "an"
+       ],
+       "answer": 1,
+       "explanation": "the لشيء واحد محدد"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I've been waiting ___ ten o'clock.",
+       "options": [
+        "at",
+        "since",
+        "for",
+        "from"
+       ],
+       "answer": 1,
+       "explanation": "since مع نقطة البداية"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Every morning she ___ for a run.",
+       "options": [
+        "is going",
+        "goes",
+        "went",
+        "has gone"
+       ],
+       "answer": 1,
+       "explanation": "المضارع البسيط للعادة"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If you mix red and white, you ___ pink.",
+       "options": [
+        "will got",
+        "would get",
+        "get",
+        "got"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الصفري"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "This is ___ expensive hotel in the city.",
+       "options": [
+        "the most",
+        "the more",
+        "most",
+        "more"
+       ],
+       "answer": 0,
+       "explanation": "the most + صفة طويلة"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "A lot of trees ___ down every year.",
+       "options": [
+        "cuts",
+        "are cut",
+        "cut",
+        "are cutting"
+       ],
+       "answer": 1,
+       "explanation": "المبني للمجهول في المضارع"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He said, \"I can swim.\" → He said that he ___ swim.",
+       "options": [
+        "could",
+        "could to",
+        "can to",
+        "can"
+       ],
+       "answer": 0,
+       "explanation": "الكلام المنقول: can تصبح could"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "We have ___ milk. Let's buy some.",
+       "options": [
+        "many",
+        "no",
+        "any",
+        "a few"
+       ],
+       "answer": 1,
+       "explanation": "no = لا يوجد (مع فعل مثبت)"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "I ___ go to the bank today. I have no money.",
+       "options": [
+        "shouldn't",
+        "mustn't",
+        "needn't",
+        "must"
+       ],
+       "answer": 3,
+       "explanation": "must للضرورة"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "They decided ___ a new car.",
+       "options": [
+        "to buy",
+        "buying",
+        "bought",
+        "buy"
+       ],
+       "answer": 0,
+       "explanation": "decide + to + مصدر"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The town ___ I grew up is very small.",
+       "options": [
+        "which",
+        "when",
+        "who",
+        "where"
+       ],
+       "answer": 3,
+       "explanation": "where للمكان"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "This dress is ___ small for me.",
+       "options": [
+        "enough",
+        "too",
+        "so",
+        "such"
+       ],
+       "answer": 1,
+       "explanation": "too = أكثر من اللازم"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ three cups of coffee today.",
+       "options": [
+        "had drunk",
+        "drink",
+        "have drunk",
+        "am drinking"
+       ],
+       "answer": 2,
+       "explanation": "today لم ينتهِ: المضارع التام"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Most of the students ___ from Damascus.",
+       "options": [
+        "has",
+        "is",
+        "was",
+        "are"
+       ],
+       "answer": 3,
+       "explanation": "Most of + جمع: فعل جمع"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She is a ___ driver.",
+       "options": [
+        "careful",
+        "carefulness",
+        "carefully",
+        "care"
+       ],
+       "answer": 0,
+       "explanation": "صفة قبل الاسم"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "Are you aware ___ the risks?",
+       "options": [
+        "of",
+        "on",
+        "with",
+        "about to"
+       ],
+       "answer": 0,
+       "explanation": "aware of"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ rich.",
+       "options": [
+        "will be",
+        "am",
+        "were",
+        "had be"
+       ],
+       "answer": 2,
+       "explanation": "wish + were"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Did they paint the house ___?",
+       "options": [
+        "themselves",
+        "their",
+        "theirs",
+        "them"
+       ],
+       "answer": 0,
+       "explanation": "ضمير انعكاسي للتوكيد"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ eat so much sugar. It's bad for you.",
+       "options": [
+        "don't have to",
+        "needn't",
+        "shouldn't",
+        "can"
+       ],
+       "answer": 2,
+       "explanation": "shouldn't للنصيحة"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "Look at those black clouds! It ___ rain.",
+       "options": [
+        "is going to",
+        "will be",
+        "rains",
+        "is raining"
+       ],
+       "answer": 0,
+       "explanation": "going to للتنبؤ بناءً على دليل"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "He ___ his job because he wanted to travel.",
+       "options": [
+        "gave out",
+        "gave away",
+        "gave in",
+        "gave up"
+       ],
+       "answer": 3,
+       "explanation": "give up = ترك"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I'll never get used ___ so early.",
+       "options": [
+        "get up",
+        "getting up",
+        "to get up",
+        "to getting up"
+       ],
+       "answer": 3,
+       "explanation": "get used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "Your bag is ___ heavier than mine.",
+       "options": [
+        "much",
+        "very",
+        "more",
+        "most"
+       ],
+       "answer": 0,
+       "explanation": "much + صيغة المقارنة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Never in my life ___ so embarrassed.",
+       "options": [
+        "I was",
+        "have I been",
+        "was I been",
+        "I have been"
+       ],
+       "answer": 1,
+       "explanation": "قلب بعد Never"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "Let's not argue, ___?",
+       "options": [
+        "do we",
+        "don't we",
+        "will we",
+        "shall we"
+       ],
+       "answer": 3,
+       "explanation": "Let's ← shall we"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "You should have your teeth ___ regularly.",
+       "options": [
+        "checked",
+        "to check",
+        "check",
+        "checking"
+       ],
+       "answer": 0,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "When in Rome, do as the Romans ___.",
+       "options": [
+        "say",
+        "do",
+        "did",
+        "go"
+       ],
+       "answer": 1,
+       "explanation": "مثل: احترم عادات المكان الذي تزوره"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If we had had a map, we ___ lost.",
+       "options": [
+        "didn't get",
+        "wouldn't have got",
+        "wouldn't get",
+        "won't get"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Physics and chemistry ___ my favourite subjects.",
+       "options": [
+        "are",
+        "has been",
+        "was",
+        "is"
+       ],
+       "answer": 0,
+       "explanation": "فاعلان مرتبطان بـ and: جمع"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the history of computers",
+        "why critics hate entertainment",
+        "how to design a video game",
+        "the possible benefits and risks of video games"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, action games may improve ___.",
+       "options": [
+        "physical strength",
+        "attention and reaction speed",
+        "cooking skills",
+        "spelling"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The phrase \"a more complicated picture\" suggests that ___.",
+       "options": [
+        "critics are completely right",
+        "games are only for artists",
+        "research is very easy",
+        "the effects of games are not simply good or bad"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, doctors have used games to ___.",
+       "options": [
+        "test new medicines",
+        "help patients recover after injuries",
+        "teach medicine",
+        "make patients sleep"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"moderation\" is closest in meaning to ___.",
+       "options": [
+        "avoiding extremes",
+        "complete freedom",
+        "strong punishment",
+        "fast speed"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a possible harm of playing too much?",
+       "options": [
+        "worse school performance",
+        "poor sleep",
+        "poor eyesight",
+        "poor physical health"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Are Video Games Good for You?",
+      "text": "Video games are one of the most popular forms of entertainment in the world, played by people of all ages. Critics have long claimed that games make players lazy and violent, but recent research suggests a more complicated picture.\n\nSome studies show that action games can improve players' attention, reaction speed and ability to follow several things at once. Puzzle and strategy games may develop problem-solving and planning skills, and online games often require teamwork and communication. Doctors have even used specially designed games to help patients recover after injuries.\n\nHowever, the benefits depend on how much and what kind of games people play. Spending many hours a day in front of a screen can harm sleep, school performance and physical health. As with most things, moderation is the key."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "The History of the Sorbonne",
+        "Life in Warsaw",
+        "A Pioneer of Science",
+        "How to Win a Prize"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, why did Marie move to Paris?",
+       "options": [
+        "Women in Poland could not attend university.",
+        "She was offered a job.",
+        "Her family lived there.",
+        "She wanted to meet Pierre."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"invented\" is closest in meaning to ___.",
+       "options": [
+        "created",
+        "translated",
+        "forgot",
+        "refused"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, polonium and radium are ___.",
+       "options": [
+        "universities",
+        "elements",
+        "prizes",
+        "cities"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"which\" in \"which she shared with her husband\" refers to ___.",
+       "options": [
+        "radioactivity",
+        "the element",
+        "the Nobel Prize",
+        "Paris"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "What was special about her second Nobel Prize?",
+       "options": [
+        "It was in physics.",
+        "It was given in 1903.",
+        "It made her the first person to win in two different sciences.",
+        "She shared it with Pierre."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, what caused her health problems?",
+       "options": [
+        "studying mathematics",
+        "winning prizes",
+        "life in Paris",
+        "her work with radioactive materials"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "A Pioneer of Science",
+      "text": "Marie Curie was one of the most famous scientists of the twentieth century. She was born in Warsaw, Poland, in 1867. At that time, women in Poland were not allowed to attend university, so she moved to Paris, where she studied physics and mathematics at the Sorbonne. There she met Pierre Curie, a French scientist, and they married in 1895.\n\nTogether they studied radioactivity, a word Marie herself invented, and discovered two new elements, polonium and radium. In 1903 she became the first woman to win a Nobel Prize, which she shared with her husband and another scientist. In 1911 she won a second Nobel Prize, this time in chemistry, making her the first person to win the prize in two different sciences.\n\nSadly, her long work with radioactive materials damaged her health, and she died in 1934."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Tell me how ___ to the station.",
+       "options": [
+        "I get can",
+        "can I get",
+        "I can get",
+        "get I can"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "I didn't expect him ___ so early.",
+       "options": [
+        "arrived",
+        "arriving",
+        "to arrive",
+        "arrive"
+       ],
+       "answer": 2,
+       "explanation": "expect + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He was surprised ___.",
+       "options": [
+        "of the news",
+        "to the news",
+        "for the news",
+        "at the news"
+       ],
+       "answer": 3,
+       "explanation": "surprised at/by"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I suggest ___ a taxi.",
+       "options": [
+        "taking",
+        "took",
+        "to take",
+        "take"
+       ],
+       "answer": 0,
+       "explanation": "suggest + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "It is too cold ___.",
+       "options": [
+        "for go swimming",
+        "going swimming",
+        "to going swimming",
+        "to go swimming"
+       ],
+       "answer": 3,
+       "explanation": "too + صفة + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ I don't like him, I respect him.",
+       "options": [
+        "Although",
+        "Since",
+        "Unless",
+        "Because"
+       ],
+       "answer": 0,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "You must work hard; ___, you will fail.",
+       "options": [
+        "although",
+        "because",
+        "otherwise",
+        "therefore"
+       ],
+       "answer": 2,
+       "explanation": "otherwise = وإلا"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "I didn't go out ___ it was raining.",
+       "options": [
+        "although",
+        "so",
+        "because",
+        "unless"
+       ],
+       "answer": 2,
+       "explanation": "because للسبب"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "I was boring during the lecture.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "was",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "boring",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "during",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 3
+        },
+        {
+         "text": " lecture."
+        }
+       ],
+       "options": [
+        "was",
+        "boring",
+        "during",
+        "the"
+       ],
+       "answer": 1,
+       "explanation": "للتعبير عن الشعور: bored"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "Can you give me some advices?",
+       "parts": [
+        {
+         "text": "Can you "
+        },
+        {
+         "text": "give",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "me",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "some",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "advices",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "give",
+        "me",
+        "some",
+        "advices"
+       ],
+       "answer": 3,
+       "explanation": "advice لا تُجمع"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "He has been live here for years.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "has",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "been",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "live",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "here",
+         "seg": 3
+        },
+        {
+         "text": " for years."
+        }
+       ],
+       "options": [
+        "has",
+        "been",
+        "live",
+        "here"
+       ],
+       "answer": 2,
+       "explanation": "المضارع التام المستمر: has been living"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Them are my best friends.",
+       "parts": [
+        {
+         "text": "Them",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "are",
+         "seg": 1
+        },
+        {
+         "text": " my "
+        },
+        {
+         "text": "best",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "friends",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Them",
+        "are",
+        "best",
+        "friends"
+       ],
+       "answer": 0,
+       "explanation": "ضمير الفاعل: They"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1049 @@
+{
+ "id": 23,
+ "slug": "exam-23",
+ "title": "Model 23",
+ "titleAr": "النموذج 23",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Hi, I'm new here.",
+       "options": [
+        "Me too, I'm old.",
+        "Welcome! Let me show you around.",
+        "Nice weather.",
+        "Goodbye!"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Can I speak to you for a moment?",
+       "options": [
+        "Speak.",
+        "Yes, a moment.",
+        "Sure. What's on your mind?",
+        "No, I'm a moment."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "I've got a job interview tomorrow.",
+       "options": [
+        "Good luck! I hope it goes well.",
+        "Congratulations on your new job!",
+        "Never mind.",
+        "Get well soon."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Could you lower your voice, please? The baby's sleeping.",
+       "options": [
+        "Oh, sorry. I didn't realise.",
+        "Yes, I could lower.",
+        "Speak up.",
+        "The baby is nice."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "How do I get to the old city?",
+       "options": [
+        "It's very old.",
+        "Take bus number 3 and get off at the last stop.",
+        "By the city.",
+        "You get it."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Can I offer you something to drink?",
+       "options": [
+        "No, I'm drink.",
+        "Just water, thanks.",
+        "I drank.",
+        "Yes, offer."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "We missed you at the meeting.",
+       "options": [
+        "Yes, you did.",
+        "Thank you.",
+        "Sorry, I wasn't feeling well.",
+        "I missed the bus too."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Which size do you need?",
+       "options": [
+        "Yes, I need.",
+        "It's a size.",
+        "Blue.",
+        "Medium, please."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Shall I open the window?",
+       "options": [
+        "I opened.",
+        "Yes, you shall.",
+        "Yes, please. It's very hot in here.",
+        "No, it's a window."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "What's your job?",
+       "options": [
+        "It's a good job.",
+        "I'm doing my job.",
+        "I'm a nurse at the central hospital.",
+        "I work."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ did you spend in Paris? — Two weeks.",
+       "options": [
+        "How often",
+        "How long",
+        "How far",
+        "How much"
+       ],
+       "answer": 1,
+       "explanation": "How long للسؤال عن المدة"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "___ honesty is very important in life.",
+       "options": [
+        "The",
+        "An",
+        "(no article)",
+        "A"
+       ],
+       "answer": 2,
+       "explanation": "لا أداة مع الأسماء المجردة بمعناها العام"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "My birthday is ___ December.",
+       "options": [
+        "on",
+        "by",
+        "at",
+        "in"
+       ],
+       "answer": 3,
+       "explanation": "in مع الأشهر"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Shh! The baby ___.",
+       "options": [
+        "sleeps",
+        "is sleeping",
+        "has slept",
+        "slept"
+       ],
+       "answer": 1,
+       "explanation": "المضارع المستمر لما يحدث الآن"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If I ___ in your position, I would tell the truth.",
+       "options": [
+        "had",
+        "am",
+        "will be",
+        "were"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثاني: were"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Ali is ___ student in the school.",
+       "options": [
+        "the laziest",
+        "lazier",
+        "the lazier",
+        "laziest"
+       ],
+       "answer": 0,
+       "explanation": "the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "Tea ___ in India and Sri Lanka.",
+       "options": [
+        "is producing",
+        "is produced",
+        "produced",
+        "produces"
+       ],
+       "answer": 1,
+       "explanation": "المبني للمجهول في المضارع"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "The manager asked us ___ late.",
+       "options": [
+        "don't be",
+        "not be",
+        "not to be",
+        "to not being"
+       ],
+       "answer": 2,
+       "explanation": "ask + مفعول + not to + مصدر"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There is ___ traffic on the roads today.",
+       "options": [
+        "a lot of",
+        "a few",
+        "many",
+        "few"
+       ],
+       "answer": 0,
+       "explanation": "traffic غير معدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ have told her. It was a secret!",
+       "options": [
+        "needn't",
+        "mustn't",
+        "couldn't",
+        "shouldn't"
+       ],
+       "answer": 3,
+       "explanation": "shouldn't have + تصريف ثالث للوم"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I'll never forget ___ my first salary.",
+       "options": [
+        "receiving",
+        "receive",
+        "received",
+        "to receive"
+       ],
+       "answer": 0,
+       "explanation": "forget + ing لذكرى ماضية"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The man ___ you met yesterday is my uncle.",
+       "options": [
+        "which",
+        "whose",
+        "where",
+        "whom"
+       ],
+       "answer": 3,
+       "explanation": "whom في موقع المفعول"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "She was ___ excited that she couldn't sleep.",
+       "options": [
+        "so",
+        "such",
+        "too",
+        "enough"
+       ],
+       "answer": 0,
+       "explanation": "so + صفة + that"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "It ___ for three days. The streets are flooded.",
+       "options": [
+        "is raining",
+        "rained",
+        "has been raining",
+        "rains"
+       ],
+       "answer": 2,
+       "explanation": "المضارع التام المستمر مع for"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "The news about the accident ___ shocking.",
+       "options": [
+        "are",
+        "were",
+        "have been",
+        "was"
+       ],
+       "answer": 3,
+       "explanation": "news مفردة"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She smiled ___.",
+       "options": [
+        "warm",
+        "warmth",
+        "warmly",
+        "warmer"
+       ],
+       "answer": 2,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "He apologised ___ me for being late.",
+       "options": [
+        "to",
+        "with",
+        "for",
+        "at"
+       ],
+       "answer": 0,
+       "explanation": "apologise to + شخص"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish we ___ a bigger house.",
+       "options": [
+        "are having",
+        "had",
+        "will have",
+        "have"
+       ],
+       "answer": 1,
+       "explanation": "wish + ماضٍ للحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Look at ___ in the mirror!",
+       "options": [
+        "yours",
+        "your",
+        "you",
+        "yourself"
+       ],
+       "answer": 3,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "Passengers ___ fasten their seat belts during take-off.",
+       "options": [
+        "don't have to",
+        "mightn't",
+        "must",
+        "needn't"
+       ],
+       "answer": 2,
+       "explanation": "must للإلزام"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "When I get home, I ___ a long bath.",
+       "options": [
+        "had",
+        "have had",
+        "was having",
+        "am going to have"
+       ],
+       "answer": 3,
+       "explanation": "going to لنية مستقبلية"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "The police are ___ the robbery.",
+       "options": [
+        "looking into",
+        "looking forward",
+        "looking after",
+        "looking up"
+       ],
+       "answer": 0,
+       "explanation": "look into = يحقق في"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "She is used ___ hard.",
+       "options": [
+        "to working",
+        "working",
+        "to work",
+        "work"
+       ],
+       "answer": 0,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "Your English is getting ___.",
+       "options": [
+        "good and good",
+        "better and better",
+        "best and best",
+        "more better"
+       ],
+       "answer": 1,
+       "explanation": "تكرار المقارنة للتدرج"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Never again ___ there!",
+       "options": [
+        "will I go",
+        "go I",
+        "I go",
+        "I will go"
+       ],
+       "answer": 0,
+       "explanation": "قلب بعد Never again"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "Somebody called you, ___?",
+       "options": [
+        "did they",
+        "didn't they",
+        "wasn't it",
+        "didn't he"
+       ],
+       "answer": 1,
+       "explanation": "somebody ← they"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I'm going to get my suit ___.",
+       "options": [
+        "cleaning",
+        "clean",
+        "to clean",
+        "cleaned"
+       ],
+       "answer": 3,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Every dog has its ___.",
+       "options": [
+        "day",
+        "bone",
+        "house",
+        "tail"
+       ],
+       "answer": 0,
+       "explanation": "مثل: لكل إنسان يومه"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If you had worn a coat, you ___ cold.",
+       "options": [
+        "didn't get",
+        "wouldn't get",
+        "wouldn't have got",
+        "won't get"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Twenty minutes ___ enough time to finish.",
+       "options": [
+        "is",
+        "are",
+        "have been",
+        "were"
+       ],
+       "answer": 0,
+       "explanation": "المدة الزمنية كوحدة مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "how the sun was formed",
+        "the dangers of sunlight",
+        "solar energy and its advantages and limitations",
+        "the history of batteries"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, solar panels produce electricity when ___.",
+       "options": [
+        "they are dark",
+        "sunlight falls on them",
+        "it is cloudy",
+        "they are cold"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"renewable\" means that solar energy ___.",
+       "options": [
+        "is very expensive",
+        "produces gases",
+        "is dangerous",
+        "will not run out"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The word \"dramatically\" is closest in meaning to ___.",
+       "options": [
+        "recently",
+        "slightly",
+        "greatly",
+        "slowly"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "According to the passage, what is the \"obvious limitation\" of solar power?",
+       "options": [
+        "It does not work at night.",
+        "It is too expensive.",
+        "It needs a lot of water.",
+        "It produces harmful gases."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "According to the passage, engineers are developing better batteries in order to ___.",
+       "options": [
+        "make panels cheaper",
+        "store extra energy for later use",
+        "produce gases",
+        "stop cloudy weather"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "Power from the Sun",
+      "text": "The sun provides more energy to the Earth in one hour than the whole world uses in a year. Solar power is a way of turning this energy into electricity. The most common method uses solar panels made of special materials that produce an electric current when sunlight falls on them.\n\nSolar energy has many advantages. It is renewable, which means it will not run out, and it produces no harmful gases once the panels are installed. The cost of solar panels has also fallen dramatically over the last decade, making them affordable for many families and businesses.\n\nHowever, solar power has one obvious limitation: it does not work at night, and it produces less electricity on cloudy days. To solve this problem, engineers are developing better batteries that can store the extra energy produced during sunny hours."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "How Dams Are Built",
+        "Deserts of Africa",
+        "The Capital of Sudan",
+        "The River That Gave Life to Egypt"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the White Nile and the Blue Nile meet at ___.",
+       "options": [
+        "the Mediterranean Sea",
+        "Khartoum",
+        "Aswan",
+        "Lake Victoria"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"lifeline\" suggests that the Nile was ___.",
+       "options": [
+        "dangerous",
+        "essential for survival",
+        "unimportant",
+        "a type of fishing line"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, what caused the Nile to flood every summer?",
+       "options": [
+        "the Mediterranean Sea",
+        "the Aswan Dam",
+        "snow in Egypt",
+        "heavy rains in Ethiopia"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"This\" in \"This allowed Egyptian farmers\" refers to ___.",
+       "options": [
+        "the dam",
+        "the desert",
+        "the flood covering the fields with rich soil",
+        "the capital of Sudan"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as an effect of the Aswan High Dam?",
+       "options": [
+        "electricity",
+        "control of floods",
+        "more tourists",
+        "stopping soil from reaching the fields"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "It can be inferred from the passage that the Aswan High Dam ___.",
+       "options": [
+        "increased the floods",
+        "has both advantages and disadvantages",
+        "was built in ancient times",
+        "has no effect on farming"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "The River That Gave Life to Egypt",
+      "text": "The Nile is one of the longest rivers in the world, flowing about 6,650 kilometres through eleven African countries before reaching the Mediterranean Sea. It has two main sources: the White Nile, which begins in the region of Lake Victoria, and the Blue Nile, which starts in Ethiopia. The two rivers meet at Khartoum, the capital of Sudan.\n\nFor thousands of years, the Nile was the lifeline of ancient Egypt. Every summer, heavy rains in Ethiopia caused the river to flood, covering the fields with rich black soil. This allowed Egyptian farmers to grow wheat and other crops in the middle of the desert.\n\nSince the Aswan High Dam was completed in 1970, the floods have been controlled. The dam provides electricity and water for farming, but it has also stopped the natural soil from reaching the fields."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Nobody told me what ___.",
+       "options": [
+        "I should do",
+        "do I should",
+        "should I do",
+        "I do should"
+       ],
+       "answer": 0,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "We need someone ___ us with the move.",
+       "options": [
+        "help",
+        "helped",
+        "helping",
+        "to help"
+       ],
+       "answer": 3,
+       "explanation": "someone + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He was charged ___.",
+       "options": [
+        "of stealing a car",
+        "to steal a car",
+        "for steal a car",
+        "with stealing a car"
+       ],
+       "answer": 3,
+       "explanation": "charged with = اتُّهم رسمياً بـ"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "The students began ___ the questions.",
+       "options": [
+        "to answer",
+        "answer",
+        "answers",
+        "answered"
+       ],
+       "answer": 0,
+       "explanation": "begin + to + مصدر"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "I'm too busy ___.",
+       "options": [
+        "for go out tonight",
+        "go out tonight",
+        "to go out tonight",
+        "going out tonight"
+       ],
+       "answer": 2,
+       "explanation": "too + صفة + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ he worked hard, he didn't get a promotion.",
+       "options": [
+        "Although",
+        "As",
+        "Because",
+        "Since"
+       ],
+       "answer": 0,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "Bring a jacket ___ it gets cold later.",
+       "options": [
+        "although",
+        "in case",
+        "so that",
+        "because"
+       ],
+       "answer": 1,
+       "explanation": "in case = تحسّباً"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ studying, she also works part-time.",
+       "options": [
+        "Although",
+        "Because",
+        "Despite",
+        "Besides"
+       ],
+       "answer": 3,
+       "explanation": "Besides + ing = بالإضافة إلى"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "Mathematic is my favourite subject.",
+       "parts": [
+        {
+         "text": "Mathematic",
+         "seg": 0
+        },
+        {
+         "text": " is "
+        },
+        {
+         "text": "my",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "favourite",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "subject",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Mathematic",
+        "my",
+        "favourite",
+        "subject"
+       ],
+       "answer": 0,
+       "explanation": "اسم المادة: Mathematics"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "Yesterday I didn't saw him at school.",
+       "parts": [
+        {
+         "text": "Yesterday",
+         "seg": 0
+        },
+        {
+         "text": " I "
+        },
+        {
+         "text": "didn't saw",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "him",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "at",
+         "seg": 3
+        },
+        {
+         "text": " school."
+        }
+       ],
+       "options": [
+        "Yesterday",
+        "didn't saw",
+        "him",
+        "at"
+       ],
+       "answer": 1,
+       "explanation": "بعد didn't يأتي المصدر: didn't see"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "This is the best film I have ever saw.",
+       "parts": [
+        {
+         "text": "This is "
+        },
+        {
+         "text": "the",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "best",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "film",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "I have ever saw",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "the",
+        "best",
+        "film",
+        "I have ever saw"
+       ],
+       "answer": 3,
+       "explanation": "المضارع التام: I have ever seen"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "There isn't any milks in the fridge.",
+       "parts": [
+        {
+         "text": "There "
+        },
+        {
+         "text": "isn't",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "any",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "milks",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 3
+        },
+        {
+         "text": " the fridge."
+        }
+       ],
+       "options": [
+        "isn't",
+        "any",
+        "milks",
+        "in"
+       ],
+       "answer": 2,
+       "explanation": "milk غير معدود لا يُجمع"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

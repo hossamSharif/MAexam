@@ -1,0 +1,1049 @@
+{
+ "id": 13,
+ "slug": "exam-13",
+ "title": "Model 13",
+ "titleAr": "النموذج 13",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Do you want to come shopping with me?",
+       "options": [
+        "Yes, I shopping.",
+        "Sure. When are you going?",
+        "I want.",
+        "No, it's a shop."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "I'm afraid the manager is busy right now.",
+       "options": [
+        "You're welcome.",
+        "Congratulations.",
+        "That's OK. I'll wait.",
+        "I'm busy too, thanks."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "What's wrong with your hand?",
+       "options": [
+        "It's my left hand.",
+        "I burnt it while I was cooking.",
+        "I'm fine, and you?",
+        "Nothing is right."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Would you like me to help you with that box?",
+       "options": [
+        "Yes, I would like you.",
+        "Thanks, that's very kind.",
+        "Help it.",
+        "No, it's a box."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "I'm getting married next month!",
+       "options": [
+        "I'm sorry to hear that.",
+        "Never mind.",
+        "Really? That's wonderful news!",
+        "Get well soon."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Can you tell me where the toilets are?",
+       "options": [
+        "They're on the first floor.",
+        "They are clean.",
+        "Yes, I can tell.",
+        "No, they're toilets."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Excuse me, what's the time?",
+       "options": [
+        "It's eleven years.",
+        "Time is money.",
+        "It's Friday.",
+        "It's quarter to eleven."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "I don't understand this question.",
+       "options": [
+        "It's a question.",
+        "Let me explain it to you.",
+        "I don't too.",
+        "Yes, you understand."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "What did you think of the film?",
+       "options": [
+        "I thought yesterday.",
+        "It was brilliant. I loved it.",
+        "It's a film.",
+        "I saw it."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "May I come in?",
+       "options": [
+        "May is a month.",
+        "No, I'm in.",
+        "Yes, of course. Please do.",
+        "Yes, you may come out."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ did you go to Aleppo? — To visit my uncle.",
+       "options": [
+        "How",
+        "Why",
+        "Where",
+        "When"
+       ],
+       "answer": 1,
+       "explanation": "Why للسؤال عن السبب أو الهدف"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "What ___ lovely day!",
+       "options": [
+        "an",
+        "a",
+        "the",
+        "(no article)"
+       ],
+       "answer": 1,
+       "explanation": "What a + صفة + اسم مفرد في التعجب"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "He's been working here ___ three months.",
+       "options": [
+        "during",
+        "ago",
+        "for",
+        "since"
+       ],
+       "answer": 2,
+       "explanation": "for مع المدة"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "The sun ___ in the east.",
+       "options": [
+        "rose",
+        "rises",
+        "is rising",
+        "has risen"
+       ],
+       "answer": 1,
+       "explanation": "المضارع البسيط للحقائق"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If you ___ water to 100°C, it boils.",
+       "options": [
+        "heat",
+        "will heat",
+        "heated",
+        "would heat"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الصفري"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "This is the ___ question in the test.",
+       "options": [
+        "difficultest",
+        "more difficult",
+        "difficult",
+        "most difficult"
+       ],
+       "answer": 3,
+       "explanation": "the most + صفة طويلة"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The streets ___ every day by the city workers.",
+       "options": [
+        "are cleaning",
+        "clean",
+        "cleaned",
+        "are cleaned"
+       ],
+       "answer": 3,
+       "explanation": "المبني للمجهول في المضارع"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "My friend said that she ___ the next day.",
+       "options": [
+        "had left",
+        "will leave",
+        "leaves",
+        "would leave"
+       ],
+       "answer": 3,
+       "explanation": "الكلام المنقول: will تصبح would"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "How ___ people came to the meeting?",
+       "options": [
+        "few",
+        "lot",
+        "many",
+        "much"
+       ],
+       "answer": 2,
+       "explanation": "How many مع المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ be hungry. You've just eaten.",
+       "options": [
+        "must",
+        "can't",
+        "should",
+        "might"
+       ],
+       "answer": 1,
+       "explanation": "can't للاستنتاج المنفي"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "Do you fancy ___ to the cinema tonight?",
+       "options": [
+        "go",
+        "to go",
+        "going",
+        "went"
+       ],
+       "answer": 2,
+       "explanation": "fancy + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The students ___ passed the exam were happy.",
+       "options": [
+        "which",
+        "whose",
+        "whom",
+        "who"
+       ],
+       "answer": 3,
+       "explanation": "who للعاقل"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He didn't run fast ___ to catch the bus.",
+       "options": [
+        "so",
+        "too",
+        "enough",
+        "very"
+       ],
+       "answer": 2,
+       "explanation": "ظرف + enough + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ just ___ my homework. Now I can go out.",
+       "options": [
+        "was / finished",
+        "did / finish",
+        "have / finished",
+        "had / finish"
+       ],
+       "answer": 2,
+       "explanation": "just + المضارع التام لحدث انتهى للتو"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Everybody in my family ___ tea.",
+       "options": [
+        "have liked",
+        "are liking",
+        "likes",
+        "like"
+       ],
+       "answer": 2,
+       "explanation": "everybody مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She was ___ hurt in the accident.",
+       "options": [
+        "badness",
+        "bad",
+        "worse",
+        "badly"
+       ],
+       "answer": 3,
+       "explanation": "ظرف يصف الصفة hurt"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "I'm very grateful ___ your help.",
+       "options": [
+        "to",
+        "for",
+        "with",
+        "of"
+       ],
+       "answer": 1,
+       "explanation": "grateful for + الشيء"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ so much yesterday.",
+       "options": [
+        "hadn't eaten",
+        "don't eat",
+        "didn't eat",
+        "won't eat"
+       ],
+       "answer": 0,
+       "explanation": "wish + ماضٍ تام للندم على الماضي"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "He lives by ___.",
+       "options": [
+        "his",
+        "him",
+        "he",
+        "himself"
+       ],
+       "answer": 3,
+       "explanation": "by himself = وحده"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "I couldn't open the door, so I ___ climb through the window.",
+       "options": [
+        "must",
+        "have to",
+        "should",
+        "had to"
+       ],
+       "answer": 3,
+       "explanation": "had to = اضطررت (ماضي)"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "Don't worry. I ___ you as soon as I get there.",
+       "options": [
+        "will call",
+        "am calling",
+        "call",
+        "called"
+       ],
+       "answer": 0,
+       "explanation": "will لوعد"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "We've ___ of sugar. Can you buy some?",
+       "options": [
+        "run away",
+        "run over",
+        "run out",
+        "run into"
+       ],
+       "answer": 2,
+       "explanation": "run out of = نفد"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "We ___ live in a village before we moved to the city.",
+       "options": [
+        "use to",
+        "are used to",
+        "used to",
+        "were used to"
+       ],
+       "answer": 2,
+       "explanation": "used to لحالة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "My brother is not as tall ___ me.",
+       "options": [
+        "so",
+        "than",
+        "like",
+        "as"
+       ],
+       "answer": 3,
+       "explanation": "not as + صفة + as"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Rarely ___ late for work.",
+       "options": [
+        "does he",
+        "is he",
+        "he is",
+        "he does"
+       ],
+       "answer": 1,
+       "explanation": "قلب بعد Rarely مع be"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "Don't forget to call me, ___?",
+       "options": [
+        "don't you",
+        "shall we",
+        "do you",
+        "will you"
+       ],
+       "answer": 3,
+       "explanation": "بعد الأمر المنفي: will you"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I must get my passport ___.",
+       "options": [
+        "renew",
+        "renewed",
+        "renewing",
+        "to renew"
+       ],
+       "answer": 1,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Absence makes the heart grow ___.",
+       "options": [
+        "fonder",
+        "warmer",
+        "bigger",
+        "stronger"
+       ],
+       "answer": 0,
+       "explanation": "مثل: البعد يزيد الشوق"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If you had told me the truth, I ___ so angry yesterday.",
+       "options": [
+        "won't be",
+        "hadn't been",
+        "wouldn't have been",
+        "wouldn't be"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The equipment ___ very expensive.",
+       "options": [
+        "was",
+        "are",
+        "have been",
+        "were"
+       ],
+       "answer": 0,
+       "explanation": "equipment غير معدود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The main idea of the passage is that exercise ___.",
+       "options": [
+        "is only for athletes",
+        "is good for the brain as well as the body",
+        "causes stress",
+        "is bad for older people"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, when we exercise, the brain receives ___.",
+       "options": [
+        "extra oxygen",
+        "more sugar",
+        "less blood",
+        "less stress"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"mood\" is closest in meaning to ___.",
+       "options": [
+        "the way a person feels",
+        "intelligence",
+        "body weight",
+        "a type of exercise"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "In the study mentioned in the passage, people walked ___.",
+       "options": [
+        "three times a week for a year",
+        "once a week",
+        "every day for a month",
+        "for forty days"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"it is also good for the brain\" refers to ___.",
+       "options": [
+        "the heart",
+        "oxygen",
+        "the study",
+        "exercise"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "According to the passage, experts suggest ___.",
+       "options": [
+        "running a marathon every week",
+        "exercising only at weekends",
+        "avoiding walking",
+        "about thirty minutes of moderate exercise on most days"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "Exercise and the Brain",
+      "text": "We all know that exercise is good for the heart and muscles, but scientists have discovered that it is also good for the brain. When we exercise, our heart pumps more blood, and this brings extra oxygen to the brain. Physical activity also encourages the brain to produce chemicals that improve mood and reduce stress.\n\nIn one study, people who walked for forty minutes three times a week for a year showed improvements in memory. Exercise may even help to protect older people against diseases that affect thinking.\n\nThe good news is that you do not need to be an athlete to enjoy these benefits. Simple activities such as walking, cycling, swimming or dancing are enough. Experts suggest at least thirty minutes of moderate exercise on most days of the week."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Gold in Germany",
+        "The Life of Monks",
+        "Chinese Inventions",
+        "How Printing Changed the World"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, before the fifteenth century books in Europe were ___.",
+       "options": [
+        "copied by hand",
+        "printed in China only",
+        "produced in a day",
+        "very cheap"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"rare\" is closest in meaning to ___.",
+       "options": [
+        "very large",
+        "not common",
+        "easy to read",
+        "modern"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, what was special about Gutenberg's press?",
+       "options": [
+        "It was invented by monks.",
+        "It printed only one page a month.",
+        "It used movable metal letters.",
+        "It was made of gold."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"rapidly\" is closest in meaning to ___.",
+       "options": [
+        "quickly",
+        "carefully",
+        "partly",
+        "slowly"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, one result of cheaper books was that ___.",
+       "options": [
+        "monks lost interest in books",
+        "fewer ideas spread",
+        "paper became expensive",
+        "more people learned to read"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "The last sentence of the passage suggests that ___.",
+       "options": [
+        "Gutenberg was not the first to print with movable type",
+        "China copied Gutenberg",
+        "printing was not useful",
+        "Gutenberg lived in China"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "How Printing Changed the World",
+      "text": "Before the fifteenth century, books in Europe were copied by hand, usually by monks. It could take months to produce a single book, so books were rare and very expensive.\n\nAround 1440, a German goldsmith named Johannes Gutenberg developed a printing press with movable metal letters. These letters could be arranged to form a page, inked and pressed onto paper, and then rearranged for the next page. Gutenberg's press could produce hundreds of pages a day.\n\nPrinting spread rapidly across Europe, and by 1500 millions of books had been printed. As books became cheaper, more people learned to read, and new ideas in science, religion and politics spread faster than ever before. It is worth noting, however, that printing with movable type had already been invented in China centuries earlier."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I can't remember what ___.",
+       "options": [
+        "is her name",
+        "her name it is",
+        "her name is",
+        "does her name"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "Please let me ___ you.",
+       "options": [
+        "helping",
+        "to help",
+        "help",
+        "helped"
+       ],
+       "answer": 2,
+       "explanation": "let + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "I'm sorry ___.",
+       "options": [
+        "for breaking your glasses",
+        "to breaking your glasses",
+        "of breaking your glasses",
+        "for break your glasses"
+       ],
+       "answer": 0,
+       "explanation": "sorry for + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "He kept ___ the same question.",
+       "options": [
+        "asking",
+        "asked",
+        "ask",
+        "to ask"
+       ],
+       "answer": 0,
+       "explanation": "keep + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "Learning English is not as difficult ___.",
+       "options": [
+        "as you think",
+        "as think you",
+        "that you think",
+        "than you think"
+       ],
+       "answer": 0,
+       "explanation": "not as ... as"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ I was walking home, I saw an accident.",
+       "options": [
+        "While",
+        "Because of",
+        "During",
+        "Despite"
+       ],
+       "answer": 0,
+       "explanation": "While + جملة"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "She didn't study. ___, she failed the exam.",
+       "options": [
+        "In case",
+        "Although",
+        "However",
+        "As a result"
+       ],
+       "answer": 3,
+       "explanation": "As a result للنتيجة"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "We stayed indoors ___ the storm.",
+       "options": [
+        "while",
+        "during",
+        "because",
+        "although"
+       ],
+       "answer": 1,
+       "explanation": "during + اسم"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "The news are very bad today.",
+       "parts": [
+        {
+         "text": "The news are",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "very",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "bad",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "today",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "The news are",
+        "very",
+        "bad",
+        "today"
+       ],
+       "answer": 0,
+       "explanation": "news مفردة: The news is"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "She goes to work every days.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "goes",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 1
+        },
+        {
+         "text": " work "
+        },
+        {
+         "text": "every",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "days",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "goes",
+        "to",
+        "every",
+        "days"
+       ],
+       "answer": 3,
+       "explanation": "every + مفرد: every day"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "Yesterday I buyed a new phone.",
+       "parts": [
+        {
+         "text": "Yesterday",
+         "seg": 0
+        },
+        {
+         "text": " I "
+        },
+        {
+         "text": "buyed",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a",
+         "seg": 2
+        },
+        {
+         "text": " new "
+        },
+        {
+         "text": "phone",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Yesterday",
+        "buyed",
+        "a",
+        "phone"
+       ],
+       "answer": 1,
+       "explanation": "الماضي من buy هو bought"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "The meeting will start on 10 o'clock tomorrow.",
+       "parts": [
+        {
+         "text": "The meeting "
+        },
+        {
+         "text": "will",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "start",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "on",
+         "seg": 2
+        },
+        {
+         "text": " 10 o'clock "
+        },
+        {
+         "text": "tomorrow",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "will",
+        "start",
+        "on",
+        "tomorrow"
+       ],
+       "answer": 2,
+       "explanation": "مع الساعة نستخدم at"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

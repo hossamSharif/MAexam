@@ -1,0 +1,1052 @@
+{
+ "id": 20,
+ "slug": "exam-20",
+ "title": "Model 20",
+ "titleAr": "النموذج 20",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Welcome back! How was your trip?",
+       "options": [
+        "Next week.",
+        "By plane.",
+        "Welcome.",
+        "Great, thanks. I really enjoyed it."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Would you like to try some of this cheese?",
+       "options": [
+        "I tried.",
+        "Yes, I'd like to try on.",
+        "Yes, please. It looks delicious.",
+        "No, it's cheese."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Excuse me, where's the platform for the Aleppo train?",
+       "options": [
+        "It's platform two, over there.",
+        "Aleppo is in the north.",
+        "It's a fast train.",
+        "At eight o'clock."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I can't decide what to wear.",
+       "options": [
+        "Why don't you wear your blue suit?",
+        "It's my clothes.",
+        "I wear it.",
+        "Yes, decide."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Thanks for coming.",
+       "options": [
+        "You're welcome to come.",
+        "Thanks for inviting me.",
+        "Goodbye, coming.",
+        "Yes, I came."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "How tall are you?",
+       "options": [
+        "Very tall man.",
+        "About one metre eighty.",
+        "I'm fine.",
+        "I'm twenty."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "I'm going to bed. Good night!",
+       "options": [
+        "Good evening.",
+        "Good morning!",
+        "Have a nice day!",
+        "Good night. Sleep well."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Is there a cash machine near here?",
+       "options": [
+        "No, I'm poor.",
+        "Yes, I have cash.",
+        "It's a machine.",
+        "Yes, there's one inside the supermarket."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Can I use your computer for a minute?",
+       "options": [
+        "Yes, you can't.",
+        "It's a computer.",
+        "Sure, go ahead.",
+        "No, it's a minute."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "What's your sister like?",
+       "options": [
+        "She likes music.",
+        "She's at home.",
+        "She's friendly and very funny.",
+        "She likes me."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ are you going to do after graduation?",
+       "options": [
+        "Why",
+        "Who",
+        "Which",
+        "What"
+       ],
+       "answer": 3,
+       "explanation": "What للسؤال عن الشيء أو الفعل"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "I need ___ new pair of shoes.",
+       "options": [
+        "the",
+        "an",
+        "a",
+        "some"
+       ],
+       "answer": 2,
+       "explanation": "a pair of"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "She was born ___ a small village.",
+       "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+       ],
+       "answer": 0,
+       "explanation": "in مع القرى والمدن"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Where's Ahmad? — He ___ a shower.",
+       "options": [
+        "is having",
+        "has",
+        "had",
+        "has had"
+       ],
+       "answer": 0,
+       "explanation": "المضارع المستمر لما يحدث الآن"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "Would you be angry if I ___ your car?",
+       "options": [
+        "will borrow",
+        "borrowed",
+        "borrow",
+        "had borrowed"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "My grades are ___ this year than last year.",
+       "options": [
+        "badder",
+        "worst",
+        "worse",
+        "more bad"
+       ],
+       "answer": 2,
+       "explanation": "مقارنة bad هي worse"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The Internet ___ by millions of people every day.",
+       "options": [
+        "is using",
+        "uses",
+        "used",
+        "is used"
+       ],
+       "answer": 3,
+       "explanation": "المبني للمجهول في المضارع"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He told me that he ___ to Paris twice.",
+       "options": [
+        "had been",
+        "is going",
+        "goes",
+        "has been"
+       ],
+       "answer": 0,
+       "explanation": "الكلام المنقول: المضارع التام يصبح ماضياً تاماً"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "___ of my friends have cars.",
+       "options": [
+        "Every",
+        "Several",
+        "Much",
+        "A little"
+       ],
+       "answer": 1,
+       "explanation": "Several of + جمع"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ smoke in public places. It's against the law.",
+       "options": [
+        "aren't allowed to",
+        "aren't able",
+        "needn't",
+        "don't have to"
+       ],
+       "answer": 0,
+       "explanation": "be not allowed to = ممنوع"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "She pretended ___ asleep.",
+       "options": [
+        "been",
+        "to be",
+        "be",
+        "being"
+       ],
+       "answer": 1,
+       "explanation": "pretend + to + مصدر"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "My uncle, ___ lives in Canada, is visiting us.",
+       "options": [
+        "whose",
+        "which",
+        "who",
+        "that"
+       ],
+       "answer": 2,
+       "explanation": "بعد الفاصلة للعاقل: who"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He spoke ___ fast that I couldn't understand.",
+       "options": [
+        "so",
+        "too",
+        "enough",
+        "such"
+       ],
+       "answer": 0,
+       "explanation": "so + ظرف + that"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "How many times ___ that film?",
+       "options": [
+        "do you see",
+        "did you saw",
+        "have you seen",
+        "are you seeing"
+       ],
+       "answer": 2,
+       "explanation": "How many times مع المضارع التام"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Here ___ the keys you lost.",
+       "options": [
+        "are",
+        "has",
+        "was",
+        "is"
+       ],
+       "answer": 0,
+       "explanation": "الفاعل المؤخر جمع (the keys)"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "The food smells ___.",
+       "options": [
+        "more deliciously",
+        "delicacy",
+        "deliciously",
+        "delicious"
+       ],
+       "answer": 3,
+       "explanation": "smell فعل ربط يتبعه صفة"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "This book is full ___ useful information.",
+       "options": [
+        "of",
+        "with",
+        "from",
+        "in"
+       ],
+       "answer": 0,
+       "explanation": "full of"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ my umbrella. It's raining!",
+       "options": [
+        "brought",
+        "would bring",
+        "had brought",
+        "bring"
+       ],
+       "answer": 2,
+       "explanation": "wish + ماضٍ تام لفعل لم يحدث في الماضي"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "I cut ___ on a piece of glass.",
+       "options": [
+        "myself",
+        "mine",
+        "my",
+        "me"
+       ],
+       "answer": 0,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "It's raining. You'd better ___ an umbrella.",
+       "options": [
+        "take",
+        "took",
+        "taking",
+        "to take"
+       ],
+       "answer": 0,
+       "explanation": "had better + مصدر بدون to"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "I ___ for this company for ten years next month.",
+       "options": [
+        "work",
+        "will work",
+        "am working",
+        "will have worked"
+       ],
+       "answer": 3,
+       "explanation": "المستقبل التام"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Please ___ the rubbish before you leave.",
+       "options": [
+        "take out",
+        "take over",
+        "take after",
+        "take off"
+       ],
+       "answer": 0,
+       "explanation": "take out the rubbish = يُخرج القمامة"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "People in my village ___ to have big families.",
+       "options": [
+        "use",
+        "used",
+        "are used",
+        "were using"
+       ],
+       "answer": 1,
+       "explanation": "used to لعادة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "Riding a bike is ___ than driving a car.",
+       "options": [
+        "the cheapest",
+        "cheaper",
+        "more cheap",
+        "cheapest"
+       ],
+       "answer": 1,
+       "explanation": "صيغة المقارنة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Not only ___ beautiful, but she is also very kind.",
+       "options": [
+        "is she",
+        "does she",
+        "she does",
+        "she is"
+       ],
+       "answer": 0,
+       "explanation": "قلب بعد Not only مع be"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "There were many people at the party, ___?",
+       "options": [
+        "were there",
+        "didn't they",
+        "weren't there",
+        "wasn't it"
+       ],
+       "answer": 2,
+       "explanation": "There were ← weren't there"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I'll have the package ___ to your house.",
+       "options": [
+        "deliver",
+        "to deliver",
+        "delivering",
+        "delivered"
+       ],
+       "answer": 3,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Laughter is the best ___.",
+       "options": [
+        "rest",
+        "food",
+        "doctor",
+        "medicine"
+       ],
+       "answer": 3,
+       "explanation": "مثل: الضحك أفضل دواء"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If I had known the answer, I ___ it.",
+       "options": [
+        "wrote",
+        "would write",
+        "would have written",
+        "will write"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Athletics ___ my favourite sport.",
+       "options": [
+        "is",
+        "were",
+        "are",
+        "have been"
+       ],
+       "answer": 0,
+       "explanation": "athletics مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "how artificial intelligence is being used in medicine",
+        "why computers are expensive",
+        "how to become a doctor",
+        "the history of X-rays"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, AI systems are good at ___.",
+       "options": [
+        "comforting patients",
+        "performing surgery alone",
+        "writing medical books",
+        "recognising patterns in large amounts of data"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"detect\" is closest in meaning to ___.",
+       "options": [
+        "cure",
+        "cause",
+        "hide",
+        "discover"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, why will AI probably not replace doctors?",
+       "options": [
+        "AI is too slow.",
+        "Doctors refuse to use computers.",
+        "AI makes too many mistakes.",
+        "Machines cannot comfort patients or understand their whole situation."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "In the passage, the word \"privacy\" relates to ___.",
+       "options": [
+        "keeping personal information secret",
+        "the speed of computers",
+        "the size of hospitals",
+        "the cost of medicine"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "The writer believes the most likely future is that ___.",
+       "options": [
+        "AI will replace all doctors",
+        "doctors will stop using AI",
+        "doctors and AI will work together",
+        "patients will treat themselves"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Artificial Intelligence in Medicine",
+      "text": "Artificial intelligence, or AI, is changing many areas of our lives, and medicine is no exception. AI systems can be trained to recognise patterns in huge amounts of data. In some hospitals, computer programs now examine X-rays and scans to detect signs of diseases such as cancer, sometimes as accurately as experienced doctors. AI can also help researchers discover new medicines more quickly by predicting how different chemicals will behave.\n\nDespite these advances, most experts do not believe that AI will replace doctors. Machines can process information quickly, but they cannot comfort a frightened patient or understand a person's whole situation. There are also important questions about privacy, since AI systems need access to patients' personal health records.\n\nThe most likely future is one in which doctors and AI work together, each doing what they do best."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "How to Make Cakes",
+        "How Tea Became a British Tradition",
+        "Chinese Medicine",
+        "The Life of King Charles II"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, tea came originally from ___.",
+       "options": [
+        "Britain",
+        "India",
+        "China",
+        "Portugal"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "According to the passage, who made tea fashionable in Britain?",
+       "options": [
+        "Chinese traders",
+        "King Charles II's mother",
+        "British farmers",
+        "Catherine of Braganza"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "Why was tea kept in locked boxes?",
+       "options": [
+        "It was dangerous.",
+        "It was very expensive.",
+        "It was illegal.",
+        "It was secret."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"afford\" is closest in meaning to ___.",
+       "options": [
+        "refuse",
+        "grow",
+        "have enough money for",
+        "make"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, tea became cheaper because ___.",
+       "options": [
+        "people stopped drinking it",
+        "it was grown in Britain",
+        "trade increased and taxes were reduced",
+        "the king ordered it"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"most of it made with tea bags\" refers to ___.",
+       "options": [
+        "milk",
+        "tea",
+        "Britain",
+        "the tradition"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "How Tea Became a British Tradition",
+      "text": "Although tea is often seen as a symbol of Britain, it did not arrive there until the seventeenth century. The drink came originally from China, where it had been enjoyed for thousands of years. Tea became fashionable in Britain after Catherine of Braganza, the Portuguese wife of King Charles II, introduced it to the royal court in the 1660s.\n\nAt first tea was so expensive that only the rich could afford it, and it was often kept in locked boxes. Over time, as trade increased and taxes on tea were reduced, it became cheaper and spread to all social classes. In the nineteenth century, the tradition of \"afternoon tea\", served with sandwiches and cakes, became popular among wealthy families.\n\nToday the British drink around 100 million cups of tea every day, most of it made with tea bags and milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I'd love to know how ___.",
+       "options": [
+        "did you do that",
+        "do you did that",
+        "you did that",
+        "you that did"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "They warned us ___ the river.",
+       "options": [
+        "not swim in",
+        "don't swim in",
+        "to not swimming in",
+        "not to swim in"
+       ],
+       "answer": 3,
+       "explanation": "warn + مفعول + not to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He is anxious ___.",
+       "options": [
+        "in his exam results",
+        "about his exam results",
+        "to his exam results",
+        "for his exam results"
+       ],
+       "answer": 1,
+       "explanation": "anxious about"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "She can't stand ___ in queues.",
+       "options": [
+        "waited",
+        "waiting",
+        "to waiting",
+        "wait"
+       ],
+       "answer": 1,
+       "explanation": "can't stand + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "I went to the library ___.",
+       "options": [
+        "for to borrow books",
+        "to borrow some books",
+        "for borrow some books",
+        "borrowing some books to"
+       ],
+       "answer": 1,
+       "explanation": "to + مصدر للهدف"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ I had finished my work, I went home.",
+       "options": [
+        "Despite",
+        "After",
+        "During",
+        "Unless"
+       ],
+       "answer": 1,
+       "explanation": "After + جملة"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "She is not only intelligent ___ beautiful.",
+       "options": [
+        "so",
+        "but also",
+        "and also",
+        "or"
+       ],
+       "answer": 1,
+       "explanation": "not only ... but also"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "The test was difficult; ___, most students passed.",
+       "options": [
+        "because",
+        "therefore",
+        "so",
+        "nevertheless"
+       ],
+       "answer": 3,
+       "explanation": "nevertheless = ومع ذلك"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "I have a good news for you.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "have",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a good news",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "for",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "you",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "have",
+        "a good news",
+        "for",
+        "you"
+       ],
+       "answer": 1,
+       "explanation": "news غير معدودة: good news بدون a"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "He is interested in to learn Spanish.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "interested",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to learn",
+         "seg": 3
+        },
+        {
+         "text": " Spanish."
+        }
+       ],
+       "options": [
+        "is",
+        "interested",
+        "in",
+        "to learn"
+       ],
+       "answer": 3,
+       "explanation": "بعد in يأتي فعل بـ ing: learning"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "Mine car is in the garage.",
+       "parts": [
+        {
+         "text": "Mine",
+         "seg": 0
+        },
+        {
+         "text": " car "
+        },
+        {
+         "text": "is",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 3
+        },
+        {
+         "text": " garage."
+        }
+       ],
+       "options": [
+        "Mine",
+        "is",
+        "in",
+        "the"
+       ],
+       "answer": 0,
+       "explanation": "قبل الاسم نستخدم صفة الملكية: My"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "I went to the home early yesterday.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "went",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the home",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "early",
+         "seg": 3
+        },
+        {
+         "text": " yesterday."
+        }
+       ],
+       "options": [
+        "went",
+        "to",
+        "the home",
+        "early"
+       ],
+       "answer": 2,
+       "explanation": "go home بدون to the"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

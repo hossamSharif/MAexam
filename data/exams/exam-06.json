@@ -1,0 +1,1052 @@
+{
+ "id": 6,
+ "slug": "exam-06",
+ "title": "Model 06",
+ "titleAr": "النموذج 06",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Excuse me, do you speak English?",
+       "options": [
+        "No, I'm English.",
+        "I'm speaking now.",
+        "Yes, a little.",
+        "Yes, I speak."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "I'm really hungry.",
+       "options": [
+        "Let's get something to eat.",
+        "You're welcome.",
+        "I'm sorry, I'm not hungry.",
+        "Me too, I'm full."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Could you help me with my homework?",
+       "options": [
+        "Yes, you could.",
+        "No, it's my homework.",
+        "Help yourself.",
+        "Of course. What's the problem?"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Do you think it will rain tomorrow?",
+       "options": [
+        "Yes, it rained.",
+        "I hope not. We're going on a picnic.",
+        "Tomorrow is Sunday.",
+        "No, I don't think."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "How was your holiday?",
+       "options": [
+        "Next month.",
+        "By plane.",
+        "For two weeks.",
+        "Wonderful! The weather was perfect."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "I'm sorry to keep you waiting.",
+       "options": [
+        "That's OK. I've only just arrived.",
+        "I'm sorry too.",
+        "Yes, keep waiting.",
+        "You're welcome."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Would you like a window seat or an aisle seat?",
+       "options": [
+        "No, I wouldn't like.",
+        "Both, thank you.",
+        "Yes, I would.",
+        "A window seat, please."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Your English is very good!",
+       "options": [
+        "Yes, it is. I know.",
+        "Thank you. I've been practising a lot.",
+        "Me too.",
+        "You're welcome."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "What's your favourite subject?",
+       "options": [
+        "Every day.",
+        "Biology. I find it fascinating.",
+        "I'm a subject.",
+        "At school."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "Is it OK if I open the window?",
+       "options": [
+        "Yes, it's OK window.",
+        "Sure, go ahead.",
+        "No, it's open.",
+        "Open it is OK."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ is your brother? — He's twenty-five.",
+       "options": [
+        "How much",
+        "How tall",
+        "How old",
+        "How long"
+       ],
+       "answer": 2,
+       "explanation": "How old للسؤال عن العمر"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "I bought ___ umbrella yesterday.",
+       "options": [
+        "a",
+        "some",
+        "an",
+        "the"
+       ],
+       "answer": 2,
+       "explanation": "an قبل صوت متحرك"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "The museum is closed ___ Sundays.",
+       "options": [
+        "by",
+        "on",
+        "in",
+        "at"
+       ],
+       "answer": 1,
+       "explanation": "on مع أيام الأسبوع"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "She ___ to London three times so far.",
+       "options": [
+        "has been",
+        "had gone",
+        "goes",
+        "went"
+       ],
+       "answer": 0,
+       "explanation": "so far مع المضارع التام"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If I win the lottery, I ___ a big house.",
+       "options": [
+        "had bought",
+        "would have bought",
+        "bought",
+        "will buy"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الأول"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "My car is ___ than yours.",
+       "options": [
+        "most expensive",
+        "expensiver",
+        "more expensive",
+        "the most expensive"
+       ],
+       "answer": 2,
+       "explanation": "more + صفة طويلة + than"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The room ___ before the guests arrived.",
+       "options": [
+        "has cleaned",
+        "cleaned",
+        "was cleaning",
+        "had been cleaned"
+       ],
+       "answer": 3,
+       "explanation": "الماضي التام المبني للمجهول"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "The teacher told us ___ quiet.",
+       "options": [
+        "that be",
+        "being",
+        "to be",
+        "be"
+       ],
+       "answer": 2,
+       "explanation": "الأمر المنقول: told + مفعول + to"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "Is there ___ bread left?",
+       "options": [
+        "any",
+        "few",
+        "many",
+        "a few"
+       ],
+       "answer": 0,
+       "explanation": "any في السؤال مع غير المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "She ___ have left already. Her coat isn't here.",
+       "options": [
+        "must",
+        "needn't",
+        "should",
+        "can't"
+       ],
+       "answer": 0,
+       "explanation": "must have للاستنتاج المؤكد في الماضي"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "He gave up ___ two years ago.",
+       "options": [
+        "smoking",
+        "to smoke",
+        "smoke",
+        "smoked"
+       ],
+       "answer": 0,
+       "explanation": "give up + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The man ___ I spoke to was very helpful.",
+       "options": [
+        "where",
+        "which",
+        "whom",
+        "whose"
+       ],
+       "answer": 2,
+       "explanation": "whom للعاقل في موقع المفعول"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "It was ___ a good film that we watched it twice.",
+       "options": [
+        "very",
+        "so",
+        "too",
+        "such"
+       ],
+       "answer": 3,
+       "explanation": "such + a + صفة + اسم"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ my keys. Can you help me find them?",
+       "options": [
+        "had lost",
+        "was losing",
+        "lose",
+        "have lost"
+       ],
+       "answer": 3,
+       "explanation": "المضارع التام لحدث له أثر في الحاضر"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "A number of students ___ absent today.",
+       "options": [
+        "has been",
+        "are",
+        "was",
+        "is"
+       ],
+       "answer": 1,
+       "explanation": "A number of + جمع تأخذ فعلاً جمعاً"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He works ___ than his brother.",
+       "options": [
+        "more hardly",
+        "hardly",
+        "harder",
+        "more hard"
+       ],
+       "answer": 2,
+       "explanation": "hard ظرف ومقارنته harder، وhardly = بالكاد"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "She arrived ___ Damascus late at night.",
+       "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+       ],
+       "answer": 0,
+       "explanation": "arrive in + مدينة أو بلد"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "It's time we ___ home.",
+       "options": [
+        "go",
+        "will go",
+        "going",
+        "went"
+       ],
+       "answer": 3,
+       "explanation": "It's time + فاعل + ماضٍ"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "The cat hurt ___ when it jumped.",
+       "options": [
+        "itself",
+        "its",
+        "it",
+        "it's"
+       ],
+       "answer": 0,
+       "explanation": "ضمير انعكاسي لغير العاقل"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ have bought milk. We already had some.",
+       "options": [
+        "wouldn't",
+        "can't",
+        "needn't",
+        "mustn't"
+       ],
+       "answer": 2,
+       "explanation": "needn't have = فعلته ولم يكن ضرورياً"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "By next June, I ___ from university.",
+       "options": [
+        "graduated",
+        "graduate",
+        "will have graduated",
+        "will be graduate"
+       ],
+       "answer": 2,
+       "explanation": "المستقبل التام مع By"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "The meeting was ___ because the manager was ill.",
+       "options": [
+        "called for",
+        "called off",
+        "called on",
+        "called up"
+       ],
+       "answer": 1,
+       "explanation": "call off = ألغى"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I'm not used to ___ such spicy food.",
+       "options": [
+        "have eaten",
+        "eat",
+        "eating",
+        "ate"
+       ],
+       "answer": 2,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "This is ___ interesting book I've ever read.",
+       "options": [
+        "the most",
+        "most",
+        "the more",
+        "more"
+       ],
+       "answer": 0,
+       "explanation": "the most + صفة طويلة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Seldom ___ such a talented player.",
+       "options": [
+        "see we",
+        "we do see",
+        "do we see",
+        "we see"
+       ],
+       "answer": 2,
+       "explanation": "قلب بعد Seldom"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "Everyone is here, ___?",
+       "options": [
+        "are they",
+        "isn't it",
+        "isn't he",
+        "aren't they"
+       ],
+       "answer": 3,
+       "explanation": "everyone يُشار إليها بـ they في السؤال الذيلي"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I'll have the mechanic ___ the brakes.",
+       "options": [
+        "checked",
+        "to check",
+        "check",
+        "checking"
+       ],
+       "answer": 2,
+       "explanation": "have + شخص + مصدر بدون to"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "The early bird catches the ___.",
+       "options": [
+        "fish",
+        "seed",
+        "fly",
+        "worm"
+       ],
+       "answer": 3,
+       "explanation": "مثل: من يبكر يفز"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If you ___ me, I would have helped you.",
+       "options": [
+        "have asked",
+        "had asked",
+        "would ask",
+        "asked"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثالث: had + تصريف ثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The number of cars on the roads ___ increasing.",
+       "options": [
+        "were",
+        "are",
+        "have been",
+        "is"
+       ],
+       "answer": 3,
+       "explanation": "The number of تأخذ فعلاً مفرداً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "why managers are lonely",
+        "how to design a kitchen",
+        "the history of office buildings",
+        "the advantages and disadvantages of working from home"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, before 2020 working from home was ___.",
+       "options": [
+        "very common",
+        "unusual",
+        "illegal",
+        "compulsory"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The phrase \"almost overnight\" suggests that the change happened ___.",
+       "options": [
+        "only at night",
+        "very quickly",
+        "over many years",
+        "slowly"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The word \"productive\" is closest in meaning to ___.",
+       "options": [
+        "achieving a lot",
+        "lazy",
+        "lonely",
+        "tired"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a problem of remote work?",
+       "options": [
+        "difficulty building a team",
+        "higher travel costs",
+        "loneliness",
+        "mixing work and family life"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "In a \"hybrid\" model, employees ___.",
+       "options": [
+        "do not work on Fridays",
+        "work partly at home and partly in the office",
+        "work only at home",
+        "work only in the office"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "Working from Home",
+      "text": "Before 2020, working from home was unusual for most office workers. Then, almost overnight, millions of employees around the world started doing their jobs from their kitchens and living rooms. Many discovered that they liked it. Without a long journey to the office, they saved time and money and had more freedom to organise their day. Some companies also found that their workers were just as productive at home.\n\nHowever, remote work has its problems. Some people feel lonely without colleagues around them, and others find it difficult to separate work from family life. Managers sometimes worry that it is harder to build a strong team when people rarely meet. As a result, many companies now offer a \"hybrid\" model, in which employees spend part of the week in the office and part at home."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "A Great Ancient Centre of Learning",
+        "Ships in the Mediterranean",
+        "How to Copy a Book",
+        "Modern Libraries in Egypt"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the library was founded by ___.",
+       "options": [
+        "ship owners",
+        "Greek scholars",
+        "a group of teachers",
+        "the rulers of Egypt"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"scrolls\" most probably refers to ___.",
+       "options": [
+        "ships",
+        "rolled documents for writing",
+        "buildings",
+        "teachers"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, what happened to books found on ships?",
+       "options": [
+        "They were sold.",
+        "They were thrown into the sea.",
+        "They were burnt.",
+        "They were copied."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"originals\" refers to ___.",
+       "options": [
+        "the scholars",
+        "the first versions of the books",
+        "the ships",
+        "the copies"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, the library was probably destroyed ___.",
+       "options": [
+        "slowly over several centuries",
+        "by a ship",
+        "in 2002",
+        "in a single day"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Which of the following is true according to the passage?",
+       "options": [
+        "The library held only books on medicine.",
+        "The ancient library still exists today.",
+        "A modern library opened near the original site in 2002.",
+        "Only Egyptian scholars studied there."
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "The Library of Alexandria",
+      "text": "The Library of Alexandria in Egypt was one of the greatest centres of learning in the ancient world. It was founded in the third century BC by the rulers of Egypt, who wanted their city to be the cultural capital of the Mediterranean. The library is believed to have held hundreds of thousands of scrolls on subjects such as mathematics, medicine, astronomy and literature.\n\nTo build its collection, the rulers ordered that every ship entering the harbour should be searched for books. Any books found were copied, and the copies were often returned to the owners while the originals stayed in the library. Famous scholars came from many countries to study there.\n\nNobody knows exactly how the library was destroyed; historians believe it declined slowly over several centuries. In 2002 a modern library, the Bibliotheca Alexandrina, was opened near the original site."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Please tell me what ___.",
+       "options": [
+        "you want for your birthday",
+        "you do want for your birthday",
+        "want you for your birthday",
+        "do you want for your birthday"
+       ],
+       "answer": 0,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "I heard someone ___ my name.",
+       "options": [
+        "call",
+        "called",
+        "to call",
+        "calls"
+       ],
+       "answer": 0,
+       "explanation": "hear + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He is capable ___.",
+       "options": [
+        "to solve the problem",
+        "of solving the problem",
+        "of solve the problem",
+        "for solving the problem"
+       ],
+       "answer": 1,
+       "explanation": "capable of + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I remember ___ this man before.",
+       "options": [
+        "meeting",
+        "met",
+        "to meet",
+        "meet"
+       ],
+       "answer": 0,
+       "explanation": "remember + ing لتذكّر حدث ماضٍ"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "She was the first woman ___.",
+       "options": [
+        "to win the prize",
+        "won the prize",
+        "winning the prize",
+        "win the prize"
+       ],
+       "answer": 0,
+       "explanation": "the first + اسم + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ he was tired, he went to bed early.",
+       "options": [
+        "Despite",
+        "Unless",
+        "As",
+        "Although"
+       ],
+       "answer": 2,
+       "explanation": "As بمعنى لأن"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "The road was icy; ___, we drove slowly.",
+       "options": [
+        "despite",
+        "although",
+        "however",
+        "therefore"
+       ],
+       "answer": 3,
+       "explanation": "therefore للنتيجة"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ studying hard, she failed the exam.",
+       "options": [
+        "Although",
+        "Even though",
+        "In spite of",
+        "Because"
+       ],
+       "answer": 2,
+       "explanation": "In spite of + اسم أو فعل بـ ing"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "He is one of the best player in the team.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "one",
+         "seg": 1
+        },
+        {
+         "text": " of the "
+        },
+        {
+         "text": "best",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "player",
+         "seg": 3
+        },
+        {
+         "text": " in the team."
+        }
+       ],
+       "options": [
+        "is",
+        "one",
+        "best",
+        "player"
+       ],
+       "answer": 3,
+       "explanation": "one of the + جمع: players"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "I have much friends at university.",
+       "parts": [
+        {
+         "text": "I",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "have",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "much",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "friends",
+         "seg": 3
+        },
+        {
+         "text": " at university."
+        }
+       ],
+       "options": [
+        "I",
+        "have",
+        "much",
+        "friends"
+       ],
+       "answer": 2,
+       "explanation": "friends معدود: many"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "We discussed about the problem yesterday.",
+       "parts": [
+        {
+         "text": "We "
+        },
+        {
+         "text": "discussed",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "about",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "problem",
+         "seg": 3
+        },
+        {
+         "text": " yesterday."
+        }
+       ],
+       "options": [
+        "discussed",
+        "about",
+        "the",
+        "problem"
+       ],
+       "answer": 1,
+       "explanation": "discuss لا تأخذ about"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "If I will see him tomorrow, I will tell him the news.",
+       "parts": [
+        {
+         "text": "If I "
+        },
+        {
+         "text": "will see",
+         "seg": 0
+        },
+        {
+         "text": " him tomorrow, I "
+        },
+        {
+         "text": "will",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "tell",
+         "seg": 2
+        },
+        {
+         "text": " him "
+        },
+        {
+         "text": "the",
+         "seg": 3
+        },
+        {
+         "text": " news."
+        }
+       ],
+       "options": [
+        "will see",
+        "will",
+        "tell",
+        "the"
+       ],
+       "answer": 0,
+       "explanation": "بعد If في الشرط الأول يأتي المضارع: see"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

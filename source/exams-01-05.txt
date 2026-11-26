@@ -1,0 +1,416 @@
+@exam 1
+@section use
+Thank you so much for helping me with my bags. | *You're welcome. | Yes, please. | I'm sorry. | Never mind me.
+Would you like some more tea? | *No, thanks. I've had enough. | Yes, I would like. | No, I wouldn't like it more. | Here you are.
+Excuse me, how do I get to the post office? | *Go straight on and turn left at the lights. | It opens at nine. | By the post office. | I don't like the post office.
+I passed my driving test yesterday! | *Congratulations! Well done. | Never mind. | What a pity! | Sorry to hear that.
+How often do you go to the gym? | *Twice a week. | For two hours. | Two weeks ago. | Next week.
+Could you lend me your pen for a moment? | *Sure. Here you are. | No, I couldn't lend. | Yes, you could. | It's my pen.
+What's the weather like today? | *It's sunny and warm. | I like the weather. | It likes sunny. | It's Monday.
+I'm afraid I've broken your cup. | *Don't worry. It doesn't matter. | Congratulations! | You're welcome. | Yes, please.
+Shall we go to the cinema tonight? | *That's a good idea. | Yes, we shall go cinema. | No, we're cinema. | Yes, I am.
+How long does it take to get to the airport? | *About half an hour by car. | It's very long. | Two kilometres long. | At six o'clock.
+@section structure
+___ do you usually go to work? — By bus. | *How | What | Who | Which || How للسؤال عن الوسيلة
+My sister is ___ engineer. | *an | a | the | (no article) || an قبل كلمة تبدأ بصوت متحرك
+I have lived in this city ___ 2015. | *since | for | from | ago || since مع نقطة بداية زمنية
+She ___ TV when the phone rang. | *was watching | watched | is watching | has watched || الماضي المستمر لحدث قطعه حدث آخر
+If it rains tomorrow, we ___ at home. | *will stay | would stay | stayed | would have stayed || الشرط الأول: مضارع + will
+This is the ___ film I have ever seen. | *most exciting | more exciting | excitingest | exciting || صيغة التفضيل مع ever
+The letters ___ every morning. | *are delivered | deliver | are delivering | delivers || المبني للمجهول في المضارع البسيط
+She said, "I am tired." → She said that she ___ tired. | *was | were | be | being || الكلام المنقول: am تصبح was
+There isn't ___ milk left in the fridge. | *much | many | a few | few || much مع الاسم غير المعدود
+You ___ smoke here. It's a hospital. | *mustn't | needn't | don't have to | can || mustn't للمنع
+I'm looking forward to ___ you again. | *seeing | see | saw | be seen || look forward to يتبعها فعل بـ ing
+The woman ___ car was stolen called the police. | *whose | who | which | whom || whose للملكية
+He is not strong ___ to lift that box. | *enough | too | so | very || enough تأتي بعد الصفة
+I ___ to the dentist since last year. | *haven't been | didn't go | don't go | wasn't || المضارع التام مع since
+Neither Ahmad nor his brothers ___ at home now. | *are | is | be | was || مع neither...nor يطابق الفعل الاسم الأقرب
+She speaks English very ___. | *fluently | fluent | fluency | more fluent || ظرف الحال يصف الفعل
+We ran out ___ petrol on the motorway. | *of | from | with | off || run out of = نفد
+I wish I ___ more free time. | *had | have | will have | am having || wish + ماضٍ بسيط للتمني في الحاضر
+The children enjoyed ___ at the party. | *themselves | them | theirs | their || enjoy oneself = استمتع
+It's ten o'clock. You ___ go to bed now. | *had better | would rather | had rather | better to || had better + مصدر = من الأفضل
+They ___ their new house next month. | *are moving into | moved into | have moved into | had moved into || المضارع المستمر لخطة مستقبلية مرتبة
+Can you ___ the children while I go to the shop? | *look after | look for | look up | look into || look after = يعتني بـ
+My father used ___ a lot, but he stopped last year. | *to smoke | smoking | smoke | smoked || used to + مصدر لعادة سابقة
+The more you practise, ___ you will become. | *the better | the best | better | more better || the + مقارن ... the + مقارن
+Rarely ___ such a beautiful sunset. | *have I seen | I have seen | I saw | seen I have || قلب الفاعل والفعل بعد Rarely
+You're coming to the meeting, ___? | *aren't you | are you | don't you | won't you || السؤال الذيلي يعكس الفعل المساعد
+I had my car ___ yesterday. | *repaired | repair | repairing | to repair || have + مفعول + تصريف ثالث
+Actions speak louder than ___. | *words | voices | sounds | letters || مثل: الأفعال أبلغ من الأقوال
+If I had known about the party, I ___. | *would have come | would come | will come | had come || الشرط الثالث
+Everybody ___ happy with the results. | *was | were | are | have been || everybody تأخذ فعلاً مفرداً
+@section reading
+@passage The Honeybee
+Honeybees are among the most useful insects in the world. They live in large groups called colonies, and a single colony can contain up to 60,000 bees. Each colony has one queen, whose only job is to lay eggs, while thousands of worker bees collect food, clean the hive and protect it from enemies.
+Bees are famous for making honey, but their most important work is pollination. As they fly from flower to flower, they carry pollen that plants need to produce fruit and seeds. Scientists estimate that about one third of the food we eat depends on this process.
+Sadly, bee populations have been falling in many countries because of pesticides, disease and the loss of wild flowers. Many farmers now plant flowers along their fields to give bees a safe place to feed.
+@end
+The main idea of the passage is ___. | *the importance of honeybees and the dangers they face | how honey is produced in factories | the life of the queen bee | how farmers plant flowers
+According to the passage, the queen bee ___. | *lays eggs | collects food | protects the hive | cleans the hive
+The word "their" in "their most important work" refers to ___. | *bees | flowers | colonies | enemies
+The word "estimate" in the passage is closest in meaning to ___. | *calculate roughly | prove exactly | deny | forget
+Which of the following is NOT mentioned as a reason for the fall in bee numbers? | *cold weather | pesticides | disease | the loss of wild flowers
+We can infer from the passage that without bees ___. | *there would be less food | honey would be cheaper | flowers would grow faster | farmers would not need pesticides
+@passage The Journey of Coffee
+According to a popular legend, coffee was discovered in Ethiopia by a goat herder named Kaldi, who noticed that his goats became very energetic after eating the red berries of a certain bush. Whether or not the story is true, we know that by the fifteenth century coffee was being grown in Yemen.
+From there it spread to Mecca, Cairo, Damascus and Istanbul, where the first coffee houses opened. These coffee houses quickly became popular meeting places where people played chess, listened to music and discussed the news.
+In the seventeenth century, coffee reached Europe. At first some people were suspicious of the dark drink, but it soon became fashionable, and coffee houses appeared in London, Paris and Vienna. Today coffee is one of the most traded products in the world, and more than two billion cups are drunk every day.
+@end
+The best title for the passage is ___. | *How Coffee Spread Around the World | Kaldi and His Goats | Coffee Houses in London | How to Make Good Coffee
+According to the legend, Kaldi's goats became energetic after ___. | *eating red berries | drinking water | sleeping | visiting Yemen
+The writer uses the phrase "Whether or not the story is true" because ___. | *the legend may not be historically accurate | everyone believes the story | the story comes from a famous book | Kaldi wrote the story himself
+The word "suspicious" in the passage means ___. | *not trusting | very happy | excited | experienced
+In the passage, the opposite of "popular" is ___. | *unpopular | famous | well-known | common
+According to the passage, coffee houses were places where people ___. | *met and discussed the news | grew coffee | kept goats | traded gold
+According to the passage, coffee reached Europe ___. | *in the seventeenth century | in the fifteenth century | before it reached Yemen | in the twentieth century
+@section writing
+@part completion
+I don't know where ___. | *she lives | does she live | lives she | she does live || السؤال غير المباشر: فاعل ثم فعل
+The teacher made us ___ the exercise again. | *do | to do | doing | done || make + مفعول + مصدر بدون to
+She is interested ___. | *in learning Spanish | to learning Spanish | on learning Spanish | in learn Spanish || interested in + فعل بـ ing
+He apologised ___. | *for being late | to be late | for be late | about late || apologise for + فعل بـ ing
+I can't decide ___. | *which dress to buy | which dress buying | to buy which dress | buy which dress || أداة استفهام + to + مصدر
+@part linking
+___ it was raining, we went for a walk. | *Although | Because | So | Unless || Although للتناقض
+He studied hard, ___ he passed the exam easily. | *so | but | although | because || so للنتيجة
+Take an umbrella ___ it rains. | *in case | although | so that | unless || in case = تحسّباً لـ
+@part error
+[Each] of the students [*have] a dictionary [on] the desk [today]. || Each of + جمع يأخذ فعلاً مفرداً: has
+She [*don't] [like] [getting up] [early]. || الفاعل مفرد: doesn't
+I [*have seen] that film [two weeks] [ago] [with] my brother. || ago تأتي مع الماضي البسيط: saw
+He is [the] [*most tall] [boy] [in] the class. || الصفة القصيرة: the tallest
+
+@exam 2
+@section use
+Hello, I'm Sami. Nice to meet you. | *Nice to meet you too. | Fine, thanks. | Goodbye. | I'm fine, and you?
+Can I help you? (in a shop) | *Yes, I'm looking for a blue shirt. | No, I can't help. | Yes, you can't. | I help you.
+Why don't we have lunch together? | *I'd love to. | Because I'm hungry. | Yes, we don't. | No, I'm not lunch.
+I've got a terrible headache. | *Why don't you take an aspirin? | Good for you! | I'm glad to hear that. | Yes, please.
+Excuse me, is this seat taken? | *No, please sit down. | Yes, sit down, please. | It's a chair. | No, I'm not.
+What do you do? | *I'm an accountant. | I'm doing fine. | I do my homework. | I'm reading now.
+Could I speak to Mr. Khaled, please? | *Hold on, please. I'll put you through. | Yes, you can speak English. | He speaks well. | No, he can't speak.
+I think English is easy to learn. | *I don't agree. It takes a lot of practice. | Yes, I am. | Neither do I. | So am I.
+Happy birthday, Lina! | *Thank you! That's very kind of you. | The same to you. | Happy birthday to you too. | You're welcome.
+What time does the train leave? | *At 8:15. | For three hours. | By train. | Every day.
+@section structure
+___ bag is this? — It's mine. | *Whose | Who | Who's | Which of || Whose للسؤال عن المالك
+Look at ___ birds in the sky! | *those | that | this | there || those للجمع البعيد
+We usually have breakfast ___ seven o'clock. | *at | on | in | for || at مع الساعة
+I ___ my homework yet. | *haven't finished | didn't finish | don't finish | wasn't finished || yet مع المضارع التام
+If I ___ rich, I would travel around the world. | *were | am | will be | had been || الشرط الثاني: were مع جميع الضمائر
+Damascus is one of the ___ cities in the world. | *oldest | older | old | most old || one of the + صيغة التفضيل
+This bridge ___ in 1990. | *was built | built | is built | has built || المبني للمجهول في الماضي البسيط
+She asked me where ___. | *I lived | did I live | do I live | I live in || السؤال المنقول: لا قلب مع إرجاع الزمن
+I have ___ friends in this town, so I feel lonely. | *few | a few | little | a little || few = عدد قليل جداً (معنى سلبي) مع المعدود
+You ___ bring your passport; an ID card is enough. | *don't have to | mustn't | must | have to || don't have to = غير ضروري
+I'm used to ___ up early. | *getting | get | got | be getting || be used to + فعل بـ ing = معتاد على
+The book ___ I bought yesterday is very interesting. | *which | who | whose | where || which لغير العاقل
+This coffee is too hot ___. | *to drink | drinking | drink | for drink || too + صفة + to + مصدر
+How long ___ English? | *have you been studying | are you studying | do you study | did you studied || How long مع المضارع التام المستمر
+Both my brother and my sister ___ doctors. | *are | is | was | has been || both...and فاعل جمع
+He drives very ___. He's had three accidents. | *carelessly | careless | carefully | care || ظرف حال بمعنى بإهمال
+I'll meet you ___ the entrance of the cinema. | *at | on | in | to || at لنقطة محددة
+I wish I ___ to the party last night. | *had gone | went | have gone | would go || wish + ماضٍ تام للندم على الماضي
+Please help ___ to some cake. | *yourself | you | your | yours || help yourself = تفضّل وخذ
+I'd rather ___ at home tonight. | *stay | to stay | staying | stayed || would rather + مصدر بدون to
+Hurry up! The film ___ in five minutes. | *starts | started | has started | had started || المضارع البسيط للمواعيد والجداول
+Please ___ the TV. I want to watch the news. | *turn on | turn off | turn down | turn into || turn on = شغّل
+When I was a child, I ___ play football every afternoon. | *would | used | was used to | am used to || would للعادات المتكررة في الماضي
+The weather today is ___ than yesterday. | *much colder | more cold | most cold | much coldest || much + صيغة المقارنة
+Not only ___ late, but he also forgot his books. | *did he arrive | he arrived | arrived he | he did arrive || قلب بعد Not only
+Let's go for a swim, ___? | *shall we | will we | don't we | do we || Let's يتبعها shall we
+She got her hair ___ last week. | *cut | to cut | cutting | cuts || get + مفعول + تصريف ثالث
+Don't put all your eggs in one ___. | *basket | box | bag | plate || مثل: لا تضع كل البيض في سلة واحدة
+If you had studied harder, you ___ the exam. | *would have passed | would pass | will pass | passed || الشرط الثالث
+The news ___ very good today. | *is | are | were | have been || news اسم غير معدود يأخذ فعلاً مفرداً
+@section reading
+@passage Why We Need Sleep
+Most adults need between seven and nine hours of sleep every night, yet surveys show that many people regularly sleep less than six. Doctors warn that a lack of sleep does more than make us feel tired. It weakens the body's ability to fight illness, makes it harder to concentrate and increases the risk of accidents on the road.
+Sleep is also important for memory. While we sleep, the brain organises the information it received during the day and stores the most important parts. This is why students who stay up all night before an exam often perform worse than those who get a good night's rest.
+Experts recommend going to bed at the same time each night, avoiding coffee in the evening and switching off phones and computers at least an hour before sleep.
+@end
+The passage is mainly about ___. | *the importance of sleep and how to sleep better | the dangers of driving at night | how computers affect the brain | why coffee is unhealthy
+According to the passage, most adults need ___ of sleep. | *seven to nine hours | less than six hours | about five hours | more than ten hours
+The word "it" in "the information it received" refers to ___. | *the brain | the body | sleep | memory
+The word "concentrate" is closest in meaning to ___. | *focus | relax | forget | sleep
+Which of the following is NOT recommended by experts? | *studying all night before an exam | going to bed at the same time | avoiding coffee in the evening | switching off phones before sleep
+It can be inferred that students who sleep well before an exam ___. | *remember information better | need more coffee | study less | never feel tired
+@passage The Silk Road
+The Silk Road was not a single road but a network of trade routes that connected China with the Middle East and Europe for more than 1,500 years. It got its name from Chinese silk, a valuable cloth that was highly prized in Rome and other western cities. However, merchants carried many other goods as well, including spices, paper, glass, horses and precious stones.
+Few traders travelled the whole distance. Instead, goods passed from one merchant to another in busy market cities such as Samarkand, Baghdad and Aleppo. The Silk Road was important not only for trade but also for the exchange of ideas. Religions, languages, scientific knowledge and inventions such as paper-making moved along it from one civilisation to another.
+Unfortunately, diseases travelled too, and the routes slowly lost their importance when sea travel became safer and cheaper.
+@end
+The best title for the passage is ___. | *A Network of Trade and Ideas | Chinese Silk in Rome | The Invention of Paper | Sea Travel in the Middle Ages
+According to the passage, the Silk Road got its name from ___. | *a kind of cloth from China | a famous merchant | the city of Samarkand | a Roman road
+The word "prized" is closest in meaning to ___. | *valued | sold | made | hidden
+According to the passage, most traders ___. | *travelled only part of the route | travelled from China to Rome | never visited markets | travelled by sea
+Which of the following did NOT travel along the Silk Road, according to the passage? | *cars | paper | diseases | religions
+The word "Unfortunately" shows that the writer thinks the spread of diseases was ___. | *a bad thing | a good thing | not important | a surprise to traders
+Why did the Silk Road lose its importance? | *Sea travel became safer and cheaper. | Silk became cheaper. | China stopped making silk. | Traders preferred horses.
+@section writing
+@part completion
+Could you tell me what time ___? | *the bank opens | does the bank open | opens the bank | the bank does open || السؤال غير المباشر: فاعل ثم فعل
+My parents let me ___ to the concert. | *go | to go | going | went || let + مفعول + مصدر بدون to
+I'm not used ___. | *to working at night | to work at night | working at night | for working at night || be used to + فعل بـ ing
+She succeeded ___. | *in finding a new job | to find a new job | in find a new job | for finding a new job || succeed in + فعل بـ ing
+He promised ___. | *not to be late again | not be late again | to don't be late again | no being late again || promise + not to + مصدر
+@part linking
+I stayed at home ___ I was ill. | *because | although | so | but || because للسبب
+___ the bad weather, the match was not cancelled. | *Despite | Although | Because | However || Despite يتبعها اسم
+Ali is very clever. ___, he is very lazy. | *However | Because | Therefore | So that || However للتناقض بين جملتين
+@part error
+My brother [*go] [to] school [by] bus [every] day. || الفاعل مفرد غائب: goes
+There [*is] [many] people [in] the street [today]. || many people جمع: are
+I [am] [*interesting] [in] [history]. || الشعور: interested
+She [*has finished] her work [yesterday] [at] [five]. || yesterday مع الماضي البسيط: finished
+
+@exam 3
+@section use
+Would you mind opening the window? | *Not at all. | Yes, I would open. | No, I mind. | Yes, please.
+How are you getting on at your new job? | *Very well, thanks. I like it. | I'm getting on the bus. | It's on Monday. | By car.
+Let me pay for the coffee. | *That's very kind of you. | You're welcome. | I'm sorry to hear that. | Same to you.
+Excuse me, is there a bank near here? | *Yes, there's one opposite the station. | Yes, it's a bank. | No, it isn't near. | I don't have money.
+I'm sorry, I can't come to your party. | *That's a pity. Maybe next time. | Congratulations! | Good idea! | I'm glad.
+What does your brother look like? | *He's tall with short black hair. | He likes football. | He's fine, thanks. | He looks like television.
+I love this song! | *So do I. | Neither do I. | So am I. | I don't too.
+Can you tell me the time, please? | *It's half past four. | Yes, I can tell. | It's Tuesday. | I have time.
+We're going to have a baby. | *How wonderful! Congratulations! | What a pity! | Never mind. | Get well soon.
+How much are these apples? | *Two thousand pounds a kilo. | Very much. | They're red. | Five apples.
+@section structure
+___ is the meeting? — It's on the second floor. | *Where | When | What | Who || Where للسؤال عن المكان
+___ are my keys, not yours. | *These | This | That | It || These للجمع القريب
+He was born ___ 12 May 1995. | *on | in | at | by || on مع التاريخ الكامل
+We ___ dinner when the lights went out. | *were having | had | have had | are having || الماضي المستمر لحدث قطعه آخر
+Unless you hurry, you ___ the bus. | *will miss | would miss | miss | missed || Unless = if not في الشرط الأول
+Today is ___ day of the year. | *the hottest | hotter | the hotter | hottest || the + صيغة التفضيل
+English ___ all over the world. | *is spoken | speaks | is speaking | spoke || المبني للمجهول في المضارع
+He said, "I will call you." → He said that he ___ me. | *would call | will calls | calls | has called || الكلام المنقول: will تصبح would
+Would you like ___ sugar in your tea? | *some | many | a few | few || some في العرض المهذب
+Look at those clouds. It ___ rain soon. | *might | might have | must have | should have || might للاحتمال في المستقبل
+I enjoy ___ to music in the evening. | *listening | to listen | listen | listened || enjoy + فعل بـ ing
+That's the hotel ___ we stayed last summer. | *where | which | who | whose || where للمكان
+She was ___ tired to continue walking. | *too | enough | so much | very much || too + صفة + to
+By the time we arrived, the film ___. | *had already started | already starts | has already started | already start || الماضي التام لحدث سبق حدثاً ماضياً
+One of my friends ___ in London. | *lives | live | are living | have lived || One of + جمع تأخذ فعلاً مفرداً
+He answered the questions ___. | *correctly | correct | correction | corrected || ظرف حال
+She is good ___ mathematics. | *at | in | on | for || good at
+If only I ___ how to swim! | *knew | know | will know | am knowing || If only + ماضٍ للتمني في الحاضر
+They looked at ___ in the mirror. | *themselves | theirselves | them | theirs || ضمير انعكاسي
+You look tired. You ___ get some rest. | *should | had | would | shall have || should للنصيحة
+This time next week, I ___ on a beach. | *will be lying | lie | am lain | lay || المستقبل المستمر
+I can't ___ this noise any longer. | *put up with | put on | put out | put away || put up with = يتحمّل
+There ___ be a cinema here, but now it's a supermarket. | *used to | use to | was used to | uses to || used to لحالة سابقة انتهت
+The ___ you leave, the earlier you'll arrive. | *sooner | soonest | soon | more soon || the + مقارن ... the + مقارن
+Hardly ___ the house when it started to rain. | *had we left | we had left | we left | did we left || قلب بعد Hardly مع الماضي التام
+She can't swim, ___? | *can she | can't she | does she | doesn't she || جملة منفية ← سؤال ذيلي مثبت
+I need to get my watch ___. | *fixed | fix | fixing | to fixing || get + مفعول + تصريف ثالث
+Better late than ___. | *never | ever | always | sometimes || مثل: أن تأتي متأخراً خير من ألا تأتي
+If she had taken a taxi, she ___ late. | *wouldn't have been | wouldn't be | won't be | hadn't been || الشرط الثالث
+The police ___ looking for the thief. | *are | is | has | was || police اسم جمع
+@section reading
+@passage Why Recycling Matters
+Every year the world produces more than two billion tonnes of rubbish, and the amount is growing quickly as cities become larger. Much of this waste ends up in landfills, where it can pollute the soil and water for hundreds of years.
+Recycling offers a practical solution. When we recycle paper, glass, metal and some plastics, these materials can be turned into new products instead of being thrown away. Recycling one aluminium can, for example, saves enough energy to run a television for three hours. It also reduces the need to cut down trees and dig for new raw materials.
+However, recycling only works if people separate their rubbish correctly. A single dirty item can spoil a whole container of material. For this reason, many towns now give families different bins for different kinds of waste.
+@end
+The main purpose of the passage is to ___. | *explain the benefits of recycling | describe how landfills are built | advertise televisions | complain about large cities
+According to the passage, landfills can ___. | *pollute soil and water | produce energy | create new products | save trees
+The word "practical" is closest in meaning to ___. | *useful | expensive | impossible | old
+The example of the aluminium can shows that recycling ___. | *saves energy | is very difficult | is expensive | pollutes water
+The word "it" in "where it can pollute" refers to ___. | *waste | the world | the soil | recycling
+Why do many towns give families different bins? | *to help people separate their rubbish correctly | to collect more money | because bins are cheap | to reduce the number of cans
+@passage The Olympic Games: Then and Now
+The first Olympic Games were held in ancient Greece in 776 BC in the town of Olympia. At first there was only one event, a short running race, but over the centuries new sports such as wrestling, boxing and chariot racing were added. Only free Greek men were allowed to take part, and the winners received a simple crown made of olive leaves rather than money. During the Games, wars between Greek cities were stopped so that athletes and visitors could travel safely.
+The ancient Games ended in the fourth century AD, and they were forgotten for about 1,500 years. In 1896 a Frenchman, Pierre de Coubertin, organised the first modern Olympics in Athens. He believed that sport could bring the nations of the world together in peace. Today more than 200 countries send athletes to the Games, and women compete in almost every sport.
+@end
+The passage mainly compares ___. | *the ancient and the modern Olympic Games | different kinds of running races | Greek and French history | wars in ancient Greece
+According to the passage, winners in the ancient Games received ___. | *a crown of olive leaves | a large amount of money | a chariot | a gold medal
+The word "allowed" is closest in meaning to ___. | *permitted | forced | invited | trained
+Why were wars stopped during the ancient Games? | *So that people could travel safely. | Because all soldiers were athletes. | Because the king ordered it. | So that money could be saved.
+Which of the following is NOT true about the ancient Games? | *Women competed in most sports. | They began in 776 BC. | Wrestling was added later. | They ended in the fourth century AD.
+The word "He" in "He believed that sport..." refers to ___. | *Pierre de Coubertin | an ancient athlete | a Greek king | the winner
+According to the passage, Coubertin believed that sport could ___. | *bring nations together in peace | make people rich | stop all diseases | replace education
+@section writing
+@part completion
+Do you know how much ___? | *this camera costs | does this camera cost | costs this camera | this camera does cost || السؤال غير المباشر: فاعل ثم فعل
+The film was so boring that ___. | *I fell asleep | fell asleep I | I falling asleep | I have fall asleep || so + صفة + that + جملة كاملة
+I'm thinking ___. | *of buying a new car | to buy a new car | of buy a new car | for buying a new car || think of + فعل بـ ing
+He insisted ___. | *on paying the bill | to pay the bill | on pay the bill | paying on the bill || insist on + فعل بـ ing
+It is important ___. | *to drink plenty of water | drinking plenty water | for drink plenty of water | that drink plenty of water || It is + صفة + to + مصدر
+@part linking
+She took a taxi ___ she wouldn't be late. | *so that | because of | although | unless || so that للغاية
+___ he is very rich, he is not happy. | *Even though | Because | Despite | So || Even though للتناقض مع جملة
+You can have tea ___ coffee. | *or | nor | but | so || or للتخيير
+@part error
+[The] children [*was] playing [in] the garden [when] it started to rain. || children جمع: were
+I [didn't] [*went] [to] the party [last] night. || بعد didn't يأتي المصدر: go
+She [has lived] [in] this city [*since] five [years]. || مع المدة نستخدم for
+[*An] university [is] a place [where] people [study]. || university تبدأ بصوت ساكن: a university
+
+@exam 4
+@section use
+How do you do? | *How do you do? | I'm doing my homework. | Very well, I do. | I do it well.
+Could you pass me the salt, please? | *Here you are. | Yes, I could. | No, it's salt. | Salt is good.
+Excuse me, have you got the time? | *Yes, it's ten past three. | No, I'm busy all day. | Yes, I've got a lot of time. | Yes, I have.
+I'm sorry I'm late. | *That's all right. | You're welcome. | Not at all, thank you. | Congratulations.
+What's your new flat like? | *It's small but very comfortable. | I like it very much a flat. | It's like a flat. | I live there.
+Shall I carry that bag for you? | *Oh, thank you. That's kind of you. | Yes, you shall. | No, you're welcome. | I'm sorry to hear that.
+I don't feel like going out tonight. | *OK, let's stay in and watch a film. | Yes, I feel. | I don't like nights. | Congratulations!
+Where are you from? | *I'm from Homs. | I'm a teacher. | I live with my family. | I'm going to Homs.
+My grandmother is in hospital. | *Oh, I'm sorry. I hope she gets better soon. | That's great news. | Well done! | Have a nice day.
+Can I pay by credit card? | *Yes, of course. | Yes, you are. | I'm paying. | No, it's mine.
+@section structure
+___ students are there in your class? | *How many | How much | How long | How often || How many مع المعدود
+I don't like ___ shoes over there. I prefer these. | *those | this | that | them || those للجمع البعيد
+My exam is ___ June. | *in | on | at | for || in مع الأشهر
+Where ___ you go last summer? | *did | do | have | were || الماضي البسيط مع last summer
+If you heat ice, it ___. | *melts | melted | would melt | had melted || الشرط الصفري للحقائق العلمية
+This exercise is ___ than the last one. | *easier | more easy | easiest | the easiest || صيغة المقارنة لصفة تنتهي بـ y
+The thief ___ by the police yesterday. | *was caught | caught | has been caught | is caught || المبني للمجهول في الماضي
+She asked me ___ I liked coffee. | *if | that | what | which || if في نقل أسئلة نعم/لا
+I've got ___ money left. Can you lend me some? | *very little | a few | many | few || little مع غير المعدود
+It's late. We ___ go home now. | *must | must have | could have | would have || must للضرورة في الحاضر
+Would you mind ___ the door? | *closing | to close | close | closed || mind + فعل بـ ing
+The man ___ lives next door is a doctor. | *who | which | whose | whom || who للعاقل في موقع الفاعل
+It was ___ cold that we stayed indoors. | *so | such | too | enough || so + صفة + that
+I ___ him since we left school. | *haven't seen | didn't see | don't see | hadn't see || المضارع التام مع since
+Everyone in the room ___ silent. | *was | were | are | have || everyone مفرد
+Please speak ___. The baby is sleeping. | *quietly | quiet | quieter | quietness || ظرف حال
+I'm afraid ___ dogs. | *of | from | with | at || afraid of
+I wish it ___ raining. I want to go out. | *would stop | will stop | stops | has stopped || wish + would للتذمر من موقف حالي
+Did you make this cake ___? | *yourself | you | yours | your || ضمير انعكاسي للتوكيد
+I'd rather you ___ smoke in the house. | *didn't | don't | won't | not || would rather + فاعل + ماضٍ
+This time tomorrow, we ___ to Paris. | *will be flying | fly | flew | have flown || المستقبل المستمر
+I don't know this word. I'll ___ in the dictionary. | *look it up | look up it | look it for | look it after || look up = يبحث في المعجم، والضمير يأتي في الوسط
+She ___ live in Aleppo, but she moved to Damascus. | *used to | is used to | uses to | was using || used to لعادة أو حالة سابقة
+The bigger the house, ___ it is to clean. | *the harder | harder | the hardest | hardest || the + مقارن ... the + مقارن
+Under no circumstances ___ open this door. | *should you | you should | you must | you not should || قلب بعد Under no circumstances
+He's never been to Egypt, ___? | *has he | hasn't he | is he | did he || never تجعل الجملة منفية ← سؤال ذيلي مثبت
+We had the house ___ last month. | *painted | paint | painting | to paint || have + مفعول + تصريف ثالث
+Where there's a will, there's a ___. | *way | road | path | street || مثل: حيث توجد الإرادة يوجد الطريق
+If it hadn't rained, we ___ to the beach. | *would have gone | would go | will go | had gone || الشرط الثالث
+Mathematics ___ my favourite subject. | *is | are | were | have || أسماء المواد مثل mathematics مفردة
+@section reading
+@passage Teenagers and Smartphones
+Smartphones have changed the way young people communicate, study and spend their free time. A recent study found that the average teenager now spends more than seven hours a day looking at a screen, not including time spent on schoolwork.
+Supporters argue that smartphones give teenagers access to useful information and help them stay in touch with friends and family. They can also be valuable learning tools when used wisely. Critics, however, point out that heavy use can lead to poor sleep, lower marks at school and less physical activity. Some researchers also believe that constantly comparing themselves with others on social media makes some teenagers feel anxious or unhappy.
+Most experts agree that the answer is not to ban smartphones completely but to teach young people to use them in a balanced way.
+@end
+The passage mainly discusses ___. | *the advantages and disadvantages of smartphones for teenagers | how to build a smartphone | the history of social media | why teenagers do not like school
+According to the passage, the average teenager spends more than seven hours a day ___. | *looking at a screen | doing schoolwork | sleeping | playing sport
+In the passage, "Critics" are people who ___. | *point out problems | sell smartphones | design apps | support teenagers
+The word "anxious" is closest in meaning to ___. | *worried | relaxed | bored | proud
+Which of the following is NOT mentioned as a negative effect of heavy smartphone use? | *weaker eyesight | poor sleep | lower marks | less physical activity
+Most experts believe that ___. | *teenagers should learn to use smartphones in a balanced way | smartphones should be banned completely | teenagers should not use social media at all | schools should give every student a smartphone
+@passage The Dead Sea
+The Dead Sea, which lies between Jordan and Palestine, is the lowest place on land. Its shore is about 430 metres below sea level. The lake is fed mainly by the River Jordan, but it has no outlet, so the only way water can leave is by evaporation. As the water evaporates in the hot sun, the salt stays behind. This is why the Dead Sea is almost ten times saltier than the ocean.
+No fish or plants can live in such salty water, which explains its name. However, the high salt content makes the water so dense that people can float on the surface easily without swimming. Visitors from all over the world come to enjoy this strange experience and to cover themselves in the black mud, which is believed to be good for the skin. Sadly, the level of the lake is falling by about one metre every year.
+@end
+The best title for the passage is ___. | *A Lake Unlike Any Other | Fishing in the Dead Sea | The River Jordan | How to Swim Well
+According to the passage, water leaves the Dead Sea by ___. | *evaporation | flowing into the ocean | flowing into a river | being pumped away
+The Dead Sea got its name because ___. | *almost nothing can live in it | many people have died there | it is very old | it is below sea level
+The word "dense" is closest in meaning to ___. | *thick and heavy | clean | cold | shallow
+The word "which" in "which is believed to be good for the skin" refers to ___. | *the black mud | the water | the salt | the surface
+According to the passage, people can float easily because ___. | *the water is very salty | the lake is shallow | the water is warm | they wear special clothes
+Which of the following is true according to the passage? | *The level of the lake is going down. | The lake is getting deeper every year. | Fish can live in the lake. | The lake has many outlets.
+@section writing
+@part completion
+I wonder why ___. | *he didn't come to the meeting | didn't he come to the meeting | he not came to the meeting | did he not come to the meeting || السؤال غير المباشر بلا قلب
+My mother wants me ___. | *to become a doctor | become a doctor | becoming a doctor | that I become doctor || want + مفعول + to + مصدر
+She is afraid ___. | *of flying | to flying | of fly | from flying || afraid of + فعل بـ ing
+They stopped ___ because they were tired. | *working | to working | work | worked || stop + فعل بـ ing = توقّف عن
+This is the first time ___. | *I have visited Paris | I visit Paris | I am visiting Paris | I will visit Paris || This is the first time + المضارع التام
+@part linking
+The shop was closed, ___ we went home. | *so | because | although | unless || so للنتيجة
+I like tea, ___ my brother prefers coffee. | *whereas | because | so | therefore || whereas للمقارنة والتباين
+___ you finish your homework, you can watch TV. | *Once | Although | Despite | Unless || Once = بمجرد أن
+@part error
+My father [*work] [in] a bank [and] [drives] to work. || الفاعل مفرد غائب: works
+[How] [*many] money [do] you [need]? || money غير معدود: How much
+The [*childs] [are] playing [in] [the] park. || جمع child هو children
+I [am] [*agree] [with] [your] opinion. || agree فعل: I agree بدون am
+@exam 5
+@section use
+Goodbye! Have a nice weekend. | *Thanks, you too. | Good morning. | Nice to meet you. | Yes, I have.
+Can I borrow your dictionary? | *Sure, but please give it back tomorrow. | No, you borrowed. | Yes, I can borrow. | It's a dictionary.
+Is it all right if I leave early today? | *Yes, that's fine. | Yes, it's all right with you. | No, I'm leaving. | Yes, I left.
+Excuse me, waiter! This soup is cold. | *I'm very sorry, sir. I'll bring you another one. | Enjoy your meal. | You're welcome. | I like cold weather.
+Which do you prefer, tea or coffee? | *Coffee, please. | Yes, please. | Both of them prefer. | No, thank you, I do.
+What's the matter? You look upset. | *I've lost my wallet. | Nothing matters. | I'm looking at it. | It's a matter of time.
+I'm going to Aleppo tomorrow. | *Really? Have a good trip! | Welcome back! | Get well soon. | Happy birthday.
+How was the exam? | *Not bad. I think I passed. | It was on Monday. | It was in the hall. | Twice.
+Would you like to come for dinner on Friday? | *I'd love to, thanks. | Yes, I like dinner. | No, I wouldn't like dinner. | Yes, I come.
+How far is your house from the university? | *About two kilometres. | About two hours ago. | It's very big. | At the end.
+@section structure
+___ did you arrive? — Last night. | *When | Where | Why | How || When للسؤال عن الزمن
+Is ___ your car outside? | *that | those | these | them || that للمفرد البعيد
+The keys are ___ the table. | *on | at | into | of || on = على سطح
+They ___ in Homs for ten years before they moved. | *had lived | have lived | live | are living || الماضي التام لحدث سبق حدثاً ماضياً
+If I were you, I ___ that job. | *would accept | will accept | accept | accepted || If I were you للنصيحة + would
+Ahmad is ___ student in our class. | *the best | the better | the goodest | best of || تفضيل good هو the best
+A new hospital ___ in our town at the moment. | *is being built | is building | builds | has built || المبني للمجهول في المضارع المستمر
+He asked me ___ help him. | *to | that | for | if || ask + مفعول + to + مصدر
+How ___ sugar do you take in your coffee? | *much | many | lot | few || How much مع غير المعدود
+He ___ be at home. The lights are on. | *must | can't | mustn't | needn't || must للاستنتاج المؤكد
+She avoided ___ the question. | *answering | to answer | answer | answered || avoid + فعل بـ ing
+The girl ___ father is a pilot sits next to me. | *whose | who | which | whom || whose للملكية
+There weren't ___ chairs for everybody. | *enough | too | so | very || enough تأتي قبل الاسم
+It ___ since early this morning. | *has been raining | rains | is raining | rained || المضارع التام المستمر مع since
+Neither of the answers ___ correct. | *is | are | were | have || Neither of + جمع تأخذ فعلاً مفرداً
+The bus was late, so I arrived ___. | *late | lately | latest | lateness || late ظرف بمعنى متأخراً، وlately = مؤخراً
+She is married ___ a doctor. | *to | with | from | by || married to
+I wish you ___ so much noise. | *wouldn't make | don't make | won't make | aren't making || wish + would للتذمر من سلوك شخص
+We met ___ at the conference. | *each other | ourself | us | ourselves each || each other للتبادل
+You ___ have told me earlier! Now it's too late. | *should | must | would rather | had better || should have + تصريف ثالث للوم على الماضي
+I'm sure she ___ the exam next week. | *will pass | passes | passed | has passed || will للتنبؤ
+Our car ___ on the way to the airport. | *broke down | broke up | broke into | broke out || break down = تعطّل
+I ___ to living in a big city now. | *am used | used | use | am using || be used to + فعل بـ ing
+She is ___ intelligent ___ her sister. | *as / as | so / that | more / as | as / than || as + صفة + as للمساواة
+Only then ___ how dangerous the situation was. | *did I realise | I realised | realised I | I did realise || قلب بعد Only then
+There's nothing wrong, ___? | *is there | isn't there | is it | isn't it || nothing تجعل الجملة منفية ← is there
+I'm going to have my eyes ___. | *tested | test | testing | to test || have + مفعول + تصريف ثالث
+Practice makes ___. | *perfect | better | good | well || مثل: التمرين يصنع الإتقان
+If he hadn't eaten so much, he ___ ill last night. | *wouldn't have felt | wouldn't feel | won't feel | didn't feel || الشرط الثالث
+The information you gave me ___ very useful. | *was | were | are | have been || information غير معدود
+@section reading
+@passage The Benefits of Volunteering
+Volunteering means giving your time and skills to help others without being paid. Volunteers work in hospitals, schools, parks and charities, and their help is often essential to these organisations.
+But volunteering does not only benefit the community; it also benefits the volunteers themselves. Studies show that people who volunteer regularly tend to feel happier and less stressed. They meet new people, learn practical skills and gain experience that can help them find a job later. For university students and recent graduates, a period of volunteering can make a CV much more attractive to employers.
+Volunteering does not have to take a lot of time. Even a few hours a month spent reading to children or cleaning a local park can make a real difference. The most important thing is to choose an activity that you genuinely enjoy.
+@end
+The main idea of the passage is that volunteering ___. | *helps both the community and the volunteers | is a well-paid job | takes too much time | is only for students
+According to the passage, volunteers ___. | *are not paid for their work | work only in hospitals | must work full-time | receive a small salary
+The word "essential" is closest in meaning to ___. | *very important | unnecessary | expensive | difficult
+According to the passage, volunteering can help graduates ___. | *make their CV more attractive | earn more money immediately | avoid stress at work | travel abroad
+The word "their" in "their help is often essential" refers to ___. | *the volunteers | the organisations | the hospitals | the parks
+The writer advises readers to ___. | *choose an activity they really enjoy | volunteer every day | stop studying in order to volunteer | work only in charities
+@passage Birds That Cannot Fly
+Penguins are birds, but they cannot fly. Instead, their wings have developed into strong flippers that make them excellent swimmers. Some species can swim at more than 30 kilometres per hour and dive deeper than 500 metres to catch fish.
+Although most people associate penguins with ice and snow, not all of them live in cold places. The Galápagos penguin, for example, lives near the equator. The emperor penguin, the largest species, lives in Antarctica and is famous for the way it looks after its young. After the female lays a single egg, she returns to the sea to feed, and the male keeps the egg warm on his feet for about two months. During this time he eats nothing at all.
+Today several penguin species are in danger because of climate change, overfishing and pollution.
+@end
+The passage is mainly about ___. | *some interesting facts about penguins | why birds can fly | the climate of Antarctica | fishing near the equator
+According to the passage, penguins use their wings to ___. | *swim | fly | keep warm | build nests
+The Galápagos penguin is mentioned as an example of a penguin that ___. | *lives in a warm place | is the largest species | cannot swim | lays many eggs
+The word "associate" is closest in meaning to ___. | *connect | confuse | compare | separate
+While the male emperor penguin keeps the egg warm, he ___. | *does not eat | catches fish | goes to the sea | builds a nest
+The word "she" in "she returns to the sea" refers to ___. | *the female penguin | the egg | the male penguin | the species
+Which of the following is NOT mentioned as a danger to penguins? | *hunting by tourists | climate change | overfishing | pollution
+@section writing
+@part completion
+Can you remember where ___? | *you put the keys | did you put the keys | put you the keys | you did put the keys || السؤال غير المباشر: فاعل ثم فعل
+I'd like you ___ me with this report. | *to help | help | helping | helped || would like + مفعول + to + مصدر
+She is proud ___. | *of her son's success | about her son's success | for her son's success | with her son's success || proud of
+Would you mind ___? | *waiting a few minutes | to wait a few minutes | wait a few minutes | waited a few minutes || mind + فعل بـ ing
+He was the last person ___. | *to leave the office | left the office | leave the office | to leaving the office || the last + اسم + to + مصدر
+@part linking
+I'll lend you the money ___ you pay me back next week. | *provided that | although | even though | in spite of || provided that = بشرط أن
+She was tired; ___, she continued working. | *nevertheless | therefore | because | so that || nevertheless = ومع ذلك
+He didn't go to school ___ he was sick. | *because | although | so | unless || because للسبب
+@part error
+She [can] [*to speak] three [languages] [fluently]. || بعد can يأتي المصدر بدون to
+[This] [*informations] [is] very [useful]. || information لا تُجمع
+We [*was] [very] [tired] [after] the trip. || we تأخذ were
+I [look forward] [to] [*see] you [soon]. || look forward to + فعل بـ ing: seeing

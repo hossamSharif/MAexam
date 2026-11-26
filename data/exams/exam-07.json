@@ -1,0 +1,1055 @@
+{
+ "id": 7,
+ "slug": "exam-07",
+ "title": "Model 07",
+ "titleAr": "النموذج 07",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Good evening. Can I have a table for two, please?",
+       "options": [
+        "Good night.",
+        "Certainly. Follow me, please.",
+        "No, it's evening.",
+        "Yes, two tables."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Do you know where the library is?",
+       "options": [
+        "Yes, I know the library.",
+        "Yes, it's next to the bank.",
+        "No, I'm the library.",
+        "It's a library."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "I'm so tired. I worked all day.",
+       "options": [
+        "Have a good trip.",
+        "Good luck!",
+        "You should get some rest.",
+        "Well done!"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Would you like me to call a taxi for you?",
+       "options": [
+        "Yes, please. That would be great.",
+        "A taxi is yellow.",
+        "No, I wouldn't like you.",
+        "Yes, I call."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "I'm afraid I can't find my ticket.",
+       "options": [
+        "That's a good idea.",
+        "I'm glad to hear that.",
+        "Congratulations!",
+        "Don't worry. Let me help you look for it."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "How do you spell your surname?",
+       "options": [
+        "I spell it well.",
+        "S-A-L-E-H.",
+        "My name is Ali.",
+        "It's long."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "What would you like to drink?",
+       "options": [
+        "I'd like to eat.",
+        "Orange juice, please.",
+        "I drank water.",
+        "Yes, please."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "I've just got engaged!",
+       "options": [
+        "What a pity!",
+        "Sorry to hear that.",
+        "That's fantastic! Congratulations!",
+        "Get well soon."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Do you mind if I use your phone?",
+       "options": [
+        "No, go ahead.",
+        "No, I mind.",
+        "Yes, go ahead.",
+        "Yes, use it."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "Which bus goes to the city centre?",
+       "options": [
+        "It's a big bus.",
+        "By bus.",
+        "Number 12. It stops right here.",
+        "Every ten minutes."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ did you buy? — A new laptop.",
+       "options": [
+        "What",
+        "Who",
+        "Where",
+        "When"
+       ],
+       "answer": 0,
+       "explanation": "What للسؤال عن الشيء"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "___ is my favourite shirt.",
+       "options": [
+        "Them",
+        "This",
+        "Those",
+        "These"
+       ],
+       "answer": 1,
+       "explanation": "This للمفرد القريب"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "The train leaves ___ noon.",
+       "options": [
+        "at",
+        "for",
+        "on",
+        "in"
+       ],
+       "answer": 0,
+       "explanation": "at noon"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "I ___ breakfast when you called.",
+       "options": [
+        "was having",
+        "had had",
+        "am having",
+        "have"
+       ],
+       "answer": 0,
+       "explanation": "الماضي المستمر لحدث قطعه آخر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If she ___ harder, she would get better marks.",
+       "options": [
+        "had studied",
+        "will study",
+        "studied",
+        "studies"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Of all my friends, Omar is ___.",
+       "options": [
+        "taller",
+        "the tallest",
+        "the taller",
+        "tallest of"
+       ],
+       "answer": 1,
+       "explanation": "التفضيل عند المقارنة بين أكثر من اثنين"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The car ___ washed yesterday.",
+       "options": [
+        "did",
+        "is",
+        "has",
+        "was"
+       ],
+       "answer": 3,
+       "explanation": "was + تصريف ثالث للمجهول في الماضي"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He asked me ___ I had finished.",
+       "options": [
+        "what",
+        "whether",
+        "that",
+        "which"
+       ],
+       "answer": 1,
+       "explanation": "whether في نقل أسئلة نعم/لا"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "We need ___ eggs to make this cake.",
+       "options": [
+        "a little",
+        "little",
+        "a few",
+        "much"
+       ],
+       "answer": 2,
+       "explanation": "a few مع المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ be tired after such a long trip.",
+       "options": [
+        "mustn't",
+        "don't have to",
+        "must",
+        "needn't"
+       ],
+       "answer": 2,
+       "explanation": "must للاستنتاج"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "It's no use ___ about it now.",
+       "options": [
+        "worried",
+        "to worry",
+        "worrying",
+        "worry"
+       ],
+       "answer": 2,
+       "explanation": "It's no use + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "Do you know the reason ___ he left?",
+       "options": [
+        "why",
+        "where",
+        "which",
+        "whose"
+       ],
+       "answer": 0,
+       "explanation": "the reason why"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He spoke ___ quickly for me to understand.",
+       "options": [
+        "too",
+        "such",
+        "enough",
+        "so"
+       ],
+       "answer": 0,
+       "explanation": "too + ظرف + for + مفعول + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "When I got to the station, the train ___.",
+       "options": [
+        "had left",
+        "is leaving",
+        "leaves",
+        "has left"
+       ],
+       "answer": 0,
+       "explanation": "الماضي التام لحدث سبق آخر"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Each of the rooms ___ a balcony.",
+       "options": [
+        "have",
+        "has",
+        "were",
+        "are"
+       ],
+       "answer": 1,
+       "explanation": "Each of تأخذ فعلاً مفرداً"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She smiled ___ at the children.",
+       "options": [
+        "happy",
+        "happily",
+        "happier",
+        "happiness"
+       ],
+       "answer": 1,
+       "explanation": "ظرف حال يصف الفعل"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "I'm tired ___ waiting.",
+       "options": [
+        "from",
+        "of",
+        "with",
+        "on"
+       ],
+       "answer": 1,
+       "explanation": "tired of = سئم من"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ speak French.",
+       "options": [
+        "could",
+        "will",
+        "can",
+        "am able"
+       ],
+       "answer": 0,
+       "explanation": "wish + could للتمني في الحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "He cut ___ while he was shaving.",
+       "options": [
+        "he",
+        "his",
+        "himself",
+        "him"
+       ],
+       "answer": 2,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ to wear a uniform at this school; it's the rule.",
+       "options": [
+        "have",
+        "should",
+        "ought",
+        "must"
+       ],
+       "answer": 0,
+       "explanation": "have to للإلزام"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "The plane ___ take off. Fasten your seat belts.",
+       "options": [
+        "will about",
+        "is going",
+        "is about to",
+        "was about"
+       ],
+       "answer": 2,
+       "explanation": "be about to = على وشك"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "She ___ her grandmother. They look very similar.",
+       "options": [
+        "takes off",
+        "takes up",
+        "takes over",
+        "takes after"
+       ],
+       "answer": 3,
+       "explanation": "take after = يشبه أحد أقاربه"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "Did you ___ go to school by bike?",
+       "options": [
+        "used to",
+        "uses to",
+        "using to",
+        "use to"
+       ],
+       "answer": 3,
+       "explanation": "بعد did يأتي use to"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "My new phone is ___ my old one.",
+       "options": [
+        "better than",
+        "best than",
+        "gooder than",
+        "more better than"
+       ],
+       "answer": 0,
+       "explanation": "مقارنة good هي better"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Little ___ that he was being watched.",
+       "options": [
+        "he knew",
+        "knew he",
+        "he did know",
+        "did he know"
+       ],
+       "answer": 3,
+       "explanation": "قلب بعد Little"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "I'm late, ___?",
+       "options": [
+        "aren't I",
+        "am I",
+        "don't I",
+        "isn't I"
+       ],
+       "answer": 0,
+       "explanation": "السؤال الذيلي لـ I am هو aren't I"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "We're having our kitchen ___ next week.",
+       "options": [
+        "redesigning",
+        "redesign",
+        "to redesign",
+        "redesigned"
+       ],
+       "answer": 3,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Honesty is the best ___.",
+       "options": [
+        "policy",
+        "idea",
+        "rule",
+        "way"
+       ],
+       "answer": 0,
+       "explanation": "مثل: الصدق أفضل سياسة"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If I had had enough money, I ___ that car.",
+       "options": [
+        "bought",
+        "would buy",
+        "will buy",
+        "would have bought"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Physics ___ difficult for many students.",
+       "options": [
+        "have been",
+        "are",
+        "were",
+        "is"
+       ],
+       "answer": 3,
+       "explanation": "أسماء العلوم المنتهية بـ s مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The main idea of the passage is ___.",
+       "options": [
+        "why fast food is expensive",
+        "the history of soft drinks",
+        "the health risks of eating too much fast food",
+        "how to open a fast-food restaurant"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, fast food is attractive because it is ___.",
+       "options": [
+        "home-made",
+        "cheap and quick",
+        "full of vitamins",
+        "healthy"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"obesity\" is closest in meaning to ___.",
+       "options": [
+        "being very overweight",
+        "being very tired",
+        "being very thin",
+        "being very hungry"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, why are children \"particularly at risk\"?",
+       "options": [
+        "They cannot read menus.",
+        "Their habits may stay with them for life.",
+        "They don't like vegetables.",
+        "They don't have money."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"they\" in \"the habits they form\" refers to ___.",
+       "options": [
+        "doctors",
+        "restaurants",
+        "governments",
+        "children"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Nutritionists advise that fast food should be ___.",
+       "options": [
+        "eaten only occasionally",
+        "eaten every day",
+        "completely banned",
+        "eaten only by adults"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "Fast Food and Our Health",
+      "text": "Fast food has become part of daily life in many countries. It is cheap, quick and easy to find, which makes it attractive to busy workers and students. A typical fast-food meal, however, contains large amounts of fat, salt and sugar, and very few vitamins.\n\nDoctors say that eating such food too often can lead to serious health problems, including obesity, heart disease and diabetes. Children are particularly at risk because the habits they form when they are young often stay with them for life.\n\nSome governments have responded by asking restaurants to show the number of calories on their menus, while some schools have stopped selling soft drinks. Nutritionists advise that fast food should be an occasional treat rather than a regular meal, and that people should try to eat more fresh fruit and vegetables."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "how camels are adapted to desert life",
+        "sand storms",
+        "the history of the Middle East",
+        "how to ride a camel"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, a camel's hump stores ___.",
+       "options": [
+        "sand",
+        "milk",
+        "water",
+        "fat"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The phrase \"Contrary to popular belief\" suggests that ___.",
+       "options": [
+        "scientists disagree about camels",
+        "many people wrongly think the hump stores water",
+        "camels need a lot of water",
+        "everyone knows the hump stores fat"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"scarce\" is closest in meaning to ___.",
+       "options": [
+        "plentiful",
+        "delicious",
+        "hard to find",
+        "cheap"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "According to the passage, camels have wide, flat feet in order to ___.",
+       "options": [
+        "swim",
+        "run faster",
+        "protect their eyes",
+        "avoid sinking into the sand"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as something people get from camels?",
+       "options": [
+        "meat",
+        "wool",
+        "leather",
+        "milk"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Camels are called \"ships of the desert\" because ___.",
+       "options": [
+        "they look like ships",
+        "people have used them for transport",
+        "they can swim",
+        "they live near the sea"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "Ships of the Desert",
+      "text": "Camels are perfectly suited to life in the desert. Contrary to popular belief, a camel's hump does not store water. Instead, it stores fat, which the animal can use for energy when food is scarce. Camels can go for more than a week without drinking, and when they do find water, they can drink up to 150 litres in a few minutes.\n\nTheir bodies are designed to save water: they sweat very little, and their temperature can rise by several degrees during the day without harming them. Long eyelashes and nostrils that can close protect them from sand storms, while wide, flat feet stop them from sinking into the sand.\n\nFor thousands of years, people in the Middle East and North Africa have depended on camels for transport, milk, meat and wool, which is why they are often called \"ships of the desert\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Nobody knows who ___.",
+       "options": [
+        "breaking the window",
+        "did broke the window",
+        "has broke the window",
+        "broke the window"
+       ],
+       "answer": 3,
+       "explanation": "who فاعل فلا نستخدم did"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The manager had his secretary ___ the letters.",
+       "options": [
+        "typed",
+        "typing",
+        "to type",
+        "type"
+       ],
+       "answer": 3,
+       "explanation": "have + شخص + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He is responsible ___.",
+       "options": [
+        "of organising the meeting",
+        "for organise the meeting",
+        "to organise the meeting",
+        "for organising the meeting"
+       ],
+       "answer": 3,
+       "explanation": "responsible for + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "Don't forget ___ the lights when you leave.",
+       "options": [
+        "turn off",
+        "turned off",
+        "to turn off",
+        "turning off"
+       ],
+       "answer": 2,
+       "explanation": "forget + to لشيء يجب فعله"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "There is no point ___.",
+       "options": [
+        "to argue with him",
+        "in arguing with him",
+        "arguing to him",
+        "in argue with him"
+       ],
+       "answer": 1,
+       "explanation": "There is no point in + فعل بـ ing"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ it was late, the shops were still open.",
+       "options": [
+        "Since",
+        "Because",
+        "So",
+        "Although"
+       ],
+       "answer": 3,
+       "explanation": "Although للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "She saved money ___ she could buy a car.",
+       "options": [
+        "unless",
+        "because",
+        "so that",
+        "although"
+       ],
+       "answer": 2,
+       "explanation": "so that للغاية"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "You will be late ___ you leave now.",
+       "options": [
+        "if",
+        "although",
+        "unless",
+        "so"
+       ],
+       "answer": 2,
+       "explanation": "unless = إلا إذا"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "There are a lot of milk in the fridge.",
+       "parts": [
+        {
+         "text": "There "
+        },
+        {
+         "text": "are",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a lot",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "of",
+         "seg": 2
+        },
+        {
+         "text": " milk "
+        },
+        {
+         "text": "in",
+         "seg": 3
+        },
+        {
+         "text": " the fridge."
+        }
+       ],
+       "options": [
+        "are",
+        "a lot",
+        "of",
+        "in"
+       ],
+       "answer": 0,
+       "explanation": "milk غير معدود: is"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "My friends and I am going to the cinema.",
+       "parts": [
+        {
+         "text": "My friends "
+        },
+        {
+         "text": "and",
+         "seg": 0
+        },
+        {
+         "text": " I "
+        },
+        {
+         "text": "am",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "going",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 3
+        },
+        {
+         "text": " the cinema."
+        }
+       ],
+       "options": [
+        "and",
+        "am",
+        "going",
+        "to"
+       ],
+       "answer": 1,
+       "explanation": "الفاعل جمع (My friends and I): are"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "She told me that she will come the next day.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "told",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "me",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "that",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "she will come",
+         "seg": 3
+        },
+        {
+         "text": " the next day."
+        }
+       ],
+       "options": [
+        "told",
+        "me",
+        "that",
+        "she will come"
+       ],
+       "answer": 3,
+       "explanation": "الكلام المنقول: she would come"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "He drives very careful on the motorway.",
+       "parts": [
+        {
+         "text": "He drives "
+        },
+        {
+         "text": "very",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "careful",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "on",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 3
+        },
+        {
+         "text": " motorway."
+        }
+       ],
+       "options": [
+        "very",
+        "careful",
+        "on",
+        "the"
+       ],
+       "answer": 1,
+       "explanation": "نحتاج ظرفاً: carefully"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

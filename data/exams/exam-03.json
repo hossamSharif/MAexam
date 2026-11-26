@@ -1,0 +1,1049 @@
+{
+ "id": 3,
+ "slug": "exam-03",
+ "title": "Model 03",
+ "titleAr": "النموذج 03",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Would you mind opening the window?",
+       "options": [
+        "Yes, please.",
+        "Yes, I would open.",
+        "Not at all.",
+        "No, I mind."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "How are you getting on at your new job?",
+       "options": [
+        "I'm getting on the bus.",
+        "It's on Monday.",
+        "By car.",
+        "Very well, thanks. I like it."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Let me pay for the coffee.",
+       "options": [
+        "You're welcome.",
+        "Same to you.",
+        "I'm sorry to hear that.",
+        "That's very kind of you."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Excuse me, is there a bank near here?",
+       "options": [
+        "I don't have money.",
+        "Yes, there's one opposite the station.",
+        "No, it isn't near.",
+        "Yes, it's a bank."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "I'm sorry, I can't come to your party.",
+       "options": [
+        "That's a pity. Maybe next time.",
+        "I'm glad.",
+        "Congratulations!",
+        "Good idea!"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "What does your brother look like?",
+       "options": [
+        "He's fine, thanks.",
+        "He looks like television.",
+        "He likes football.",
+        "He's tall with short black hair."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "I love this song!",
+       "options": [
+        "Neither do I.",
+        "So do I.",
+        "So am I.",
+        "I don't too."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Can you tell me the time, please?",
+       "options": [
+        "I have time.",
+        "It's Tuesday.",
+        "Yes, I can tell.",
+        "It's half past four."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "We're going to have a baby.",
+       "options": [
+        "Never mind.",
+        "What a pity!",
+        "Get well soon.",
+        "How wonderful! Congratulations!"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "How much are these apples?",
+       "options": [
+        "Two thousand pounds a kilo.",
+        "Five apples.",
+        "They're red.",
+        "Very much."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ is the meeting? — It's on the second floor.",
+       "options": [
+        "Where",
+        "When",
+        "Who",
+        "What"
+       ],
+       "answer": 0,
+       "explanation": "Where للسؤال عن المكان"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "___ are my keys, not yours.",
+       "options": [
+        "This",
+        "That",
+        "These",
+        "It"
+       ],
+       "answer": 2,
+       "explanation": "These للجمع القريب"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "He was born ___ 12 May 1995.",
+       "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+       ],
+       "answer": 1,
+       "explanation": "on مع التاريخ الكامل"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "We ___ dinner when the lights went out.",
+       "options": [
+        "were having",
+        "have had",
+        "had",
+        "are having"
+       ],
+       "answer": 0,
+       "explanation": "الماضي المستمر لحدث قطعه آخر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "Unless you hurry, you ___ the bus.",
+       "options": [
+        "miss",
+        "would miss",
+        "will miss",
+        "missed"
+       ],
+       "answer": 2,
+       "explanation": "Unless = if not في الشرط الأول"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Today is ___ day of the year.",
+       "options": [
+        "hotter",
+        "the hottest",
+        "the hotter",
+        "hottest"
+       ],
+       "answer": 1,
+       "explanation": "the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "English ___ all over the world.",
+       "options": [
+        "is speaking",
+        "spoke",
+        "is spoken",
+        "speaks"
+       ],
+       "answer": 2,
+       "explanation": "المبني للمجهول في المضارع"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He said, \"I will call you.\" → He said that he ___ me.",
+       "options": [
+        "has called",
+        "will calls",
+        "would call",
+        "calls"
+       ],
+       "answer": 2,
+       "explanation": "الكلام المنقول: will تصبح would"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "Would you like ___ sugar in your tea?",
+       "options": [
+        "some",
+        "few",
+        "a few",
+        "many"
+       ],
+       "answer": 0,
+       "explanation": "some في العرض المهذب"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "Look at those clouds. It ___ rain soon.",
+       "options": [
+        "might have",
+        "must have",
+        "might",
+        "should have"
+       ],
+       "answer": 2,
+       "explanation": "might للاحتمال في المستقبل"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I enjoy ___ to music in the evening.",
+       "options": [
+        "to listen",
+        "listen",
+        "listened",
+        "listening"
+       ],
+       "answer": 3,
+       "explanation": "enjoy + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "That's the hotel ___ we stayed last summer.",
+       "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+       ],
+       "answer": 3,
+       "explanation": "where للمكان"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "She was ___ tired to continue walking.",
+       "options": [
+        "very much",
+        "too",
+        "so much",
+        "enough"
+       ],
+       "answer": 1,
+       "explanation": "too + صفة + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "By the time we arrived, the film ___.",
+       "options": [
+        "already starts",
+        "has already started",
+        "had already started",
+        "already start"
+       ],
+       "answer": 2,
+       "explanation": "الماضي التام لحدث سبق حدثاً ماضياً"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "One of my friends ___ in London.",
+       "options": [
+        "live",
+        "are living",
+        "lives",
+        "have lived"
+       ],
+       "answer": 2,
+       "explanation": "One of + جمع تأخذ فعلاً مفرداً"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He answered the questions ___.",
+       "options": [
+        "correctly",
+        "correct",
+        "corrected",
+        "correction"
+       ],
+       "answer": 0,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "She is good ___ mathematics.",
+       "options": [
+        "for",
+        "on",
+        "in",
+        "at"
+       ],
+       "answer": 3,
+       "explanation": "good at"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "If only I ___ how to swim!",
+       "options": [
+        "knew",
+        "am knowing",
+        "will know",
+        "know"
+       ],
+       "answer": 0,
+       "explanation": "If only + ماضٍ للتمني في الحاضر"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "They looked at ___ in the mirror.",
+       "options": [
+        "themselves",
+        "theirselves",
+        "them",
+        "theirs"
+       ],
+       "answer": 0,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You look tired. You ___ get some rest.",
+       "options": [
+        "would",
+        "should",
+        "shall have",
+        "had"
+       ],
+       "answer": 1,
+       "explanation": "should للنصيحة"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "This time next week, I ___ on a beach.",
+       "options": [
+        "will be lying",
+        "lay",
+        "lie",
+        "am lain"
+       ],
+       "answer": 0,
+       "explanation": "المستقبل المستمر"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "I can't ___ this noise any longer.",
+       "options": [
+        "put up with",
+        "put away",
+        "put on",
+        "put out"
+       ],
+       "answer": 0,
+       "explanation": "put up with = يتحمّل"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "There ___ be a cinema here, but now it's a supermarket.",
+       "options": [
+        "used to",
+        "was used to",
+        "uses to",
+        "use to"
+       ],
+       "answer": 0,
+       "explanation": "used to لحالة سابقة انتهت"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "The ___ you leave, the earlier you'll arrive.",
+       "options": [
+        "more soon",
+        "soon",
+        "soonest",
+        "sooner"
+       ],
+       "answer": 3,
+       "explanation": "the + مقارن ... the + مقارن"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Hardly ___ the house when it started to rain.",
+       "options": [
+        "we left",
+        "we had left",
+        "did we left",
+        "had we left"
+       ],
+       "answer": 3,
+       "explanation": "قلب بعد Hardly مع الماضي التام"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "She can't swim, ___?",
+       "options": [
+        "doesn't she",
+        "can she",
+        "can't she",
+        "does she"
+       ],
+       "answer": 1,
+       "explanation": "جملة منفية ← سؤال ذيلي مثبت"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I need to get my watch ___.",
+       "options": [
+        "fix",
+        "fixed",
+        "to fixing",
+        "fixing"
+       ],
+       "answer": 1,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Better late than ___.",
+       "options": [
+        "ever",
+        "sometimes",
+        "never",
+        "always"
+       ],
+       "answer": 2,
+       "explanation": "مثل: أن تأتي متأخراً خير من ألا تأتي"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If she had taken a taxi, she ___ late.",
+       "options": [
+        "won't be",
+        "hadn't been",
+        "wouldn't be",
+        "wouldn't have been"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The police ___ looking for the thief.",
+       "options": [
+        "is",
+        "are",
+        "was",
+        "has"
+       ],
+       "answer": 1,
+       "explanation": "police اسم جمع"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The main purpose of the passage is to ___.",
+       "options": [
+        "explain the benefits of recycling",
+        "describe how landfills are built",
+        "advertise televisions",
+        "complain about large cities"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, landfills can ___.",
+       "options": [
+        "save trees",
+        "create new products",
+        "pollute soil and water",
+        "produce energy"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"practical\" is closest in meaning to ___.",
+       "options": [
+        "old",
+        "useful",
+        "impossible",
+        "expensive"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The example of the aluminium can shows that recycling ___.",
+       "options": [
+        "pollutes water",
+        "saves energy",
+        "is very difficult",
+        "is expensive"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"where it can pollute\" refers to ___.",
+       "options": [
+        "the soil",
+        "the world",
+        "waste",
+        "recycling"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Why do many towns give families different bins?",
+       "options": [
+        "to help people separate their rubbish correctly",
+        "to reduce the number of cans",
+        "to collect more money",
+        "because bins are cheap"
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "Why Recycling Matters",
+      "text": "Every year the world produces more than two billion tonnes of rubbish, and the amount is growing quickly as cities become larger. Much of this waste ends up in landfills, where it can pollute the soil and water for hundreds of years.\n\nRecycling offers a practical solution. When we recycle paper, glass, metal and some plastics, these materials can be turned into new products instead of being thrown away. Recycling one aluminium can, for example, saves enough energy to run a television for three hours. It also reduces the need to cut down trees and dig for new raw materials.\n\nHowever, recycling only works if people separate their rubbish correctly. A single dirty item can spoil a whole container of material. For this reason, many towns now give families different bins for different kinds of waste."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The passage mainly compares ___.",
+       "options": [
+        "wars in ancient Greece",
+        "different kinds of running races",
+        "the ancient and the modern Olympic Games",
+        "Greek and French history"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, winners in the ancient Games received ___.",
+       "options": [
+        "a crown of olive leaves",
+        "a large amount of money",
+        "a chariot",
+        "a gold medal"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"allowed\" is closest in meaning to ___.",
+       "options": [
+        "trained",
+        "permitted",
+        "forced",
+        "invited"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "Why were wars stopped during the ancient Games?",
+       "options": [
+        "So that people could travel safely.",
+        "So that money could be saved.",
+        "Because all soldiers were athletes.",
+        "Because the king ordered it."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT true about the ancient Games?",
+       "options": [
+        "Wrestling was added later.",
+        "Women competed in most sports.",
+        "They ended in the fourth century AD.",
+        "They began in 776 BC."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"He\" in \"He believed that sport...\" refers to ___.",
+       "options": [
+        "an ancient athlete",
+        "Pierre de Coubertin",
+        "the winner",
+        "a Greek king"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, Coubertin believed that sport could ___.",
+       "options": [
+        "stop all diseases",
+        "replace education",
+        "make people rich",
+        "bring nations together in peace"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "The Olympic Games: Then and Now",
+      "text": "The first Olympic Games were held in ancient Greece in 776 BC in the town of Olympia. At first there was only one event, a short running race, but over the centuries new sports such as wrestling, boxing and chariot racing were added. Only free Greek men were allowed to take part, and the winners received a simple crown made of olive leaves rather than money. During the Games, wars between Greek cities were stopped so that athletes and visitors could travel safely.\n\nThe ancient Games ended in the fourth century AD, and they were forgotten for about 1,500 years. In 1896 a Frenchman, Pierre de Coubertin, organised the first modern Olympics in Athens. He believed that sport could bring the nations of the world together in peace. Today more than 200 countries send athletes to the Games, and women compete in almost every sport."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Do you know how much ___?",
+       "options": [
+        "costs this camera",
+        "does this camera cost",
+        "this camera costs",
+        "this camera does cost"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The film was so boring that ___.",
+       "options": [
+        "I fell asleep",
+        "I have fall asleep",
+        "fell asleep I",
+        "I falling asleep"
+       ],
+       "answer": 0,
+       "explanation": "so + صفة + that + جملة كاملة"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "I'm thinking ___.",
+       "options": [
+        "of buy a new car",
+        "of buying a new car",
+        "for buying a new car",
+        "to buy a new car"
+       ],
+       "answer": 1,
+       "explanation": "think of + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "He insisted ___.",
+       "options": [
+        "on pay the bill",
+        "paying on the bill",
+        "on paying the bill",
+        "to pay the bill"
+       ],
+       "answer": 2,
+       "explanation": "insist on + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "It is important ___.",
+       "options": [
+        "drinking plenty water",
+        "that drink plenty of water",
+        "to drink plenty of water",
+        "for drink plenty of water"
+       ],
+       "answer": 2,
+       "explanation": "It is + صفة + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "She took a taxi ___ she wouldn't be late.",
+       "options": [
+        "although",
+        "unless",
+        "because of",
+        "so that"
+       ],
+       "answer": 3,
+       "explanation": "so that للغاية"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "___ he is very rich, he is not happy.",
+       "options": [
+        "Despite",
+        "So",
+        "Because",
+        "Even though"
+       ],
+       "answer": 3,
+       "explanation": "Even though للتناقض مع جملة"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "You can have tea ___ coffee.",
+       "options": [
+        "nor",
+        "so",
+        "but",
+        "or"
+       ],
+       "answer": 3,
+       "explanation": "or للتخيير"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "The children was playing in the garden when it started to rain.",
+       "parts": [
+        {
+         "text": "The",
+         "seg": 0
+        },
+        {
+         "text": " children "
+        },
+        {
+         "text": "was",
+         "seg": 1
+        },
+        {
+         "text": " playing "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " the garden "
+        },
+        {
+         "text": "when",
+         "seg": 3
+        },
+        {
+         "text": " it started to rain."
+        }
+       ],
+       "options": [
+        "The",
+        "was",
+        "in",
+        "when"
+       ],
+       "answer": 1,
+       "explanation": "children جمع: were"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "I didn't went to the party last night.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "didn't",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "went",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 2
+        },
+        {
+         "text": " the party "
+        },
+        {
+         "text": "last",
+         "seg": 3
+        },
+        {
+         "text": " night."
+        }
+       ],
+       "options": [
+        "didn't",
+        "went",
+        "to",
+        "last"
+       ],
+       "answer": 1,
+       "explanation": "بعد didn't يأتي المصدر: go"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "She has lived in this city since five years.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "has lived",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 1
+        },
+        {
+         "text": " this city "
+        },
+        {
+         "text": "since",
+         "seg": 2
+        },
+        {
+         "text": " five "
+        },
+        {
+         "text": "years",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "has lived",
+        "in",
+        "since",
+        "years"
+       ],
+       "answer": 2,
+       "explanation": "مع المدة نستخدم for"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "An university is a place where people study.",
+       "parts": [
+        {
+         "text": "An",
+         "seg": 0
+        },
+        {
+         "text": " university "
+        },
+        {
+         "text": "is",
+         "seg": 1
+        },
+        {
+         "text": " a place "
+        },
+        {
+         "text": "where",
+         "seg": 2
+        },
+        {
+         "text": " people "
+        },
+        {
+         "text": "study",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "An",
+        "is",
+        "where",
+        "study"
+       ],
+       "answer": 0,
+       "explanation": "university تبدأ بصوت ساكن: a university"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

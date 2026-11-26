@@ -1,0 +1,1049 @@
+{
+ "id": 11,
+ "slug": "exam-11",
+ "title": "Model 11",
+ "titleAr": "النموذج 11",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Can I take your order?",
+       "options": [
+        "No, it's my order.",
+        "I ordered yesterday.",
+        "Yes, I'll have the chicken, please.",
+        "Yes, take it."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "I'm going to the supermarket. Do you need anything?",
+       "options": [
+        "Yes, could you get some bread?",
+        "I went yesterday.",
+        "No, I'm not a supermarket.",
+        "Yes, I need you."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Hello, is that Dr. Samir's clinic?",
+       "options": [
+        "No, I'm fine.",
+        "It's Monday.",
+        "Yes, I am the clinic.",
+        "Yes, it is. How can I help you?"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I hope you feel better soon.",
+       "options": [
+        "I'm sorry.",
+        "Thanks. I'm sure I'll be fine.",
+        "You too.",
+        "Congratulations!"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Who's calling, please?",
+       "options": [
+        "Yes, please.",
+        "It's a call.",
+        "I'm calling you.",
+        "It's Nadia, from the bank."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "How about going for a walk?",
+       "options": [
+        "How about?",
+        "Why not? It's a lovely day.",
+        "No, I'm about.",
+        "Yes, I'm walking now."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Excuse me, does this bus go to the university?",
+       "options": [
+        "No, you need the number 5.",
+        "It's a big bus.",
+        "Yes, I'm going.",
+        "I'm a student."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "We won the match!",
+       "options": [
+        "Get well soon.",
+        "Never mind.",
+        "Oh, I'm sorry.",
+        "Brilliant! Well done!"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Could you speak a bit more slowly, please?",
+       "options": [
+        "Yes, I could speak.",
+        "Of course. Sorry about that.",
+        "Speak slowly.",
+        "No, I'm slow."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "How long have you lived here?",
+       "options": [
+        "Since 2010.",
+        "Next year.",
+        "In 2010 I lived.",
+        "Two years ago."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ is it from here to Homs? — About 160 kilometres.",
+       "options": [
+        "How many",
+        "How much",
+        "How far",
+        "How long"
+       ],
+       "answer": 2,
+       "explanation": "How far للسؤال عن المسافة"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "Have you got ___ brothers or sisters?",
+       "options": [
+        "a",
+        "much",
+        "any",
+        "some"
+       ],
+       "answer": 2,
+       "explanation": "any في السؤال مع الجمع"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I'll be on holiday ___ two weeks.",
+       "options": [
+        "while",
+        "for",
+        "during",
+        "since"
+       ],
+       "answer": 1,
+       "explanation": "for مع المدة"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "He ___ his leg while he was playing football.",
+       "options": [
+        "broke",
+        "was breaking",
+        "breaks",
+        "has broken"
+       ],
+       "answer": 0,
+       "explanation": "الماضي البسيط لحدث قصير قطع حدثاً مستمراً"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If I ___ his number, I would call him.",
+       "options": [
+        "know",
+        "had known",
+        "will know",
+        "knew"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثاني"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Today is ___ than yesterday.",
+       "options": [
+        "the warmer",
+        "warmer",
+        "warmest",
+        "more warm"
+       ],
+       "answer": 1,
+       "explanation": "صيغة المقارنة لصفة قصيرة"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "This problem must ___ immediately.",
+       "options": [
+        "be solved",
+        "be solving",
+        "solve",
+        "solved"
+       ],
+       "answer": 0,
+       "explanation": "المبني للمجهول بعد الأفعال الناقصة: be + تصريف ثالث"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He wanted to know ___ I was going.",
+       "options": [
+        "that",
+        "where was",
+        "where did",
+        "where"
+       ],
+       "answer": 3,
+       "explanation": "السؤال المنقول بلا قلب"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "There's ___ water in the bottle. Let's buy some more.",
+       "options": [
+        "hardly any",
+        "plenty of",
+        "a lot of",
+        "too much"
+       ],
+       "answer": 0,
+       "explanation": "hardly any = تقريباً لا شيء"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "I ___ finish this report by tomorrow. My boss insists.",
+       "options": [
+        "have to",
+        "needn't",
+        "mustn't",
+        "can't"
+       ],
+       "answer": 0,
+       "explanation": "have to لإلزام خارجي"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I can't help ___ when I see that film.",
+       "options": [
+        "to laugh",
+        "laugh",
+        "laughing",
+        "laughed"
+       ],
+       "answer": 2,
+       "explanation": "can't help + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "Mr. Kamal, ___ son is my friend, is a lawyer.",
+       "options": [
+        "whose",
+        "which",
+        "who",
+        "whom"
+       ],
+       "answer": 0,
+       "explanation": "whose للملكية"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "The questions were ___ difficult that nobody answered them.",
+       "options": [
+        "too",
+        "such",
+        "enough",
+        "so"
+       ],
+       "answer": 3,
+       "explanation": "so + صفة + that"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ him for years. We are old friends.",
+       "options": [
+        "know",
+        "knew",
+        "am knowing",
+        "have known"
+       ],
+       "answer": 3,
+       "explanation": "المضارع التام مع for، وknow لا يأتي مستمراً"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "The rich ___ to pay more taxes.",
+       "options": [
+        "was",
+        "have",
+        "has",
+        "is"
+       ],
+       "answer": 1,
+       "explanation": "the + صفة = جمع (الأغنياء)"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "She sings ___.",
+       "options": [
+        "beauty",
+        "beautifully",
+        "more beautiful",
+        "beautiful"
+       ],
+       "answer": 1,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "We waited ___ midnight, but he didn't come.",
+       "options": [
+        "until",
+        "by",
+        "during",
+        "since"
+       ],
+       "answer": 0,
+       "explanation": "until = حتى (استمرار)"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I'd rather walk ___ take the bus.",
+       "options": [
+        "than",
+        "as",
+        "to",
+        "that"
+       ],
+       "answer": 0,
+       "explanation": "would rather ... than"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Did you enjoy ___ at the wedding, children?",
+       "options": [
+        "you",
+        "yourselves",
+        "yourself's",
+        "your"
+       ],
+       "answer": 1,
+       "explanation": "ضمير انعكاسي للجمع"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "We ___ wait long; the bus came at once.",
+       "options": [
+        "didn't have to",
+        "mustn't",
+        "don't have",
+        "haven't to"
+       ],
+       "answer": 0,
+       "explanation": "didn't have to = لم نضطر"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "Next year my parents ___ married for thirty years.",
+       "options": [
+        "are",
+        "will have been",
+        "have been",
+        "will be being"
+       ],
+       "answer": 1,
+       "explanation": "المستقبل التام"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "The price of bread has gone ___ again.",
+       "options": [
+        "in",
+        "off",
+        "up",
+        "on"
+       ],
+       "answer": 2,
+       "explanation": "go up = ارتفع"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "People ___ to travel by horse before cars were invented.",
+       "options": [
+        "using",
+        "were used",
+        "used",
+        "use"
+       ],
+       "answer": 2,
+       "explanation": "used to لعادة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "Tea is ___ popular ___ coffee in Britain.",
+       "options": [
+        "more / as",
+        "as / than",
+        "as / as",
+        "so / than"
+       ],
+       "answer": 2,
+       "explanation": "as + صفة + as"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Not until I got home ___ that I had lost my keys.",
+       "options": [
+        "I realised",
+        "I did realise",
+        "did I realise",
+        "realised I"
+       ],
+       "answer": 2,
+       "explanation": "قلب بعد Not until"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "You've met my wife, ___?",
+       "options": [
+        "aren't you",
+        "haven't you",
+        "have you",
+        "didn't you"
+       ],
+       "answer": 1,
+       "explanation": "have في الجملة ← haven't you"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I'll get someone ___ the roof.",
+       "options": [
+        "repairing",
+        "repaired",
+        "repair",
+        "to repair"
+       ],
+       "answer": 3,
+       "explanation": "get + شخص + to + مصدر"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Every cloud has a silver ___.",
+       "options": [
+        "line",
+        "lining",
+        "colour",
+        "sky"
+       ],
+       "answer": 1,
+       "explanation": "مثل: في كل محنة منحة"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If she had listened to me, she ___ that mistake.",
+       "options": [
+        "won't make",
+        "wouldn't have made",
+        "didn't make",
+        "wouldn't make"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The scissors ___ on the table.",
+       "options": [
+        "has been",
+        "was",
+        "are",
+        "is"
+       ],
+       "answer": 2,
+       "explanation": "scissors جمع دائماً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the history of farming",
+        "how glaciers are formed",
+        "the shortage of fresh water and ways to save it",
+        "the life of ocean animals"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, most of the Earth's water ___.",
+       "options": [
+        "is fresh",
+        "is used in farming",
+        "is frozen in taps",
+        "is too salty to drink"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The phrase \"under pressure\" in the passage means ___.",
+       "options": [
+        "facing difficulties",
+        "growing quickly",
+        "completely clean",
+        "very cheap"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, about seventy per cent of fresh water is used for ___.",
+       "options": [
+        "industry",
+        "drinking",
+        "farming",
+        "showers"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"the best ways to save it\" refers to ___.",
+       "options": [
+        "irrigation",
+        "farming",
+        "the population",
+        "fresh water"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a way to save water?",
+       "options": [
+        "repairing leaking taps",
+        "drinking less tea",
+        "drip irrigation",
+        "taking shorter showers"
+       ],
+       "answer": 1
+      }
+     ],
+     "passage": {
+      "title": "A Thirsty Planet",
+      "text": "Water covers about seventy per cent of the Earth's surface, yet only a tiny part of it is fresh water that people can use. Most of the planet's water is in the oceans and is too salty to drink, and much of the fresh water is frozen in glaciers.\n\nAs the world's population grows, the demand for water for drinking, farming and industry is increasing. Today more than two billion people live in countries where water supplies are under pressure. Farming uses about seventy per cent of all fresh water, so improving irrigation is one of the best ways to save it. Modern methods such as drip irrigation deliver water directly to the roots of plants and can reduce waste by half.\n\nAt home, simple actions such as repairing leaking taps and taking shorter showers can also make a difference."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "Computers in India",
+        "How to Win at Chess",
+        "The Arab Conquests",
+        "From India to the World: The Story of Chess"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, chess probably began in ___.",
+       "options": [
+        "India",
+        "Persia",
+        "Spain",
+        "Italy"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "According to the passage, Arab players ___.",
+       "options": [
+        "invented the queen",
+        "built Deep Blue",
+        "brought chess to India",
+        "wrote early books on chess strategy"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"it became known as shatranj\" refers to ___.",
+       "options": [
+        "the game",
+        "the world",
+        "India",
+        "Persia"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "According to the passage, how did the queen change in the fifteenth century?",
+       "options": [
+        "She became weaker.",
+        "She was removed from the game.",
+        "She became the most powerful piece.",
+        "She could move only one square."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"defeated\" is closest in meaning to ___.",
+       "options": [
+        "taught",
+        "met",
+        "helped",
+        "beat"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Which of the following is true according to the passage?",
+       "options": [
+        "The rules of chess have never changed.",
+        "Chess cannot be played online.",
+        "A computer beat the world champion in 1997.",
+        "Chess reached Europe in the sixth century."
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "The Long History of Chess",
+      "text": "Chess is one of the oldest board games in the world. It probably began in India around the sixth century AD, in a form called chaturanga. From India the game travelled to Persia, where it became known as shatranj, and after the Arab conquests it spread across the Islamic world. Arab players wrote some of the earliest books on chess strategy.\n\nThe game reached Europe through Spain and Italy around the tenth century, and over time its rules changed. The queen, for example, was once a weak piece that could move only one square diagonally; in the fifteenth century she became the most powerful piece on the board.\n\nToday chess is played by millions of people, both face to face and online. In 1997 a computer called Deep Blue defeated the world champion, Garry Kasparov, in a match for the first time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Could you explain why ___?",
+       "options": [
+        "the train delayed was",
+        "the train was delayed",
+        "was the train delayed",
+        "did the train delay"
+       ],
+       "answer": 1,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "The police officer ordered the driver ___.",
+       "options": [
+        "to stop",
+        "stop",
+        "stopped",
+        "stopping"
+       ],
+       "answer": 0,
+       "explanation": "order + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "She is worried ___.",
+       "options": [
+        "for losing her job",
+        "about lose her job",
+        "about losing her job",
+        "to lose her job"
+       ],
+       "answer": 2,
+       "explanation": "worried about + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "It's worth ___ the museum.",
+       "options": [
+        "to visit",
+        "visit",
+        "visited",
+        "visiting"
+       ],
+       "answer": 3,
+       "explanation": "It's worth + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "He was too tired ___.",
+       "options": [
+        "for finish the race",
+        "finish the race",
+        "to finish the race",
+        "finishing the race"
+       ],
+       "answer": 2,
+       "explanation": "too + صفة + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "___ it was expensive, I bought it.",
+       "options": [
+        "Because",
+        "Even though",
+        "So",
+        "Unless"
+       ],
+       "answer": 1,
+       "explanation": "Even though للتناقض"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "I'll wait here ___ you come back.",
+       "options": [
+        "until",
+        "by",
+        "although",
+        "despite"
+       ],
+       "answer": 0,
+       "explanation": "until = إلى أن"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "Ali likes football, ___ does his brother.",
+       "options": [
+        "and neither",
+        "or so",
+        "but so",
+        "and so"
+       ],
+       "answer": 3,
+       "explanation": "and so + فعل مساعد + فاعل للموافقة في الإثبات"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "The weather is very nice today morning.",
+       "parts": [
+        {
+         "text": "The weather "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "very",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "nice",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "today morning",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "is",
+        "very",
+        "nice",
+        "today morning"
+       ],
+       "answer": 3,
+       "explanation": "الصواب: this morning"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "Much people believe that money brings happiness.",
+       "parts": [
+        {
+         "text": "Much",
+         "seg": 0
+        },
+        {
+         "text": " people "
+        },
+        {
+         "text": "believe",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "that",
+         "seg": 2
+        },
+        {
+         "text": " money brings "
+        },
+        {
+         "text": "happiness",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Much",
+        "believe",
+        "that",
+        "happiness"
+       ],
+       "answer": 0,
+       "explanation": "people معدود: Many"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "She has lived at Damascus since 2015.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "has",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "lived",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "at",
+         "seg": 2
+        },
+        {
+         "text": " Damascus "
+        },
+        {
+         "text": "since",
+         "seg": 3
+        },
+        {
+         "text": " 2015."
+        }
+       ],
+       "options": [
+        "has",
+        "lived",
+        "at",
+        "since"
+       ],
+       "answer": 2,
+       "explanation": "مع المدن نستخدم in"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Neither Sami or his sister likes fish.",
+       "parts": [
+        {
+         "text": "Neither",
+         "seg": 0
+        },
+        {
+         "text": " Sami "
+        },
+        {
+         "text": "or",
+         "seg": 1
+        },
+        {
+         "text": " his sister "
+        },
+        {
+         "text": "likes",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "fish",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "Neither",
+        "or",
+        "likes",
+        "fish"
+       ],
+       "answer": 1,
+       "explanation": "neither يأتي مع nor"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

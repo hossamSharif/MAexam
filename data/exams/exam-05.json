@@ -1,0 +1,1052 @@
+{
+ "id": 5,
+ "slug": "exam-05",
+ "title": "Model 05",
+ "titleAr": "النموذج 05",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Goodbye! Have a nice weekend.",
+       "options": [
+        "Nice to meet you.",
+        "Thanks, you too.",
+        "Good morning.",
+        "Yes, I have."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Can I borrow your dictionary?",
+       "options": [
+        "No, you borrowed.",
+        "Yes, I can borrow.",
+        "It's a dictionary.",
+        "Sure, but please give it back tomorrow."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Is it all right if I leave early today?",
+       "options": [
+        "No, I'm leaving.",
+        "Yes, it's all right with you.",
+        "Yes, I left.",
+        "Yes, that's fine."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "Excuse me, waiter! This soup is cold.",
+       "options": [
+        "You're welcome.",
+        "I like cold weather.",
+        "Enjoy your meal.",
+        "I'm very sorry, sir. I'll bring you another one."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Which do you prefer, tea or coffee?",
+       "options": [
+        "Coffee, please.",
+        "No, thank you, I do.",
+        "Yes, please.",
+        "Both of them prefer."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "What's the matter? You look upset.",
+       "options": [
+        "I'm looking at it.",
+        "It's a matter of time.",
+        "I've lost my wallet.",
+        "Nothing matters."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "I'm going to Aleppo tomorrow.",
+       "options": [
+        "Happy birthday.",
+        "Get well soon.",
+        "Welcome back!",
+        "Really? Have a good trip!"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "How was the exam?",
+       "options": [
+        "Not bad. I think I passed.",
+        "It was in the hall.",
+        "Twice.",
+        "It was on Monday."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Would you like to come for dinner on Friday?",
+       "options": [
+        "Yes, I like dinner.",
+        "I'd love to, thanks.",
+        "Yes, I come.",
+        "No, I wouldn't like dinner."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "How far is your house from the university?",
+       "options": [
+        "At the end.",
+        "It's very big.",
+        "About two kilometres.",
+        "About two hours ago."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ did you arrive? — Last night.",
+       "options": [
+        "When",
+        "Why",
+        "How",
+        "Where"
+       ],
+       "answer": 0,
+       "explanation": "When للسؤال عن الزمن"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "Is ___ your car outside?",
+       "options": [
+        "them",
+        "that",
+        "these",
+        "those"
+       ],
+       "answer": 1,
+       "explanation": "that للمفرد البعيد"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "The keys are ___ the table.",
+       "options": [
+        "at",
+        "into",
+        "of",
+        "on"
+       ],
+       "answer": 3,
+       "explanation": "on = على سطح"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "They ___ in Homs for ten years before they moved.",
+       "options": [
+        "had lived",
+        "have lived",
+        "live",
+        "are living"
+       ],
+       "answer": 0,
+       "explanation": "الماضي التام لحدث سبق حدثاً ماضياً"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If I were you, I ___ that job.",
+       "options": [
+        "will accept",
+        "accepted",
+        "would accept",
+        "accept"
+       ],
+       "answer": 2,
+       "explanation": "If I were you للنصيحة + would"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Ahmad is ___ student in our class.",
+       "options": [
+        "the goodest",
+        "the better",
+        "best of",
+        "the best"
+       ],
+       "answer": 3,
+       "explanation": "تفضيل good هو the best"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "A new hospital ___ in our town at the moment.",
+       "options": [
+        "is building",
+        "is being built",
+        "has built",
+        "builds"
+       ],
+       "answer": 1,
+       "explanation": "المبني للمجهول في المضارع المستمر"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He asked me ___ help him.",
+       "options": [
+        "for",
+        "that",
+        "to",
+        "if"
+       ],
+       "answer": 2,
+       "explanation": "ask + مفعول + to + مصدر"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "How ___ sugar do you take in your coffee?",
+       "options": [
+        "much",
+        "few",
+        "lot",
+        "many"
+       ],
+       "answer": 0,
+       "explanation": "How much مع غير المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "He ___ be at home. The lights are on.",
+       "options": [
+        "must",
+        "can't",
+        "needn't",
+        "mustn't"
+       ],
+       "answer": 0,
+       "explanation": "must للاستنتاج المؤكد"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "She avoided ___ the question.",
+       "options": [
+        "answer",
+        "answering",
+        "answered",
+        "to answer"
+       ],
+       "answer": 1,
+       "explanation": "avoid + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The girl ___ father is a pilot sits next to me.",
+       "options": [
+        "whom",
+        "whose",
+        "who",
+        "which"
+       ],
+       "answer": 1,
+       "explanation": "whose للملكية"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "There weren't ___ chairs for everybody.",
+       "options": [
+        "enough",
+        "too",
+        "so",
+        "very"
+       ],
+       "answer": 0,
+       "explanation": "enough تأتي قبل الاسم"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "It ___ since early this morning.",
+       "options": [
+        "has been raining",
+        "rained",
+        "is raining",
+        "rains"
+       ],
+       "answer": 0,
+       "explanation": "المضارع التام المستمر مع since"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Neither of the answers ___ correct.",
+       "options": [
+        "were",
+        "are",
+        "is",
+        "have"
+       ],
+       "answer": 2,
+       "explanation": "Neither of + جمع تأخذ فعلاً مفرداً"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "The bus was late, so I arrived ___.",
+       "options": [
+        "late",
+        "lately",
+        "latest",
+        "lateness"
+       ],
+       "answer": 0,
+       "explanation": "late ظرف بمعنى متأخراً، وlately = مؤخراً"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "She is married ___ a doctor.",
+       "options": [
+        "to",
+        "by",
+        "with",
+        "from"
+       ],
+       "answer": 0,
+       "explanation": "married to"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish you ___ so much noise.",
+       "options": [
+        "don't make",
+        "won't make",
+        "aren't making",
+        "wouldn't make"
+       ],
+       "answer": 3,
+       "explanation": "wish + would للتذمر من سلوك شخص"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "We met ___ at the conference.",
+       "options": [
+        "us",
+        "each other",
+        "ourselves each",
+        "ourself"
+       ],
+       "answer": 1,
+       "explanation": "each other للتبادل"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ have told me earlier! Now it's too late.",
+       "options": [
+        "should",
+        "would rather",
+        "had better",
+        "must"
+       ],
+       "answer": 0,
+       "explanation": "should have + تصريف ثالث للوم على الماضي"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "I'm sure she ___ the exam next week.",
+       "options": [
+        "passes",
+        "will pass",
+        "has passed",
+        "passed"
+       ],
+       "answer": 1,
+       "explanation": "will للتنبؤ"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Our car ___ on the way to the airport.",
+       "options": [
+        "broke into",
+        "broke down",
+        "broke out",
+        "broke up"
+       ],
+       "answer": 1,
+       "explanation": "break down = تعطّل"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I ___ to living in a big city now.",
+       "options": [
+        "used",
+        "am using",
+        "am used",
+        "use"
+       ],
+       "answer": 2,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "She is ___ intelligent ___ her sister.",
+       "options": [
+        "as / as",
+        "so / that",
+        "as / than",
+        "more / as"
+       ],
+       "answer": 0,
+       "explanation": "as + صفة + as للمساواة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Only then ___ how dangerous the situation was.",
+       "options": [
+        "I realised",
+        "realised I",
+        "did I realise",
+        "I did realise"
+       ],
+       "answer": 2,
+       "explanation": "قلب بعد Only then"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "There's nothing wrong, ___?",
+       "options": [
+        "isn't it",
+        "is it",
+        "isn't there",
+        "is there"
+       ],
+       "answer": 3,
+       "explanation": "nothing تجعل الجملة منفية ← is there"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "I'm going to have my eyes ___.",
+       "options": [
+        "testing",
+        "tested",
+        "test",
+        "to test"
+       ],
+       "answer": 1,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Practice makes ___.",
+       "options": [
+        "good",
+        "well",
+        "better",
+        "perfect"
+       ],
+       "answer": 3,
+       "explanation": "مثل: التمرين يصنع الإتقان"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If he hadn't eaten so much, he ___ ill last night.",
+       "options": [
+        "wouldn't have felt",
+        "won't feel",
+        "didn't feel",
+        "wouldn't feel"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The information you gave me ___ very useful.",
+       "options": [
+        "were",
+        "was",
+        "have been",
+        "are"
+       ],
+       "answer": 1,
+       "explanation": "information غير معدود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The main idea of the passage is that volunteering ___.",
+       "options": [
+        "takes too much time",
+        "helps both the community and the volunteers",
+        "is only for students",
+        "is a well-paid job"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, volunteers ___.",
+       "options": [
+        "work only in hospitals",
+        "receive a small salary",
+        "are not paid for their work",
+        "must work full-time"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"essential\" is closest in meaning to ___.",
+       "options": [
+        "expensive",
+        "very important",
+        "unnecessary",
+        "difficult"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, volunteering can help graduates ___.",
+       "options": [
+        "avoid stress at work",
+        "travel abroad",
+        "earn more money immediately",
+        "make their CV more attractive"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"their\" in \"their help is often essential\" refers to ___.",
+       "options": [
+        "the volunteers",
+        "the organisations",
+        "the parks",
+        "the hospitals"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "The writer advises readers to ___.",
+       "options": [
+        "volunteer every day",
+        "stop studying in order to volunteer",
+        "choose an activity they really enjoy",
+        "work only in charities"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "The Benefits of Volunteering",
+      "text": "Volunteering means giving your time and skills to help others without being paid. Volunteers work in hospitals, schools, parks and charities, and their help is often essential to these organisations.\n\nBut volunteering does not only benefit the community; it also benefits the volunteers themselves. Studies show that people who volunteer regularly tend to feel happier and less stressed. They meet new people, learn practical skills and gain experience that can help them find a job later. For university students and recent graduates, a period of volunteering can make a CV much more attractive to employers.\n\nVolunteering does not have to take a lot of time. Even a few hours a month spent reading to children or cleaning a local park can make a real difference. The most important thing is to choose an activity that you genuinely enjoy."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "why birds can fly",
+        "the climate of Antarctica",
+        "fishing near the equator",
+        "some interesting facts about penguins"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, penguins use their wings to ___.",
+       "options": [
+        "build nests",
+        "fly",
+        "keep warm",
+        "swim"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The Galápagos penguin is mentioned as an example of a penguin that ___.",
+       "options": [
+        "is the largest species",
+        "lays many eggs",
+        "cannot swim",
+        "lives in a warm place"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"associate\" is closest in meaning to ___.",
+       "options": [
+        "confuse",
+        "compare",
+        "connect",
+        "separate"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "While the male emperor penguin keeps the egg warm, he ___.",
+       "options": [
+        "goes to the sea",
+        "builds a nest",
+        "catches fish",
+        "does not eat"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"she\" in \"she returns to the sea\" refers to ___.",
+       "options": [
+        "the male penguin",
+        "the egg",
+        "the female penguin",
+        "the species"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a danger to penguins?",
+       "options": [
+        "climate change",
+        "pollution",
+        "overfishing",
+        "hunting by tourists"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "Birds That Cannot Fly",
+      "text": "Penguins are birds, but they cannot fly. Instead, their wings have developed into strong flippers that make them excellent swimmers. Some species can swim at more than 30 kilometres per hour and dive deeper than 500 metres to catch fish.\n\nAlthough most people associate penguins with ice and snow, not all of them live in cold places. The Galápagos penguin, for example, lives near the equator. The emperor penguin, the largest species, lives in Antarctica and is famous for the way it looks after its young. After the female lays a single egg, she returns to the sea to feed, and the male keeps the egg warm on his feet for about two months. During this time he eats nothing at all.\n\nToday several penguin species are in danger because of climate change, overfishing and pollution."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Can you remember where ___?",
+       "options": [
+        "you put the keys",
+        "put you the keys",
+        "you did put the keys",
+        "did you put the keys"
+       ],
+       "answer": 0,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "I'd like you ___ me with this report.",
+       "options": [
+        "to help",
+        "helped",
+        "help",
+        "helping"
+       ],
+       "answer": 0,
+       "explanation": "would like + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "She is proud ___.",
+       "options": [
+        "with her son's success",
+        "about her son's success",
+        "of her son's success",
+        "for her son's success"
+       ],
+       "answer": 2,
+       "explanation": "proud of"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "Would you mind ___?",
+       "options": [
+        "to wait a few minutes",
+        "waited a few minutes",
+        "waiting a few minutes",
+        "wait a few minutes"
+       ],
+       "answer": 2,
+       "explanation": "mind + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "He was the last person ___.",
+       "options": [
+        "left the office",
+        "to leave the office",
+        "to leaving the office",
+        "leave the office"
+       ],
+       "answer": 1,
+       "explanation": "the last + اسم + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "I'll lend you the money ___ you pay me back next week.",
+       "options": [
+        "although",
+        "provided that",
+        "even though",
+        "in spite of"
+       ],
+       "answer": 1,
+       "explanation": "provided that = بشرط أن"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "She was tired; ___, she continued working.",
+       "options": [
+        "therefore",
+        "because",
+        "nevertheless",
+        "so that"
+       ],
+       "answer": 2,
+       "explanation": "nevertheless = ومع ذلك"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "He didn't go to school ___ he was sick.",
+       "options": [
+        "unless",
+        "so",
+        "because",
+        "although"
+       ],
+       "answer": 2,
+       "explanation": "because للسبب"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "She can to speak three languages fluently.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "can",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to speak",
+         "seg": 1
+        },
+        {
+         "text": " three "
+        },
+        {
+         "text": "languages",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "fluently",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "can",
+        "to speak",
+        "languages",
+        "fluently"
+       ],
+       "answer": 1,
+       "explanation": "بعد can يأتي المصدر بدون to"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "This informations is very useful.",
+       "parts": [
+        {
+         "text": "This",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "informations",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "is",
+         "seg": 2
+        },
+        {
+         "text": " very "
+        },
+        {
+         "text": "useful",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "This",
+        "informations",
+        "is",
+        "useful"
+       ],
+       "answer": 1,
+       "explanation": "information لا تُجمع"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "We was very tired after the trip.",
+       "parts": [
+        {
+         "text": "We "
+        },
+        {
+         "text": "was",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "very",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "tired",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "after",
+         "seg": 3
+        },
+        {
+         "text": " the trip."
+        }
+       ],
+       "options": [
+        "was",
+        "very",
+        "tired",
+        "after"
+       ],
+       "answer": 0,
+       "explanation": "we تأخذ were"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "I look forward to see you soon.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "look forward",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "see",
+         "seg": 2
+        },
+        {
+         "text": " you "
+        },
+        {
+         "text": "soon",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "look forward",
+        "to",
+        "see",
+        "soon"
+       ],
+       "answer": 2,
+       "explanation": "look forward to + فعل بـ ing: seeing"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

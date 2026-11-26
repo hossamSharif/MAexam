@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "slug": "exam-01",
+  "title": "Model 01",
+  "titleAr": "النموذج 01",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 2,
+  "slug": "exam-02",
+  "title": "Model 02",
+  "titleAr": "النموذج 02",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 3,
+  "slug": "exam-03",
+  "title": "Model 03",
+  "titleAr": "النموذج 03",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 4,
+  "slug": "exam-04",
+  "title": "Model 04",
+  "titleAr": "النموذج 04",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 5,
+  "slug": "exam-05",
+  "title": "Model 05",
+  "titleAr": "النموذج 05",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 6,
+  "slug": "exam-06",
+  "title": "Model 06",
+  "titleAr": "النموذج 06",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 7,
+  "slug": "exam-07",
+  "title": "Model 07",
+  "titleAr": "النموذج 07",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 8,
+  "slug": "exam-08",
+  "title": "Model 08",
+  "titleAr": "النموذج 08",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 9,
+  "slug": "exam-09",
+  "title": "Model 09",
+  "titleAr": "النموذج 09",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 10,
+  "slug": "exam-10",
+  "title": "Model 10",
+  "titleAr": "النموذج 10",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 11,
+  "slug": "exam-11",
+  "title": "Model 11",
+  "titleAr": "النموذج 11",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 12,
+  "slug": "exam-12",
+  "title": "Model 12",
+  "titleAr": "النموذج 12",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 13,
+  "slug": "exam-13",
+  "title": "Model 13",
+  "titleAr": "النموذج 13",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 14,
+  "slug": "exam-14",
+  "title": "Model 14",
+  "titleAr": "النموذج 14",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 15,
+  "slug": "exam-15",
+  "title": "Model 15",
+  "titleAr": "النموذج 15",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 16,
+  "slug": "exam-16",
+  "title": "Model 16",
+  "titleAr": "النموذج 16",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 17,
+  "slug": "exam-17",
+  "title": "Model 17",
+  "titleAr": "النموذج 17",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 18,
+  "slug": "exam-18",
+  "title": "Model 18",
+  "titleAr": "النموذج 18",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 19,
+  "slug": "exam-19",
+  "title": "Model 19",
+  "titleAr": "النموذج 19",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 20,
+  "slug": "exam-20",
+  "title": "Model 20",
+  "titleAr": "النموذج 20",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 21,
+  "slug": "exam-21",
+  "title": "Model 21",
+  "titleAr": "النموذج 21",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 22,
+  "slug": "exam-22",
+  "title": "Model 22",
+  "titleAr": "النموذج 22",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 23,
+  "slug": "exam-23",
+  "title": "Model 23",
+  "titleAr": "النموذج 23",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 24,
+  "slug": "exam-24",
+  "title": "Model 24",
+  "titleAr": "النموذج 24",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ },
+ {
+  "id": 25,
+  "slug": "exam-25",
+  "title": "Model 25",
+  "titleAr": "النموذج 25",
+  "durationMinutes": 75,
+  "totalQuestions": 65,
+  "passMarkPercent": 50
+ }
+]

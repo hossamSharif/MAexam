@@ -1,0 +1,1049 @@
+{
+ "id": 9,
+ "slug": "exam-09",
+ "title": "Model 09",
+ "titleAr": "النموذج 09",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Excuse me. Where's the nearest pharmacy?",
+       "options": [
+        "I'm not ill.",
+        "It's just around the corner, on the left.",
+        "It's a pharmacy.",
+        "It's open."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Thanks for the lovely meal.",
+       "options": [
+        "My pleasure. I'm glad you enjoyed it.",
+        "Yes, it was lovely meal.",
+        "You're hungry.",
+        "Same to you."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Are you free this evening?",
+       "options": [
+        "No, it's expensive.",
+        "Yes, it's free.",
+        "I'm evening.",
+        "Yes, I am. Why?"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I failed my maths exam.",
+       "options": [
+        "Oh no! Better luck next time.",
+        "Well done!",
+        "That's wonderful.",
+        "Congratulations!"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "How much does it cost to send this letter?",
+       "options": [
+        "It's a long letter.",
+        "Five hundred pounds.",
+        "Tomorrow.",
+        "By post."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Who's that woman over there?",
+       "options": [
+        "That's a woman.",
+        "She's fine.",
+        "She's over there.",
+        "That's my aunt, Huda."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Let's take a break.",
+       "options": [
+        "Take it.",
+        "No, I'm not broken.",
+        "Yes, let's break it.",
+        "Good idea. I'm exhausted."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Do you have this shirt in a larger size?",
+       "options": [
+        "I'm large.",
+        "No, it's mine.",
+        "Let me check for you.",
+        "Yes, it's a shirt."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Would you like to dance?",
+       "options": [
+        "I danced.",
+        "Yes, I would like dance.",
+        "I'd love to.",
+        "No, I'm not dance."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "When is your birthday?",
+       "options": [
+        "It's a birthday.",
+        "I'm twenty.",
+        "In the party.",
+        "On the fifth of March."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ time is it? — It's half past nine.",
+       "options": [
+        "Which",
+        "When",
+        "What",
+        "How"
+       ],
+       "answer": 2,
+       "explanation": "What time للسؤال عن الساعة"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "___ apples on the table are fresh.",
+       "options": [
+        "A",
+        "(no article)",
+        "An",
+        "The"
+       ],
+       "answer": 3,
+       "explanation": "the لأشياء محددة"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "I was born ___ 1998.",
+       "options": [
+        "at",
+        "by",
+        "on",
+        "in"
+       ],
+       "answer": 3,
+       "explanation": "in مع السنوات"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Listen! Someone ___ at the door.",
+       "options": [
+        "is knocking",
+        "knocked",
+        "knocks",
+        "has knock"
+       ],
+       "answer": 0,
+       "explanation": "Listen! تدل على المضارع المستمر"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If you press this button, the machine ___.",
+       "options": [
+        "started",
+        "starts",
+        "had started",
+        "would start"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الصفري"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Which is ___ river in the world?",
+       "options": [
+        "the longer",
+        "the longest",
+        "longest",
+        "longer"
+       ],
+       "answer": 1,
+       "explanation": "the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "Many new houses ___ in our area last year.",
+       "options": [
+        "were built",
+        "are built",
+        "have built",
+        "built"
+       ],
+       "answer": 0,
+       "explanation": "المبني للمجهول في الماضي"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "He told me ___ the door.",
+       "options": [
+        "to close",
+        "close",
+        "that close",
+        "closing"
+       ],
+       "answer": 0,
+       "explanation": "told + مفعول + to + مصدر"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "I don't have ___ time. Let's hurry.",
+       "options": [
+        "few",
+        "many",
+        "much",
+        "a few"
+       ],
+       "answer": 2,
+       "explanation": "much مع غير المعدود في النفي"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "She ___ have taken the bus; it wasn't running.",
+       "options": [
+        "should",
+        "will",
+        "must",
+        "can't"
+       ],
+       "answer": 3,
+       "explanation": "can't have للاستنتاج المنفي في الماضي"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I'm interested in ___ Japanese.",
+       "options": [
+        "learning",
+        "learnt",
+        "learn",
+        "to learn"
+       ],
+       "answer": 0,
+       "explanation": "بعد حرف الجر يأتي فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The day ___ we met was very hot.",
+       "options": [
+        "whose",
+        "where",
+        "when",
+        "which"
+       ],
+       "answer": 2,
+       "explanation": "when للزمان"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "He's ___ young to drive a car.",
+       "options": [
+        "so",
+        "very",
+        "too",
+        "enough"
+       ],
+       "answer": 2,
+       "explanation": "too + صفة + to"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "How long ___ each other?",
+       "options": [
+        "are they knowing",
+        "do they know",
+        "have they known",
+        "did they known"
+       ],
+       "answer": 2,
+       "explanation": "How long مع المضارع التام"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Nobody ___ the answer.",
+       "options": [
+        "know",
+        "are knowing",
+        "knows",
+        "have known"
+       ],
+       "answer": 2,
+       "explanation": "nobody مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He finished the work ___.",
+       "options": [
+        "quick",
+        "quickest",
+        "quickly",
+        "quickness"
+       ],
+       "answer": 2,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "This bag is different ___ that one.",
+       "options": [
+        "at",
+        "from",
+        "with",
+        "of"
+       ],
+       "answer": 1,
+       "explanation": "different from"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ taller.",
+       "options": [
+        "were",
+        "will be",
+        "am",
+        "being"
+       ],
+       "answer": 0,
+       "explanation": "wish + were"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "I taught ___ to play the guitar.",
+       "options": [
+        "myself",
+        "me",
+        "mine",
+        "my"
+       ],
+       "answer": 0,
+       "explanation": "ضمير انعكاسي"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "You ___ wear a seat belt. It's the law.",
+       "options": [
+        "don't have to",
+        "might",
+        "needn't",
+        "must"
+       ],
+       "answer": 3,
+       "explanation": "must للإلزام"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "I ___ for you at the station at six.",
+       "options": [
+        "wait",
+        "have waited",
+        "waited",
+        "will be waiting"
+       ],
+       "answer": 3,
+       "explanation": "المستقبل المستمر"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Could you ___ these forms, please?",
+       "options": [
+        "fill in",
+        "fill up",
+        "fill out of",
+        "fill on"
+       ],
+       "answer": 0,
+       "explanation": "fill in = يملأ (استمارة)"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "I ___ watch cartoons when I was young.",
+       "options": [
+        "use to",
+        "was used",
+        "used to",
+        "am used to"
+       ],
+       "answer": 2,
+       "explanation": "used to لعادة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "This test is ___ the last one.",
+       "options": [
+        "as difficult than",
+        "difficult as",
+        "so difficult than",
+        "as difficult as"
+       ],
+       "answer": 3,
+       "explanation": "as + صفة + as"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "No sooner ___ home than the phone rang.",
+       "options": [
+        "I got",
+        "had I got",
+        "I had got",
+        "did I got"
+       ],
+       "answer": 1,
+       "explanation": "قلب بعد No sooner ... than"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "They live in Aleppo, ___?",
+       "options": [
+        "didn't they",
+        "don't they",
+        "do they",
+        "aren't they"
+       ],
+       "answer": 1,
+       "explanation": "المضارع البسيط ← don't they"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "She's going to get her car ___.",
+       "options": [
+        "serviced",
+        "servicing",
+        "to service",
+        "service"
+       ],
+       "answer": 0,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "A friend in need is a friend ___.",
+       "options": [
+        "forever",
+        "always",
+        "indeed",
+        "again"
+       ],
+       "answer": 2,
+       "explanation": "مثل: الصديق وقت الضيق"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If they had left earlier, they ___ the train.",
+       "options": [
+        "wouldn't have missed",
+        "won't miss",
+        "wouldn't miss",
+        "didn't miss"
+       ],
+       "answer": 0,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The furniture in this room ___ very old.",
+       "options": [
+        "are",
+        "is",
+        "have been",
+        "were"
+       ],
+       "answer": 1,
+       "explanation": "furniture غير معدود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the problems of bilingual people",
+        "why adults cannot learn languages",
+        "the benefits of learning a second language",
+        "how children learn grammar"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, people who speak more than one language are often better at ___.",
+       "options": [
+        "sport",
+        "solving problems",
+        "singing",
+        "sleeping"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"bilingual\" means ___.",
+       "options": [
+        "studying grammar",
+        "speaking two languages",
+        "living in two countries",
+        "speaking no languages"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "According to the passage, adults have an advantage because they ___.",
+       "options": [
+        "understand grammar rules more quickly",
+        "have more free time",
+        "have better pronunciation",
+        "never make mistakes"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "The word \"they\" in \"they understand grammar rules\" refers to ___.",
+       "options": [
+        "adults",
+        "rules",
+        "native speakers",
+        "children"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT suggested as a way to practise?",
+       "options": [
+        "talking with native speakers",
+        "listening to songs",
+        "memorising a whole dictionary",
+        "watching films with subtitles"
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "Learning a Second Language",
+      "text": "Learning a second language is a challenge, but it brings many rewards. Research suggests that people who speak more than one language are often better at solving problems and switching between tasks. Some studies even show that bilingual people may develop memory problems later in life than those who speak only one language. A second language also opens doors to new cultures, friendships and job opportunities.\n\nHowever, many adults believe they are too old to learn. While it is true that children usually develop better pronunciation, adults have advantages too: they understand grammar rules more quickly and can use their experience to guess meanings.\n\nThe key to success is regular practice. Listening to songs, watching films with subtitles and talking with native speakers can make learning both effective and enjoyable."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "The Perfume Industry in Europe",
+        "A Famous Flower and Its Traditions",
+        "How to Make Sweets",
+        "Villages around the World"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the Damascene rose is ___.",
+       "options": [
+        "white with no smell",
+        "pink, small and very fragrant",
+        "yellow and tall",
+        "red and large"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"fragrant\" is closest in meaning to ___.",
+       "options": [
+        "delicate",
+        "sweet-smelling",
+        "colourful",
+        "expensive"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, why are the petals picked early in the morning?",
+       "options": [
+        "because the workers are free then",
+        "because the festival starts then",
+        "because it is cheaper",
+        "before the sun becomes hot"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The number 3,500 refers to ___.",
+       "options": [
+        "the price of rose oil",
+        "the number of roses in a garden",
+        "the number of families in Al-Marah",
+        "the kilograms of petals needed for one kilogram of oil"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The phrase \"for generations\" means ___.",
+       "options": [
+        "only recently",
+        "for a very long time, from parents to children",
+        "for one year",
+        "for a few months"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "According to the passage, what happened in 2019?",
+       "options": [
+        "UNESCO recognised the traditions of the Damascene rose.",
+        "The first rose was planted in Al-Marah.",
+        "Rose oil became cheaper.",
+        "The harvest was cancelled."
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "The Damascene Rose",
+      "text": "The Damascene rose is one of the most famous flowers in the world. As its name suggests, it has long been associated with Damascus and the surrounding countryside, where it has been grown for centuries. The flower is pink, small and extremely fragrant.\n\nIts petals are used to make rose water, which is added to sweets and drinks, as well as rose oil, one of the most expensive ingredients in the perfume industry. Producing just one kilogram of oil requires about 3,500 kilograms of petals, which must be picked by hand early in the morning, before the sun becomes hot.\n\nIn the village of Al-Marah, near Damascus, families have harvested the roses every May for generations, and the harvest is celebrated with a festival. In 2019 UNESCO added the traditions connected with the Damascene rose to its list of intangible cultural heritage."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I have no idea how old ___.",
+       "options": [
+        "he does",
+        "does he be",
+        "he is",
+        "is he"
+       ],
+       "answer": 2,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "She doesn't allow her children ___ late.",
+       "options": [
+        "stayed up",
+        "staying up",
+        "to stay up",
+        "stay up"
+       ],
+       "answer": 2,
+       "explanation": "allow + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "He is good ___.",
+       "options": [
+        "in fixing cars",
+        "at fixing cars",
+        "for fixing cars",
+        "at fix cars"
+       ],
+       "answer": 1,
+       "explanation": "good at + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "I regret ___ to him like that.",
+       "options": [
+        "to speak",
+        "spoke",
+        "speak",
+        "speaking"
+       ],
+       "answer": 3,
+       "explanation": "regret + ing للندم على فعل ماضٍ"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "The best thing ___ is to wait.",
+       "options": [
+        "to do",
+        "doing",
+        "done",
+        "do"
+       ],
+       "answer": 0,
+       "explanation": "the best thing + to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "I'll call you ___ I arrive.",
+       "options": [
+        "because of",
+        "unless",
+        "although",
+        "as soon as"
+       ],
+       "answer": 3,
+       "explanation": "as soon as = حالما"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "He's very rich. ___, he lives in a small house.",
+       "options": [
+        "Yet",
+        "So",
+        "Because",
+        "Therefore"
+       ],
+       "answer": 0,
+       "explanation": "Yet للتناقض"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ the rain, we enjoyed the trip.",
+       "options": [
+        "Even though",
+        "Because",
+        "Although",
+        "In spite of"
+       ],
+       "answer": 3,
+       "explanation": "In spite of + اسم"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "What does they usually do at the weekend?",
+       "parts": [
+        {
+         "text": "What",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "does",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "they",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "usually do",
+         "seg": 3
+        },
+        {
+         "text": " at the weekend?"
+        }
+       ],
+       "options": [
+        "What",
+        "does",
+        "they",
+        "usually do"
+       ],
+       "answer": 1,
+       "explanation": "الفاعل they: do"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "She is married with a doctor.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "married",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "with",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "a",
+         "seg": 3
+        },
+        {
+         "text": " doctor."
+        }
+       ],
+       "options": [
+        "is",
+        "married",
+        "with",
+        "a"
+       ],
+       "answer": 2,
+       "explanation": "married to"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "He has already finished his homeworks.",
+       "parts": [
+        {
+         "text": "He "
+        },
+        {
+         "text": "has",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "already",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "finished",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "his homeworks",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "has",
+        "already",
+        "finished",
+        "his homeworks"
+       ],
+       "answer": 3,
+       "explanation": "homework لا تُجمع"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "Does your parents live in Damascus?",
+       "parts": [
+        {
+         "text": "Does",
+         "seg": 0
+        },
+        {
+         "text": " your parents "
+        },
+        {
+         "text": "live",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "Damascus",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "Does",
+        "live",
+        "in",
+        "Damascus"
+       ],
+       "answer": 0,
+       "explanation": "parents جمع: Do"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

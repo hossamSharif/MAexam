@@ -1,0 +1,1055 @@
+{
+ "id": 2,
+ "slug": "exam-02",
+ "title": "Model 02",
+ "titleAr": "النموذج 02",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "Hello, I'm Sami. Nice to meet you.",
+       "options": [
+        "I'm fine, and you?",
+        "Nice to meet you too.",
+        "Goodbye.",
+        "Fine, thanks."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Can I help you? (in a shop)",
+       "options": [
+        "I help you.",
+        "Yes, I'm looking for a blue shirt.",
+        "Yes, you can't.",
+        "No, I can't help."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Why don't we have lunch together?",
+       "options": [
+        "No, I'm not lunch.",
+        "Yes, we don't.",
+        "Because I'm hungry.",
+        "I'd love to."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I've got a terrible headache.",
+       "options": [
+        "Yes, please.",
+        "Good for you!",
+        "I'm glad to hear that.",
+        "Why don't you take an aspirin?"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "Excuse me, is this seat taken?",
+       "options": [
+        "No, please sit down.",
+        "It's a chair.",
+        "No, I'm not.",
+        "Yes, sit down, please."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "What do you do?",
+       "options": [
+        "I'm an accountant.",
+        "I do my homework.",
+        "I'm reading now.",
+        "I'm doing fine."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "Could I speak to Mr. Khaled, please?",
+       "options": [
+        "He speaks well.",
+        "Yes, you can speak English.",
+        "No, he can't speak.",
+        "Hold on, please. I'll put you through."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "I think English is easy to learn.",
+       "options": [
+        "Neither do I.",
+        "I don't agree. It takes a lot of practice.",
+        "So am I.",
+        "Yes, I am."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "Happy birthday, Lina!",
+       "options": [
+        "Thank you! That's very kind of you.",
+        "Happy birthday to you too.",
+        "You're welcome.",
+        "The same to you."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "What time does the train leave?",
+       "options": [
+        "By train.",
+        "Every day.",
+        "At 8:15.",
+        "For three hours."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ bag is this? — It's mine.",
+       "options": [
+        "Who",
+        "Which of",
+        "Who's",
+        "Whose"
+       ],
+       "answer": 3,
+       "explanation": "Whose للسؤال عن المالك"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "Look at ___ birds in the sky!",
+       "options": [
+        "that",
+        "this",
+        "there",
+        "those"
+       ],
+       "answer": 3,
+       "explanation": "those للجمع البعيد"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "We usually have breakfast ___ seven o'clock.",
+       "options": [
+        "for",
+        "on",
+        "at",
+        "in"
+       ],
+       "answer": 2,
+       "explanation": "at مع الساعة"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "I ___ my homework yet.",
+       "options": [
+        "wasn't finished",
+        "didn't finish",
+        "don't finish",
+        "haven't finished"
+       ],
+       "answer": 3,
+       "explanation": "yet مع المضارع التام"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If I ___ rich, I would travel around the world.",
+       "options": [
+        "had been",
+        "am",
+        "were",
+        "will be"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الثاني: were مع جميع الضمائر"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "Damascus is one of the ___ cities in the world.",
+       "options": [
+        "oldest",
+        "older",
+        "old",
+        "most old"
+       ],
+       "answer": 0,
+       "explanation": "one of the + صيغة التفضيل"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "This bridge ___ in 1990.",
+       "options": [
+        "is built",
+        "was built",
+        "has built",
+        "built"
+       ],
+       "answer": 1,
+       "explanation": "المبني للمجهول في الماضي البسيط"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She asked me where ___.",
+       "options": [
+        "I live in",
+        "do I live",
+        "did I live",
+        "I lived"
+       ],
+       "answer": 3,
+       "explanation": "السؤال المنقول: لا قلب مع إرجاع الزمن"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "I have ___ friends in this town, so I feel lonely.",
+       "options": [
+        "few",
+        "a few",
+        "little",
+        "a little"
+       ],
+       "answer": 0,
+       "explanation": "few = عدد قليل جداً (معنى سلبي) مع المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "You ___ bring your passport; an ID card is enough.",
+       "options": [
+        "have to",
+        "mustn't",
+        "must",
+        "don't have to"
+       ],
+       "answer": 3,
+       "explanation": "don't have to = غير ضروري"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "I'm used to ___ up early.",
+       "options": [
+        "getting",
+        "get",
+        "got",
+        "be getting"
+       ],
+       "answer": 0,
+       "explanation": "be used to + فعل بـ ing = معتاد على"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The book ___ I bought yesterday is very interesting.",
+       "options": [
+        "where",
+        "which",
+        "who",
+        "whose"
+       ],
+       "answer": 1,
+       "explanation": "which لغير العاقل"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "This coffee is too hot ___.",
+       "options": [
+        "for drink",
+        "drink",
+        "to drink",
+        "drinking"
+       ],
+       "answer": 2,
+       "explanation": "too + صفة + to + مصدر"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "How long ___ English?",
+       "options": [
+        "have you been studying",
+        "are you studying",
+        "do you study",
+        "did you studied"
+       ],
+       "answer": 0,
+       "explanation": "How long مع المضارع التام المستمر"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Both my brother and my sister ___ doctors.",
+       "options": [
+        "has been",
+        "was",
+        "are",
+        "is"
+       ],
+       "answer": 2,
+       "explanation": "both...and فاعل جمع"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "He drives very ___. He's had three accidents.",
+       "options": [
+        "carelessly",
+        "carefully",
+        "care",
+        "careless"
+       ],
+       "answer": 0,
+       "explanation": "ظرف حال بمعنى بإهمال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "I'll meet you ___ the entrance of the cinema.",
+       "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+       ],
+       "answer": 0,
+       "explanation": "at لنقطة محددة"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish I ___ to the party last night.",
+       "options": [
+        "had gone",
+        "have gone",
+        "would go",
+        "went"
+       ],
+       "answer": 0,
+       "explanation": "wish + ماضٍ تام للندم على الماضي"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Please help ___ to some cake.",
+       "options": [
+        "yours",
+        "your",
+        "yourself",
+        "you"
+       ],
+       "answer": 2,
+       "explanation": "help yourself = تفضّل وخذ"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "I'd rather ___ at home tonight.",
+       "options": [
+        "stay",
+        "to stay",
+        "stayed",
+        "staying"
+       ],
+       "answer": 0,
+       "explanation": "would rather + مصدر بدون to"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "Hurry up! The film ___ in five minutes.",
+       "options": [
+        "started",
+        "has started",
+        "starts",
+        "had started"
+       ],
+       "answer": 2,
+       "explanation": "المضارع البسيط للمواعيد والجداول"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "Please ___ the TV. I want to watch the news.",
+       "options": [
+        "turn off",
+        "turn on",
+        "turn down",
+        "turn into"
+       ],
+       "answer": 1,
+       "explanation": "turn on = شغّل"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "When I was a child, I ___ play football every afternoon.",
+       "options": [
+        "used",
+        "would",
+        "was used to",
+        "am used to"
+       ],
+       "answer": 1,
+       "explanation": "would للعادات المتكررة في الماضي"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "The weather today is ___ than yesterday.",
+       "options": [
+        "most cold",
+        "more cold",
+        "much coldest",
+        "much colder"
+       ],
+       "answer": 3,
+       "explanation": "much + صيغة المقارنة"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Not only ___ late, but he also forgot his books.",
+       "options": [
+        "arrived he",
+        "he arrived",
+        "did he arrive",
+        "he did arrive"
+       ],
+       "answer": 2,
+       "explanation": "قلب بعد Not only"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "Let's go for a swim, ___?",
+       "options": [
+        "do we",
+        "will we",
+        "don't we",
+        "shall we"
+       ],
+       "answer": 3,
+       "explanation": "Let's يتبعها shall we"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "She got her hair ___ last week.",
+       "options": [
+        "cuts",
+        "cutting",
+        "to cut",
+        "cut"
+       ],
+       "answer": 3,
+       "explanation": "get + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Don't put all your eggs in one ___.",
+       "options": [
+        "basket",
+        "box",
+        "bag",
+        "plate"
+       ],
+       "answer": 0,
+       "explanation": "مثل: لا تضع كل البيض في سلة واحدة"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If you had studied harder, you ___ the exam.",
+       "options": [
+        "passed",
+        "would have passed",
+        "will pass",
+        "would pass"
+       ],
+       "answer": 1,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "The news ___ very good today.",
+       "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+       ],
+       "answer": 2,
+       "explanation": "news اسم غير معدود يأخذ فعلاً مفرداً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage is mainly about ___.",
+       "options": [
+        "the dangers of driving at night",
+        "why coffee is unhealthy",
+        "the importance of sleep and how to sleep better",
+        "how computers affect the brain"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, most adults need ___ of sleep.",
+       "options": [
+        "seven to nine hours",
+        "about five hours",
+        "less than six hours",
+        "more than ten hours"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "The word \"it\" in \"the information it received\" refers to ___.",
+       "options": [
+        "the body",
+        "sleep",
+        "memory",
+        "the brain"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The word \"concentrate\" is closest in meaning to ___.",
+       "options": [
+        "sleep",
+        "relax",
+        "forget",
+        "focus"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT recommended by experts?",
+       "options": [
+        "studying all night before an exam",
+        "switching off phones before sleep",
+        "going to bed at the same time",
+        "avoiding coffee in the evening"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "It can be inferred that students who sleep well before an exam ___.",
+       "options": [
+        "never feel tired",
+        "need more coffee",
+        "study less",
+        "remember information better"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "Why We Need Sleep",
+      "text": "Most adults need between seven and nine hours of sleep every night, yet surveys show that many people regularly sleep less than six. Doctors warn that a lack of sleep does more than make us feel tired. It weakens the body's ability to fight illness, makes it harder to concentrate and increases the risk of accidents on the road.\n\nSleep is also important for memory. While we sleep, the brain organises the information it received during the day and stores the most important parts. This is why students who stay up all night before an exam often perform worse than those who get a good night's rest.\n\nExperts recommend going to bed at the same time each night, avoiding coffee in the evening and switching off phones and computers at least an hour before sleep."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "The Invention of Paper",
+        "A Network of Trade and Ideas",
+        "Sea Travel in the Middle Ages",
+        "Chinese Silk in Rome"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, the Silk Road got its name from ___.",
+       "options": [
+        "the city of Samarkand",
+        "a kind of cloth from China",
+        "a famous merchant",
+        "a Roman road"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The word \"prized\" is closest in meaning to ___.",
+       "options": [
+        "hidden",
+        "made",
+        "sold",
+        "valued"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "According to the passage, most traders ___.",
+       "options": [
+        "travelled from China to Rome",
+        "travelled only part of the route",
+        "travelled by sea",
+        "never visited markets"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "Which of the following did NOT travel along the Silk Road, according to the passage?",
+       "options": [
+        "cars",
+        "religions",
+        "paper",
+        "diseases"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "The word \"Unfortunately\" shows that the writer thinks the spread of diseases was ___.",
+       "options": [
+        "a surprise to traders",
+        "not important",
+        "a bad thing",
+        "a good thing"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Why did the Silk Road lose its importance?",
+       "options": [
+        "Traders preferred horses.",
+        "China stopped making silk.",
+        "Sea travel became safer and cheaper.",
+        "Silk became cheaper."
+       ],
+       "answer": 2
+      }
+     ],
+     "passage": {
+      "title": "The Silk Road",
+      "text": "The Silk Road was not a single road but a network of trade routes that connected China with the Middle East and Europe for more than 1,500 years. It got its name from Chinese silk, a valuable cloth that was highly prized in Rome and other western cities. However, merchants carried many other goods as well, including spices, paper, glass, horses and precious stones.\n\nFew traders travelled the whole distance. Instead, goods passed from one merchant to another in busy market cities such as Samarkand, Baghdad and Aleppo. The Silk Road was important not only for trade but also for the exchange of ideas. Religions, languages, scientific knowledge and inventions such as paper-making moved along it from one civilisation to another.\n\nUnfortunately, diseases travelled too, and the routes slowly lost their importance when sea travel became safer and cheaper."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "Could you tell me what time ___?",
+       "options": [
+        "opens the bank",
+        "the bank opens",
+        "the bank does open",
+        "does the bank open"
+       ],
+       "answer": 1,
+       "explanation": "السؤال غير المباشر: فاعل ثم فعل"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "My parents let me ___ to the concert.",
+       "options": [
+        "go",
+        "going",
+        "to go",
+        "went"
+       ],
+       "answer": 0,
+       "explanation": "let + مفعول + مصدر بدون to"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "I'm not used ___.",
+       "options": [
+        "working at night",
+        "to working at night",
+        "for working at night",
+        "to work at night"
+       ],
+       "answer": 1,
+       "explanation": "be used to + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "She succeeded ___.",
+       "options": [
+        "in find a new job",
+        "to find a new job",
+        "in finding a new job",
+        "for finding a new job"
+       ],
+       "answer": 2,
+       "explanation": "succeed in + فعل بـ ing"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "He promised ___.",
+       "options": [
+        "not be late again",
+        "not to be late again",
+        "no being late again",
+        "to don't be late again"
+       ],
+       "answer": 1,
+       "explanation": "promise + not to + مصدر"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "I stayed at home ___ I was ill.",
+       "options": [
+        "although",
+        "so",
+        "because",
+        "but"
+       ],
+       "answer": 2,
+       "explanation": "because للسبب"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "___ the bad weather, the match was not cancelled.",
+       "options": [
+        "However",
+        "Although",
+        "Despite",
+        "Because"
+       ],
+       "answer": 2,
+       "explanation": "Despite يتبعها اسم"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "Ali is very clever. ___, he is very lazy.",
+       "options": [
+        "Because",
+        "However",
+        "Therefore",
+        "So that"
+       ],
+       "answer": 1,
+       "explanation": "However للتناقض بين جملتين"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "My brother go to school by bus every day.",
+       "parts": [
+        {
+         "text": "My brother "
+        },
+        {
+         "text": "go",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "to",
+         "seg": 1
+        },
+        {
+         "text": " school "
+        },
+        {
+         "text": "by",
+         "seg": 2
+        },
+        {
+         "text": " bus "
+        },
+        {
+         "text": "every",
+         "seg": 3
+        },
+        {
+         "text": " day."
+        }
+       ],
+       "options": [
+        "go",
+        "to",
+        "by",
+        "every"
+       ],
+       "answer": 0,
+       "explanation": "الفاعل مفرد غائب: goes"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "There is many people in the street today.",
+       "parts": [
+        {
+         "text": "There "
+        },
+        {
+         "text": "is",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "many",
+         "seg": 1
+        },
+        {
+         "text": " people "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " the street "
+        },
+        {
+         "text": "today",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "is",
+        "many",
+        "in",
+        "today"
+       ],
+       "answer": 0,
+       "explanation": "many people جمع: are"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "I am interesting in history.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "am",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "interesting",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "history",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "am",
+        "interesting",
+        "in",
+        "history"
+       ],
+       "answer": 1,
+       "explanation": "الشعور: interested"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "She has finished her work yesterday at five.",
+       "parts": [
+        {
+         "text": "She "
+        },
+        {
+         "text": "has finished",
+         "seg": 0
+        },
+        {
+         "text": " her work "
+        },
+        {
+         "text": "yesterday",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "at",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "five",
+         "seg": 3
+        },
+        {
+         "text": "."
+        }
+       ],
+       "options": [
+        "has finished",
+        "yesterday",
+        "at",
+        "five"
+       ],
+       "answer": 0,
+       "explanation": "yesterday مع الماضي البسيط: finished"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}

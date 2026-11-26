@@ -1,0 +1,1052 @@
+{
+ "id": 4,
+ "slug": "exam-04",
+ "title": "Model 04",
+ "titleAr": "النموذج 04",
+ "durationMinutes": 75,
+ "totalQuestions": 65,
+ "passMarkPercent": 50,
+ "sections": [
+  {
+   "id": "use",
+   "title": "English in Use",
+   "titleAr": "استخدام اللغة",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) for each question, statement, or phrase.",
+   "range": [
+    1,
+    10
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 1,
+       "type": "mcq",
+       "prompt": "How do you do?",
+       "options": [
+        "I do it well.",
+        "I'm doing my homework.",
+        "How do you do?",
+        "Very well, I do."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 2,
+       "type": "mcq",
+       "prompt": "Could you pass me the salt, please?",
+       "options": [
+        "Here you are.",
+        "Salt is good.",
+        "No, it's salt.",
+        "Yes, I could."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 3,
+       "type": "mcq",
+       "prompt": "Excuse me, have you got the time?",
+       "options": [
+        "Yes, it's ten past three.",
+        "Yes, I've got a lot of time.",
+        "Yes, I have.",
+        "No, I'm busy all day."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 4,
+       "type": "mcq",
+       "prompt": "I'm sorry I'm late.",
+       "options": [
+        "That's all right.",
+        "Congratulations.",
+        "Not at all, thank you.",
+        "You're welcome."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 5,
+       "type": "mcq",
+       "prompt": "What's your new flat like?",
+       "options": [
+        "I live there.",
+        "It's small but very comfortable.",
+        "It's like a flat.",
+        "I like it very much a flat."
+       ],
+       "answer": 1
+      },
+      {
+       "n": 6,
+       "type": "mcq",
+       "prompt": "Shall I carry that bag for you?",
+       "options": [
+        "No, you're welcome.",
+        "Yes, you shall.",
+        "Oh, thank you. That's kind of you.",
+        "I'm sorry to hear that."
+       ],
+       "answer": 2
+      },
+      {
+       "n": 7,
+       "type": "mcq",
+       "prompt": "I don't feel like going out tonight.",
+       "options": [
+        "OK, let's stay in and watch a film.",
+        "Yes, I feel.",
+        "I don't like nights.",
+        "Congratulations!"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 8,
+       "type": "mcq",
+       "prompt": "Where are you from?",
+       "options": [
+        "I'm from Homs.",
+        "I'm going to Homs.",
+        "I live with my family.",
+        "I'm a teacher."
+       ],
+       "answer": 0
+      },
+      {
+       "n": 9,
+       "type": "mcq",
+       "prompt": "My grandmother is in hospital.",
+       "options": [
+        "That's great news.",
+        "Have a nice day.",
+        "Well done!",
+        "Oh, I'm sorry. I hope she gets better soon."
+       ],
+       "answer": 3
+      },
+      {
+       "n": 10,
+       "type": "mcq",
+       "prompt": "Can I pay by credit card?",
+       "options": [
+        "Yes, you are.",
+        "I'm paying.",
+        "Yes, of course.",
+        "No, it's mine."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Structure",
+   "titleAr": "التراكيب والقواعد",
+   "instructions": "Choose the correct answer (A), (B), (C), or (D) to complete each sentence.",
+   "range": [
+    11,
+    40
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 11,
+       "type": "mcq",
+       "prompt": "___ students are there in your class?",
+       "options": [
+        "How often",
+        "How much",
+        "How many",
+        "How long"
+       ],
+       "answer": 2,
+       "explanation": "How many مع المعدود"
+      },
+      {
+       "n": 12,
+       "type": "mcq",
+       "prompt": "I don't like ___ shoes over there. I prefer these.",
+       "options": [
+        "this",
+        "that",
+        "those",
+        "them"
+       ],
+       "answer": 2,
+       "explanation": "those للجمع البعيد"
+      },
+      {
+       "n": 13,
+       "type": "mcq",
+       "prompt": "My exam is ___ June.",
+       "options": [
+        "for",
+        "on",
+        "at",
+        "in"
+       ],
+       "answer": 3,
+       "explanation": "in مع الأشهر"
+      },
+      {
+       "n": 14,
+       "type": "mcq",
+       "prompt": "Where ___ you go last summer?",
+       "options": [
+        "do",
+        "were",
+        "have",
+        "did"
+       ],
+       "answer": 3,
+       "explanation": "الماضي البسيط مع last summer"
+      },
+      {
+       "n": 15,
+       "type": "mcq",
+       "prompt": "If you heat ice, it ___.",
+       "options": [
+        "had melted",
+        "melted",
+        "melts",
+        "would melt"
+       ],
+       "answer": 2,
+       "explanation": "الشرط الصفري للحقائق العلمية"
+      },
+      {
+       "n": 16,
+       "type": "mcq",
+       "prompt": "This exercise is ___ than the last one.",
+       "options": [
+        "the easiest",
+        "more easy",
+        "easiest",
+        "easier"
+       ],
+       "answer": 3,
+       "explanation": "صيغة المقارنة لصفة تنتهي بـ y"
+      },
+      {
+       "n": 17,
+       "type": "mcq",
+       "prompt": "The thief ___ by the police yesterday.",
+       "options": [
+        "is caught",
+        "has been caught",
+        "caught",
+        "was caught"
+       ],
+       "answer": 3,
+       "explanation": "المبني للمجهول في الماضي"
+      },
+      {
+       "n": 18,
+       "type": "mcq",
+       "prompt": "She asked me ___ I liked coffee.",
+       "options": [
+        "that",
+        "which",
+        "what",
+        "if"
+       ],
+       "answer": 3,
+       "explanation": "if في نقل أسئلة نعم/لا"
+      },
+      {
+       "n": 19,
+       "type": "mcq",
+       "prompt": "I've got ___ money left. Can you lend me some?",
+       "options": [
+        "many",
+        "a few",
+        "few",
+        "very little"
+       ],
+       "answer": 3,
+       "explanation": "little مع غير المعدود"
+      },
+      {
+       "n": 20,
+       "type": "mcq",
+       "prompt": "It's late. We ___ go home now.",
+       "options": [
+        "must",
+        "could have",
+        "would have",
+        "must have"
+       ],
+       "answer": 0,
+       "explanation": "must للضرورة في الحاضر"
+      },
+      {
+       "n": 21,
+       "type": "mcq",
+       "prompt": "Would you mind ___ the door?",
+       "options": [
+        "closed",
+        "closing",
+        "to close",
+        "close"
+       ],
+       "answer": 1,
+       "explanation": "mind + فعل بـ ing"
+      },
+      {
+       "n": 22,
+       "type": "mcq",
+       "prompt": "The man ___ lives next door is a doctor.",
+       "options": [
+        "whose",
+        "who",
+        "whom",
+        "which"
+       ],
+       "answer": 1,
+       "explanation": "who للعاقل في موقع الفاعل"
+      },
+      {
+       "n": 23,
+       "type": "mcq",
+       "prompt": "It was ___ cold that we stayed indoors.",
+       "options": [
+        "such",
+        "enough",
+        "too",
+        "so"
+       ],
+       "answer": 3,
+       "explanation": "so + صفة + that"
+      },
+      {
+       "n": 24,
+       "type": "mcq",
+       "prompt": "I ___ him since we left school.",
+       "options": [
+        "didn't see",
+        "hadn't see",
+        "haven't seen",
+        "don't see"
+       ],
+       "answer": 2,
+       "explanation": "المضارع التام مع since"
+      },
+      {
+       "n": 25,
+       "type": "mcq",
+       "prompt": "Everyone in the room ___ silent.",
+       "options": [
+        "have",
+        "are",
+        "was",
+        "were"
+       ],
+       "answer": 2,
+       "explanation": "everyone مفرد"
+      },
+      {
+       "n": 26,
+       "type": "mcq",
+       "prompt": "Please speak ___. The baby is sleeping.",
+       "options": [
+        "quieter",
+        "quietness",
+        "quiet",
+        "quietly"
+       ],
+       "answer": 3,
+       "explanation": "ظرف حال"
+      },
+      {
+       "n": 27,
+       "type": "mcq",
+       "prompt": "I'm afraid ___ dogs.",
+       "options": [
+        "from",
+        "with",
+        "of",
+        "at"
+       ],
+       "answer": 2,
+       "explanation": "afraid of"
+      },
+      {
+       "n": 28,
+       "type": "mcq",
+       "prompt": "I wish it ___ raining. I want to go out.",
+       "options": [
+        "stops",
+        "would stop",
+        "will stop",
+        "has stopped"
+       ],
+       "answer": 1,
+       "explanation": "wish + would للتذمر من موقف حالي"
+      },
+      {
+       "n": 29,
+       "type": "mcq",
+       "prompt": "Did you make this cake ___?",
+       "options": [
+        "your",
+        "yourself",
+        "you",
+        "yours"
+       ],
+       "answer": 1,
+       "explanation": "ضمير انعكاسي للتوكيد"
+      },
+      {
+       "n": 30,
+       "type": "mcq",
+       "prompt": "I'd rather you ___ smoke in the house.",
+       "options": [
+        "not",
+        "didn't",
+        "won't",
+        "don't"
+       ],
+       "answer": 1,
+       "explanation": "would rather + فاعل + ماضٍ"
+      },
+      {
+       "n": 31,
+       "type": "mcq",
+       "prompt": "This time tomorrow, we ___ to Paris.",
+       "options": [
+        "will be flying",
+        "fly",
+        "flew",
+        "have flown"
+       ],
+       "answer": 0,
+       "explanation": "المستقبل المستمر"
+      },
+      {
+       "n": 32,
+       "type": "mcq",
+       "prompt": "I don't know this word. I'll ___ in the dictionary.",
+       "options": [
+        "look it up",
+        "look it for",
+        "look up it",
+        "look it after"
+       ],
+       "answer": 0,
+       "explanation": "look up = يبحث في المعجم، والضمير يأتي في الوسط"
+      },
+      {
+       "n": 33,
+       "type": "mcq",
+       "prompt": "She ___ live in Aleppo, but she moved to Damascus.",
+       "options": [
+        "was using",
+        "used to",
+        "uses to",
+        "is used to"
+       ],
+       "answer": 1,
+       "explanation": "used to لعادة أو حالة سابقة"
+      },
+      {
+       "n": 34,
+       "type": "mcq",
+       "prompt": "The bigger the house, ___ it is to clean.",
+       "options": [
+        "the harder",
+        "the hardest",
+        "harder",
+        "hardest"
+       ],
+       "answer": 0,
+       "explanation": "the + مقارن ... the + مقارن"
+      },
+      {
+       "n": 35,
+       "type": "mcq",
+       "prompt": "Under no circumstances ___ open this door.",
+       "options": [
+        "should you",
+        "you should",
+        "you must",
+        "you not should"
+       ],
+       "answer": 0,
+       "explanation": "قلب بعد Under no circumstances"
+      },
+      {
+       "n": 36,
+       "type": "mcq",
+       "prompt": "He's never been to Egypt, ___?",
+       "options": [
+        "did he",
+        "has he",
+        "hasn't he",
+        "is he"
+       ],
+       "answer": 1,
+       "explanation": "never تجعل الجملة منفية ← سؤال ذيلي مثبت"
+      },
+      {
+       "n": 37,
+       "type": "mcq",
+       "prompt": "We had the house ___ last month.",
+       "options": [
+        "painting",
+        "paint",
+        "to paint",
+        "painted"
+       ],
+       "answer": 3,
+       "explanation": "have + مفعول + تصريف ثالث"
+      },
+      {
+       "n": 38,
+       "type": "mcq",
+       "prompt": "Where there's a will, there's a ___.",
+       "options": [
+        "way",
+        "path",
+        "street",
+        "road"
+       ],
+       "answer": 0,
+       "explanation": "مثل: حيث توجد الإرادة يوجد الطريق"
+      },
+      {
+       "n": 39,
+       "type": "mcq",
+       "prompt": "If it hadn't rained, we ___ to the beach.",
+       "options": [
+        "will go",
+        "had gone",
+        "would go",
+        "would have gone"
+       ],
+       "answer": 3,
+       "explanation": "الشرط الثالث"
+      },
+      {
+       "n": 40,
+       "type": "mcq",
+       "prompt": "Mathematics ___ my favourite subject.",
+       "options": [
+        "are",
+        "is",
+        "have",
+        "were"
+       ],
+       "answer": 1,
+       "explanation": "أسماء المواد مثل mathematics مفردة"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Reading Comprehension and Vocabulary",
+   "titleAr": "الفهم القرائي والمفردات",
+   "instructions": "Read the following passages and choose (A), (B), (C), or (D) for the questions following each.",
+   "range": [
+    41,
+    53
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 41,
+       "type": "mcq",
+       "prompt": "The passage mainly discusses ___.",
+       "options": [
+        "the advantages and disadvantages of smartphones for teenagers",
+        "how to build a smartphone",
+        "the history of social media",
+        "why teenagers do not like school"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 42,
+       "type": "mcq",
+       "prompt": "According to the passage, the average teenager spends more than seven hours a day ___.",
+       "options": [
+        "playing sport",
+        "sleeping",
+        "doing schoolwork",
+        "looking at a screen"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 43,
+       "type": "mcq",
+       "prompt": "In the passage, \"Critics\" are people who ___.",
+       "options": [
+        "sell smartphones",
+        "point out problems",
+        "support teenagers",
+        "design apps"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 44,
+       "type": "mcq",
+       "prompt": "The word \"anxious\" is closest in meaning to ___.",
+       "options": [
+        "proud",
+        "worried",
+        "bored",
+        "relaxed"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 45,
+       "type": "mcq",
+       "prompt": "Which of the following is NOT mentioned as a negative effect of heavy smartphone use?",
+       "options": [
+        "lower marks",
+        "poor sleep",
+        "less physical activity",
+        "weaker eyesight"
+       ],
+       "answer": 3
+      },
+      {
+       "n": 46,
+       "type": "mcq",
+       "prompt": "Most experts believe that ___.",
+       "options": [
+        "schools should give every student a smartphone",
+        "smartphones should be banned completely",
+        "teenagers should not use social media at all",
+        "teenagers should learn to use smartphones in a balanced way"
+       ],
+       "answer": 3
+      }
+     ],
+     "passage": {
+      "title": "Teenagers and Smartphones",
+      "text": "Smartphones have changed the way young people communicate, study and spend their free time. A recent study found that the average teenager now spends more than seven hours a day looking at a screen, not including time spent on schoolwork.\n\nSupporters argue that smartphones give teenagers access to useful information and help them stay in touch with friends and family. They can also be valuable learning tools when used wisely. Critics, however, point out that heavy use can lead to poor sleep, lower marks at school and less physical activity. Some researchers also believe that constantly comparing themselves with others on social media makes some teenagers feel anxious or unhappy.\n\nMost experts agree that the answer is not to ban smartphones completely but to teach young people to use them in a balanced way."
+     }
+    },
+    {
+     "questions": [
+      {
+       "n": 47,
+       "type": "mcq",
+       "prompt": "The best title for the passage is ___.",
+       "options": [
+        "The River Jordan",
+        "A Lake Unlike Any Other",
+        "Fishing in the Dead Sea",
+        "How to Swim Well"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 48,
+       "type": "mcq",
+       "prompt": "According to the passage, water leaves the Dead Sea by ___.",
+       "options": [
+        "being pumped away",
+        "evaporation",
+        "flowing into a river",
+        "flowing into the ocean"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 49,
+       "type": "mcq",
+       "prompt": "The Dead Sea got its name because ___.",
+       "options": [
+        "it is very old",
+        "almost nothing can live in it",
+        "it is below sea level",
+        "many people have died there"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 50,
+       "type": "mcq",
+       "prompt": "The word \"dense\" is closest in meaning to ___.",
+       "options": [
+        "clean",
+        "shallow",
+        "thick and heavy",
+        "cold"
+       ],
+       "answer": 2
+      },
+      {
+       "n": 51,
+       "type": "mcq",
+       "prompt": "The word \"which\" in \"which is believed to be good for the skin\" refers to ___.",
+       "options": [
+        "the salt",
+        "the black mud",
+        "the surface",
+        "the water"
+       ],
+       "answer": 1
+      },
+      {
+       "n": 52,
+       "type": "mcq",
+       "prompt": "According to the passage, people can float easily because ___.",
+       "options": [
+        "the water is very salty",
+        "the water is warm",
+        "the lake is shallow",
+        "they wear special clothes"
+       ],
+       "answer": 0
+      },
+      {
+       "n": 53,
+       "type": "mcq",
+       "prompt": "Which of the following is true according to the passage?",
+       "options": [
+        "The level of the lake is going down.",
+        "Fish can live in the lake.",
+        "The lake has many outlets.",
+        "The lake is getting deeper every year."
+       ],
+       "answer": 0
+      }
+     ],
+     "passage": {
+      "title": "The Dead Sea",
+      "text": "The Dead Sea, which lies between Jordan and Palestine, is the lowest place on land. Its shore is about 430 metres below sea level. The lake is fed mainly by the River Jordan, but it has no outlet, so the only way water can leave is by evaporation. As the water evaporates in the hot sun, the salt stays behind. This is why the Dead Sea is almost ten times saltier than the ocean.\n\nNo fish or plants can live in such salty water, which explains its name. However, the high salt content makes the water so dense that people can float on the surface easily without swimming. Visitors from all over the world come to enjoy this strange experience and to cover themselves in the black mud, which is believed to be good for the skin. Sadly, the level of the lake is falling by about one metre every year."
+     }
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Controlled Writing",
+   "titleAr": "الكتابة الموجّهة",
+   "instructions": "Answer the questions in the three parts below.",
+   "range": [
+    54,
+    65
+   ],
+   "groups": [
+    {
+     "questions": [
+      {
+       "n": 54,
+       "type": "mcq",
+       "prompt": "I wonder why ___.",
+       "options": [
+        "he didn't come to the meeting",
+        "didn't he come to the meeting",
+        "he not came to the meeting",
+        "did he not come to the meeting"
+       ],
+       "answer": 0,
+       "explanation": "السؤال غير المباشر بلا قلب"
+      },
+      {
+       "n": 55,
+       "type": "mcq",
+       "prompt": "My mother wants me ___.",
+       "options": [
+        "that I become doctor",
+        "become a doctor",
+        "to become a doctor",
+        "becoming a doctor"
+       ],
+       "answer": 2,
+       "explanation": "want + مفعول + to + مصدر"
+      },
+      {
+       "n": 56,
+       "type": "mcq",
+       "prompt": "She is afraid ___.",
+       "options": [
+        "of flying",
+        "from flying",
+        "to flying",
+        "of fly"
+       ],
+       "answer": 0,
+       "explanation": "afraid of + فعل بـ ing"
+      },
+      {
+       "n": 57,
+       "type": "mcq",
+       "prompt": "They stopped ___ because they were tired.",
+       "options": [
+        "to working",
+        "work",
+        "working",
+        "worked"
+       ],
+       "answer": 2,
+       "explanation": "stop + فعل بـ ing = توقّف عن"
+      },
+      {
+       "n": 58,
+       "type": "mcq",
+       "prompt": "This is the first time ___.",
+       "options": [
+        "I am visiting Paris",
+        "I visit Paris",
+        "I will visit Paris",
+        "I have visited Paris"
+       ],
+       "answer": 3,
+       "explanation": "This is the first time + المضارع التام"
+      }
+     ],
+     "part": "completion",
+     "instructions": "Choose (A), (B), (C), or (D) to complete each of the following sentences."
+    },
+    {
+     "questions": [
+      {
+       "n": 59,
+       "type": "mcq",
+       "prompt": "The shop was closed, ___ we went home.",
+       "options": [
+        "because",
+        "although",
+        "so",
+        "unless"
+       ],
+       "answer": 2,
+       "explanation": "so للنتيجة"
+      },
+      {
+       "n": 60,
+       "type": "mcq",
+       "prompt": "I like tea, ___ my brother prefers coffee.",
+       "options": [
+        "therefore",
+        "so",
+        "whereas",
+        "because"
+       ],
+       "answer": 2,
+       "explanation": "whereas للمقارنة والتباين"
+      },
+      {
+       "n": 61,
+       "type": "mcq",
+       "prompt": "___ you finish your homework, you can watch TV.",
+       "options": [
+        "Unless",
+        "Although",
+        "Once",
+        "Despite"
+       ],
+       "answer": 2,
+       "explanation": "Once = بمجرد أن"
+      }
+     ],
+     "part": "linking",
+     "instructions": "Choose (A), (B), (C), or (D) that has the correct linking word."
+    },
+    {
+     "questions": [
+      {
+       "n": 62,
+       "type": "error",
+       "prompt": "My father work in a bank and drives to work.",
+       "parts": [
+        {
+         "text": "My father "
+        },
+        {
+         "text": "work",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "in",
+         "seg": 1
+        },
+        {
+         "text": " a bank "
+        },
+        {
+         "text": "and",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "drives",
+         "seg": 3
+        },
+        {
+         "text": " to work."
+        }
+       ],
+       "options": [
+        "work",
+        "in",
+        "and",
+        "drives"
+       ],
+       "answer": 0,
+       "explanation": "الفاعل مفرد غائب: works"
+      },
+      {
+       "n": 63,
+       "type": "error",
+       "prompt": "How many money do you need?",
+       "parts": [
+        {
+         "text": "How",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "many",
+         "seg": 1
+        },
+        {
+         "text": " money "
+        },
+        {
+         "text": "do",
+         "seg": 2
+        },
+        {
+         "text": " you "
+        },
+        {
+         "text": "need",
+         "seg": 3
+        },
+        {
+         "text": "?"
+        }
+       ],
+       "options": [
+        "How",
+        "many",
+        "do",
+        "need"
+       ],
+       "answer": 1,
+       "explanation": "money غير معدود: How much"
+      },
+      {
+       "n": 64,
+       "type": "error",
+       "prompt": "The childs are playing in the park.",
+       "parts": [
+        {
+         "text": "The "
+        },
+        {
+         "text": "childs",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "are",
+         "seg": 1
+        },
+        {
+         "text": " playing "
+        },
+        {
+         "text": "in",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "the",
+         "seg": 3
+        },
+        {
+         "text": " park."
+        }
+       ],
+       "options": [
+        "childs",
+        "are",
+        "in",
+        "the"
+       ],
+       "answer": 0,
+       "explanation": "جمع child هو children"
+      },
+      {
+       "n": 65,
+       "type": "error",
+       "prompt": "I am agree with your opinion.",
+       "parts": [
+        {
+         "text": "I "
+        },
+        {
+         "text": "am",
+         "seg": 0
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "agree",
+         "seg": 1
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "with",
+         "seg": 2
+        },
+        {
+         "text": " "
+        },
+        {
+         "text": "your",
+         "seg": 3
+        },
+        {
+         "text": " opinion."
+        }
+       ],
+       "options": [
+        "am",
+        "agree",
+        "with",
+        "your"
+       ],
+       "answer": 1,
+       "explanation": "agree فعل: I agree بدون am"
+      }
+     ],
+     "part": "error",
+     "instructions": "Identify the one underlined word or phrase that is NOT CORRECT. Choose (A), (B), (C), or (D)."
+    }
+   ]
+  }
+ ]
+}
