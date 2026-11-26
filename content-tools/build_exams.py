@@ -25,9 +25,10 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "source"
-OUT = ROOT / "data" / "exams"
+HERE = Path(__file__).resolve().parent          # content-tools/
+ROOT = HERE.parent                               # repository root
+SRC = HERE / "source"
+OUT = ROOT / "src" / "data" / "exams"            # the app's data folder
 
 SECTIONS = {
     "use": {
