@@ -82,7 +82,7 @@ const preloadFont = locale === 'ar' ? arabic400 : latin400;
           if (!a) return;
           try {
             localStorage.setItem(s.dataset.langKey, a.getAttribute('data-lang-switch'));
-            sessionStorage.setItem(s.dataset.carryKey, '1');
+            if (document.querySelector('.player')) sessionStorage.setItem(s.dataset.carryKey, '1');
           } catch (_) {}
         });
       })(document.currentScript);

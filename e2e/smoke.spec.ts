@@ -140,3 +140,14 @@ test('reload offers to continue or start over', async ({ page }) => {
   await page.getByRole('button', { name: 'البدء من جديد' }).click();
   await expect(page.getByTestId('begin')).toBeVisible();
 });
+
+test('error identification: tapping an underlined segment selects it', async ({ page }) => {
+  await page.goto('/en/exams/exam-12');
+  await page.getByText('Exam mode', { exact: true }).click();
+  await page.getByTestId('begin').click();
+  const palette = await openPalette(page);
+  await palette.locator('button[data-n="63"]').click();
+  await page.locator('legend .seg label').nth(2).click();
+  await expect(page.locator('input#q63o2')).toBeChecked();
+  await expect(page.locator('legend .seg')).toHaveCount(4);
+});
