@@ -44,7 +44,7 @@ export function playerMessages(locale: Locale): Record<string, Message> {
 export function localizePath(locale: Locale, path: string): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
   if (locale === defaultLocale) return clean;
-  return clean === '/' ? `/${locale}/` : `/${locale}${clean}`;
+  return clean === '/' ? `/${locale}` : `/${locale}${clean}`;
 }
 
 /** Locale-independent path (strips a locale prefix). */

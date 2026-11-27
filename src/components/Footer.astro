@@ -1,0 +1,34 @@
+---
+import { useTranslations, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="disclaimer">{t('footer.disclaimer')}</p>
+    <p class="copy">{t('footer.copy', { year })}</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--white);
+    border-block-start: 1px solid var(--border);
+    padding-block: var(--s4);
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .disclaimer {
+    max-width: 70ch;
+    color: var(--text);
+  }
+  .copy {
+    margin: 0;
+  }
+</style>

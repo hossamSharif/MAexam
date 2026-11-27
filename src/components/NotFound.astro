@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import { LANG_KEY } from '../lib/exam';
+import { localizePath, useTranslations, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+// The Arabic 404 also carries an English line, because Vercel serves it for every unknown URL.
+const en = useTranslations('en');
+---
+
+<Base
+  locale={locale}
+  title={t('meta.notFound.title')}
+  description={t('meta.notFound.description')}
+  path="/404"
+  alternates={false}
+  noindex
+>
+  <section class="container nf">
+    <p class="code" aria-hidden="true">404</p>
+    <h1>{t('notFound.title')}</h1>
+    <p>{t('notFound.text')}</p>
+    <a class="btn" id="nf-home" href={localizePath(locale, '/')}>{t('notFound.home')}</a>
+    {
+      locale === 'ar' && (
+        <p class="alt en" lang="en">
+          {en('notFound.title')}. <a href="/en">{en('notFound.home')}</a>
+        </p>
+      )
+    }
+  </section>
+  {/* Use the last language the visitor picked for the home link (in-app links only, never a redirect). */}
+  <script is:inline data-key={LANG_KEY}>
+    (function (s) {
+      try {
+        var l = localStorage.getItem(s.dataset.key);
+        var a = document.getElementById('nf-home');
+        if (a && l === 'en' && document.documentElement.lang !== 'en') a.setAttribute('href', '/en');
+      } catch (_) {}
+    })(document.currentScript);
+  </script>
+</Base>
+
+<style>
+  .nf {
+    padding-block: var(--s10);
+    text-align: center;
+  }
+  .code {
+    font-size: 4rem;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--accent);
+    margin-block-end: var(--s2);
+  }
+  .alt {
+    margin-block-start: var(--s4);
+    text-align: center;
+    color: var(--muted);
+  }
+</style>

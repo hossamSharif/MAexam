@@ -52,7 +52,7 @@ describe('dictionaries', () => {
 describe('paths', () => {
   it('localises paths', () => {
     expect(localizePath('ar', '/')).toBe('/');
-    expect(localizePath('en', '/')).toBe('/en/');
+    expect(localizePath('en', '/')).toBe('/en');
     expect(localizePath('ar', '/exams/exam-01')).toBe('/exams/exam-01');
     expect(localizePath('en', '/exams/exam-01')).toBe('/en/exams/exam-01');
   });

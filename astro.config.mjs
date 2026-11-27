@@ -24,8 +24,15 @@ export default defineConfig({
   integrations: [
     preact(),
     sitemap({
-      i18n: { defaultLocale: 'ar', locales: { ar: 'ar-SY', en: 'en-US' } },
+      i18n: { defaultLocale: 'ar', locales: { ar: 'ar', en: 'en' } },
       filter: (page) => !/\/404\/?$/.test(page),
+      // Vercel serves clean URLs without a trailing slash; keep the sitemap identical to the canonical URLs.
+      serialize(item) {
+        const strip = (/** @type {string} */ u) => u.replace(/(?<=[^/])\/$/, '').replace(/^(https?:\/\/[^/]+)$/, '$1/');
+        item.url = strip(item.url);
+        if (item.links) item.links = item.links.map((l) => ({ ...l, url: strip(l.url) }));
+        return item;
+      },
     }),
   ],
   devToolbar: { enabled: false },

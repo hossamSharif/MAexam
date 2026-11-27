@@ -1,0 +1,11 @@
+---
+import ExamPage from '../../../components/ExamPage.astro';
+import { examIndex } from '../../../lib/data';
+
+export function getStaticPaths() {
+  return examIndex.map((e) => ({ params: { slug: e.slug } }));
+}
+const { slug } = Astro.params;
+---
+
+<ExamPage locale="en" slug={slug} />

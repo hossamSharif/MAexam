@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import ExamPlayer from '../islands/ExamPlayer';
+import '../styles/player.css';
+import { localizePath, playerMessages, useTranslations, type Locale } from '../i18n';
+import { examIndex, getExam } from '../lib/data';
+
+interface Props {
+  locale: Locale;
+  slug: string;
+}
+const { locale, slug } = Astro.props;
+const t = useTranslations(locale);
+const exam = getExam(slug);
+const pos = examIndex.findIndex((e) => e.slug === slug);
+const next = examIndex[pos + 1];
+const title = locale === 'ar' ? exam.titleAr : exam.title;
+const homeHref = `${localizePath(locale, '/')}#models`;
+---
+
+<Base
+  locale={locale}
+  title={t('meta.exam.title', { title })}
+  description={t('meta.exam.description', { title })}
+  path={`/exams/${slug}`}
+>
+  <div class="container exam-wrap">
+    <a class="back" href={homeHref}>
+      <svg class="icon icon-dir" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
+        ><path d="M15 6l-6 6 6 6"></path></svg
+      >
+      {t('exam.back')}
+    </a>
+    <ExamPlayer
+      client:load
+      exam={exam}
+      locale={locale}
+      messages={playerMessages(locale)}
+      homeHref={homeHref}
+      nextHref={next ? localizePath(locale, `/exams/${next.slug}`) : null}
+    />
+  </div>
+</Base>
+
+<style>
+  .exam-wrap {
+    padding-block: var(--s2) var(--s6);
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--half);
+    min-height: var(--tap);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .back:hover {
+    text-decoration: underline;
+  }
+</style>

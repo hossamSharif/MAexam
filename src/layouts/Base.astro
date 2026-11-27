@@ -1,0 +1,91 @@
+---
+import '@fontsource/ibm-plex-sans-arabic/400.css';
+import '@fontsource/ibm-plex-sans-arabic/600.css';
+import '../styles/global.css';
+import arabic400 from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-arabic-400-normal.woff2?url';
+import latin400 from '@fontsource/ibm-plex-sans-arabic/files/ibm-plex-sans-arabic-latin-400-normal.woff2?url';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { localeMeta, locales, localizePath, useTranslations, defaultLocale, type Locale } from '../i18n';
+import { LANG_KEY, STORAGE_PREFIX } from '../lib/exam';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  /** Locale-independent path of this page, e.g. "/" or "/exams/exam-01". */
+  path: string;
+  /** Pages without language alternates (404) set this to false. */
+  alternates?: boolean;
+  noindex?: boolean;
+}
+
+const { locale, title, description, path, alternates = true, noindex = false } = Astro.props;
+const t = useTranslations(locale);
+const meta = localeMeta[locale];
+const site = Astro.site ?? new URL(Astro.url.origin);
+const abs = (p: string) => new URL(p, site).href;
+const canonical = abs(localizePath(locale, path));
+const ogImage = abs('/og-image.png');
+const otherLocales = locales.filter((l) => l !== locale);
+const preloadFont = locale === 'ar' ? arabic400 : latin400;
+---
+
+<!doctype html>
+<html lang={locale} dir={meta.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    {
+      alternates &&
+        locales.map((l) => <link rel="alternate" hreflang={localeMeta[l].hreflang} href={abs(localizePath(l, path))} />)
+    }
+    {alternates && <link rel="alternate" hreflang="x-default" href={abs(localizePath(defaultLocale, path))} />}
+    <link rel="preload" href={preloadFont} as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#1F3A5F" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t('site.name')} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={meta.ogLocale} />
+    {otherLocales.map((l) => <meta property="og:locale:alternate" content={localeMeta[l].ogLocale} />)}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t('meta.ogAlt')} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t('a11y.skip')}</a>
+    <Header locale={locale} path={path} alternates={alternates} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer locale={locale} />
+    {/* Remember the chosen language (for in-app links only) and let an open exam carry over. */}
+    <script is:inline data-lang-key={LANG_KEY} data-carry-key={`${STORAGE_PREFIX}carry`}>
+      (function (s) {
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('[data-lang-switch]');
+          if (!a) return;
+          try {
+            localStorage.setItem(s.dataset.langKey, a.getAttribute('data-lang-switch'));
+            sessionStorage.setItem(s.dataset.carryKey, '1');
+          } catch (_) {}
+        });
+      })(document.currentScript);
+    </script>
+  </body>
+</html>
