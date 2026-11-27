@@ -233,7 +233,7 @@ select {
   cursor: not-allowed;
 }
 .btn-sm {
-  min-height: 40px;
+  min-height: var(--tap);
   padding: var(--half) var(--s2);
   font-size: 0.9375rem;
 }

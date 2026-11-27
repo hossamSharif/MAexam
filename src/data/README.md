@@ -1,8 +1,9 @@
 # Exam data: 25 practice models
 
-`data/exams/exam-01.json` … `exam-25.json` hold the 25 exams, and `data/exams/index.json` lists them.
-The JSON is generated. To change a question, edit `source/*.txt`, then run
-`python3 tools/build_exams.py`. The script validates every exam and rewrites the JSON.
+`src/data/exams/exam-01.json` … `exam-25.json` hold the 25 exams, and `src/data/exams/index.json` lists them.
+The JSON is generated. To change a question, edit `content-tools/source/*.txt`, then run
+`python3 content-tools/build_exams.py`. The script validates every exam and rewrites the JSON.
+`npm run validate-data` (also run before every build) checks the JSON the website uses.
 
 ## Exam format (modelled on the published Higher Institute of Languages papers)
 
@@ -58,6 +59,7 @@ type McqQuestion = {
   options: [string, string, string, string];
   answer: 0 | 1 | 2 | 3;     // index of the correct option
   explanation?: string;      // short Arabic explanation (structure and writing items)
+  explanationEn?: string;    // optional, not used yet: English explanation shown in the English UI
 };
 
 type ErrorQuestion = {

@@ -656,7 +656,7 @@ export default function ExamPlayer({ exam, locale, messages, homeHref, nextHref 
             {isReading && isDesktop ? (
               <div class="split" dir="ltr">
                 <aside class="card passage en" lang="en" aria-label={passageLabel} tabIndex={0}>
-                  <h3 class="p-label">{passageLabel}</h3>
+                  <h2 class="p-label">{passageLabel}</h2>
                   <PassageText text={passageText} />
                 </aside>
                 <div dir={dir}>{question}</div>
